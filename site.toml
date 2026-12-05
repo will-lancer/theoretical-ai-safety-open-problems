@@ -15,10 +15,10 @@ maintainer_url = "https://cat-alignment.com/people/#will-lancer"
 
 # Where the site is served, with no trailing slash. Used for absolute links in
 # llms.txt, the JSON files and the prompts.
-url = "https://will-lancer.github.io/ai-safety-open-problems"
+url = "https://will-lancer.github.io/theoretical-ai-safety-open-problems"
 
 # The GitHub repository that holds the problems and receives solutions.
-repo = "https://github.com/will-lancer/ai-safety-open-problems"
+repo = "https://github.com/will-lancer/theoretical-ai-safety-open-problems"
 
 # Topics, in display order.
 [topics]
