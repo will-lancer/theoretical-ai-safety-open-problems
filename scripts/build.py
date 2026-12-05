@@ -266,9 +266,7 @@ def load_problems(site: dict) -> dict[str, dict]:
 
 def load_solutions(problems: dict[str, dict]) -> None:
     base = ROOT / "solutions"
-    if not base.exists():
-        return
-    for pfolder in sorted(base.iterdir()):
+    for pfolder in sorted(base.iterdir()) if base.exists() else []:
         if not pfolder.is_dir():
             continue
         if pfolder.name not in problems:
