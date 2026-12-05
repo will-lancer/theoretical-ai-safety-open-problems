@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Optimal mechanism with catastrophic actions"
+ref = "E22.33"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 2
+summary = "What is the optimal mechanism trading off harm probability against usefulness when the agent may have severely harmful actions, where linear contracts are otherwise optimal?"
+known = "open"
+source = "UK AISI Alignment Project, \"Economic Theory and Game Theory\", https://alignmentproject.aisi.gov.uk/research-area/economic-theory-and-game-theory ; LessWrong cross-post, https://www.alignmentforum.org/posts/o3rvXNLJTNh44oTy3/research-areas-in-economic-theory-and-game-theory-the"
+added = 2026-12-05

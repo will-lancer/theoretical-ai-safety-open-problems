@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Complexity of verifying narrow deep ReLU networks"
+ref = "C15.32"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 1
+summary = "Settle the complexity of verifying narrow deep ReLU networks at widths two and three, and lift counting and majority results to the unit interval."
+known = "open"
+source = "Bournez, Cohen, Cohen, Wurm, \"Fractal gadgets for neural networks: the complexity of the narrow regime\", 2026, https://arxiv.org/abs/2610.06092"
+added = 2026-12-05

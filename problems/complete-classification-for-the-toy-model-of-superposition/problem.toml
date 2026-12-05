@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Complete classification for the Toy Model of Superposition"
+ref = "SLT-B6"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 1
+summary = "Give the exact local learning coefficient and multiplicity at every polygon-shaped critical point of the Toy Model of Superposition with two hidden dimensions."
+known = "partial"
+source = "Chen et al., Dynamical vs Bayesian phase transitions in a toy model of superposition, arXiv 2310.06301"
+added = 2026-12-05

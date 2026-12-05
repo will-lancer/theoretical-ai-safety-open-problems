@@ -1,0 +1,1 @@
+When should a population be served by one aggregated AI versus several AIs for different groups? How do coalitions form to build their own systems, and what does cooperative game theory say about stability and conflict between them?

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Schelling-point collusion without communication"
+ref = "D18.15"
+topic = "oversight"
+area = "Control"
+kind = "concept"
+difficulty = 2
+summary = "Formalize when copies of related models can coordinate on a collusion signal without communication, and how much redaction prevents it."
+known = "open"
+source = "Shlegeris 2024, https://www.lesswrong.com/posts/GCqoks9eZDfpL8L3Q/how-to-prevent-collusion-when-using-untrusted-models-to ; Mallen et al., \"Subversion Strategy Eval\", 2024, https://arxiv.org/abs/2412.12480"
+added = 2026-12-05

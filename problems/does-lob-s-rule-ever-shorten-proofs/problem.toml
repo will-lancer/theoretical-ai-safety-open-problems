@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Does Löb's rule ever shorten proofs?"
+ref = "A2.9"
+topic = "agent-foundations"
+area = "Embedded agency"
+kind = "theorem"
+difficulty = 1
+summary = "Is there any sentence for which proving its reflection principle is shorter than proving the sentence directly in an efficient proof system?"
+known = "open"
+source = "Levine, MAIS-O11 \"Does Löb's rule shorten proofs?\", 2026, https://raw.githubusercontent.com/lionellevine/MAIS/main/open-problems/MAIS-O11.md"
+added = 2026-12-05

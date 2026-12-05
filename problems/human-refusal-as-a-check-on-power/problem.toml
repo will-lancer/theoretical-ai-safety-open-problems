@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Human refusal as a check on power"
+ref = "E23.30"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "theorem"
+difficulty = 2
+summary = "How much replacement of human roles by loyal AI is needed before human refusal stops checking illegitimate power? Build a threshold model."
+known = "framing"
+source = "Davidson et al., 2025, https://www.forethought.org/research/ai-enabled-coups-how-a-small-group-could-use-ai-to-seize-power"
+added = 2026-12-05

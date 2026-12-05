@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Incentive criteria for many decisions and many agents"
+ref = "E20.15"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "theorem"
+difficulty = 2
+summary = "Give sound and complete graphical criteria for incentives in influence diagrams with several decisions and several agents."
+known = "partial"
+known_note = "single-decision criteria known; causal games give a framework; multi-agent criteria incomplete"
+source = "Everitt et al., \"Incentives from a causal perspective\", 2023, https://www.alignmentforum.org/s/pcdHisDEGLbxrbSHD/p/Xm4vSHaKAmfRvgBgi ; Hammond et al., \"Reasoning about Causality in Games\", 2023, https://arxiv.org/pdf/2301.02324"
+added = 2026-12-05

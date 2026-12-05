@@ -1,0 +1,1 @@
+From Gaussian initialization, compute the probabilities that gradient flow drops, dedicates, or antipodally stores features in the $(m,n)=(2,1)$ toy model; is the probability of low coherence monotone in the interference penalty? Solve the regularized phase diagram of this smallest model.

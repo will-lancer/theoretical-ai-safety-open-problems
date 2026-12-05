@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Are nonlinear representations generically inefficient?"
+ref = "C13.51"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Prove or refute that nonlinear representations are generically inefficient for networks, and construct explicit networks with nonlinear, non-discrete, or non-decomposable representations."
+known = "open"
+source = "Elhage et al., \"Toy models of superposition\", 2022, https://transformer-circuits.pub/2022/toy_model/index.html ; Nanda, \"200 COP in MI: exploring polysemanticity and superposition\", 2022, https://www.greaterwrong.com/s/yivyHaCAmMJ3CqSyj/p/o6ptPu7arZrqRCxyz"
+added = 2026-12-05

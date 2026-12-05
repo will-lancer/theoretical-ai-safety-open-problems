@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Query complexity of causal-model extraction"
+ref = "B11.21"
+topic = "learning-theory"
+area = "Computational mechanics and world models"
+kind = "theorem"
+difficulty = 1
+summary = "With an exact optimal-policy oracle, what is the query complexity of extracting the causal model, is bisection optimal, and is the 1/n rate tight?"
+known = "open"
+source = "MAIS-O25, MAIS-O26, MAIS-O32 (README index), https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/README.md"
+added = 2026-12-05

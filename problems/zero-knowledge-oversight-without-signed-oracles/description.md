@@ -1,0 +1,1 @@
+Zero-knowledge proofs for all oracle-aided computations are impossible in the random oracle model (also for debate), but possible if the oracle signs answers. Which natural subclasses of oracle-aided computations admit zero-knowledge oversight with unsigned human judgments?

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Training dynamics of feature absorption"
+ref = "C13.26"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Does sparse autoencoder training actually converge to feature-absorption patterns for hierarchical concepts, and under what conditions?"
+known = "open"
+source = "https://arxiv.org/html/2512.05534v3"
+added = 2026-12-05

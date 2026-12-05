@@ -1,0 +1,1 @@
+Give conditions under which a verified backup controller can always bring the system to a safe state when world-model assumptions are violated, including when shutdown is itself unsafe; analyze re-verification horizons.

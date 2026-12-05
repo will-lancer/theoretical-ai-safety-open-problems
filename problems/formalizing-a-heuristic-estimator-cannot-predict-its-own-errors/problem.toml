@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Formalizing \"a heuristic estimator cannot predict its own errors\""
+ref = "C14.25"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "concept"
+difficulty = 2
+summary = "Find the right formal version of the principle that a heuristic estimator cannot predict its own errors, without nesting the estimator in itself."
+known = "partial"
+known_note = "accuracy formalization rejected via barrier results in the paper"
+source = "Christiano, Hilton, Lincoln, Neyman, Xu, \"Towards a law of iterated expectations for heuristic estimators\", 2024, https://arxiv.org/abs/2410.01290 ; ARC research update, https://alignment.org/blog/research-update-towards-a-law-of-iterated-expectations-for-heuristic-estimators"
+added = 2026-12-05

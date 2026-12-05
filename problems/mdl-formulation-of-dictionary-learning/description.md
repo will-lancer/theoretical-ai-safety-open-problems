@@ -1,0 +1,1 @@
+SAEs can be read as lossy compressors of activations; sparsity and description length can diverge. Give conditions under which MDL-optimal dictionaries exist, are unique, and satisfy "independent additivity" (features understandable separately).

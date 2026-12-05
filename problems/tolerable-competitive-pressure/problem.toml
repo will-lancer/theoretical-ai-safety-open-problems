@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Tolerable competitive pressure"
+ref = "E23.11"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "theorem"
+difficulty = 2
+summary = "What level of competitive production pressure in a domain is tolerable before it drives the system away from human values? Give a threshold model."
+known = "open"
+source = "Critch, 2021, https://www.alignmentforum.org/posts/LpM3EAakwYdS6aRKf/what-multipolar-failure-looks-like-and-robust-agent-agnostic"
+added = 2026-12-05

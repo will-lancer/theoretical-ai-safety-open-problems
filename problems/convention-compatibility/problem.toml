@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Convention compatibility"
+ref = "E21.50"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 2
+summary = "How do conventions emerge among AI agents, how robust are they, and when are conventions from separately trained populations compatible?"
+known = "open"
+source = "Hammond et al., 2025, Sec. 2.1, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

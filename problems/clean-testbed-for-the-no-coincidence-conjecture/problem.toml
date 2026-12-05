@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Clean testbed for the no-coincidence conjecture"
+ref = "C14.43"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 1
+summary = "Use wide random networks with zero-mean activations to state a precise neural no-coincidence conjecture and prove the needed no-structure baseline properties."
+known = "partial"
+known_note = "near-independence of outputs shown"
+source = "Dunbar, Aaronson, \"Wide neural networks as a baseline for the computational no-coincidence conjecture\", 2025/2026, https://arxiv.org/abs/2510.06527"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Diffuse sabotage under low-stakes oversight"
+ref = "D16.50"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 2
+summary = "Give a model and a bound on cumulative harm from subtle sabotage that is never technically false, under online debate training."
+known = "open"
+source = "Buhl et al. 2025, https://arxiv.org/html/2505.03989"
+added = 2026-12-05

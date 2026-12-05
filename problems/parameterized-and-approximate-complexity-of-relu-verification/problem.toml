@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Parameterized and approximate complexity of ReLU verification"
+ref = "C15.33"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "Map out which parameters, such as input dimension, depth, and width, make ReLU network verification fixed-parameter tractable for deeper networks."
+known = "partial"
+source = "Froese, Grillo, Skutella, \"Complexity of injectivity and verification of ReLU neural networks\", 2024/2025, https://arxiv.org/abs/2405.19805v3"
+added = 2026-12-05

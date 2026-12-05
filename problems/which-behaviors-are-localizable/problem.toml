@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Which behaviors are localizable?"
+ref = "C13.88"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 2
+summary = "Characterize which behaviors can be localized to a small set of components and which are inherently distributed."
+known = "open"
+source = "Anthropic interpretability team, \"Priorities update\", 2026, https://transformer-circuits.pub/2026/priorities-update/index.html"
+added = 2026-12-05

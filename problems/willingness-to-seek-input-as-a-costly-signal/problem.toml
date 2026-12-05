@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Willingness to seek input as a costly signal"
+ref = "E22.30"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 2
+summary = "Can an AI's willingness to ask for human input be a costly signal of alignment that a misaligned agent cannot cheaply mimic? Characterize separating equilibria."
+known = "open"
+source = "Hadfield-Menell and Hadfield, 2018, https://ar5iv.labs.arxiv.org/html/1804.04268"
+added = 2026-12-05

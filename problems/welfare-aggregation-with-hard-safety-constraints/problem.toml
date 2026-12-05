@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Welfare aggregation with hard safety constraints"
+ref = "E22.11"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 2
+summary = "Reconcile welfare-based aggregation with hard safety constraints, with transparent trade-offs that are robust to misspecification."
+known = "open"
+source = "An and Du, 2026, OP18, https://arxiv.org/html/2602.03003v3"
+added = 2026-12-05

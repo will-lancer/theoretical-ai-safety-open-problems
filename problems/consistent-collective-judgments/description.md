@@ -1,0 +1,1 @@
+Aggregated judgments over logically linked questions can be inconsistent (the discursive dilemma). How should an AI produce logically consistent collective outputs, e.g., the consistent output closest to the reports, and with what properties?

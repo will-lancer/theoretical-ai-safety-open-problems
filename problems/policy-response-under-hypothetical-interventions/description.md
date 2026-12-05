@@ -1,0 +1,1 @@
+Incentive definitions fix other policies under hypothetical environment changes, but adaptive agents would change policy. Which convention is correct, and how do conclusions change if policies are allowed to re-optimize?

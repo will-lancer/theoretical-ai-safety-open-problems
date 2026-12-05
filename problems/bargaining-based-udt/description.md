@@ -1,0 +1,1 @@
+Spell out a version of UDT where the policy is a bargain among the agent's possible future selves; justify ignoring "too greedy" hypotheses (Lizard Worlds) from fairness, and connect to geometric rationality.

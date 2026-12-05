@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Non-perturbative finite-width DMFT"
+ref = "B10.59"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 3
+summary = "Develop a non-perturbative finite-width theory of feature learning that holds in the rich regime of large feature-learning strength and depth, where perturbative corrections fail."
+known = "open"
+source = "Bordelon and Pehlevan, Self-Consistent Dynamical Field Theory of Kernel Evolution in Wide Neural Networks, https://ar5iv.labs.arxiv.org/html/2205.09653"
+added = 2026-12-05

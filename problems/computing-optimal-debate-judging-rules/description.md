@@ -1,0 +1,1 @@
+Finding a zero-error judging policy is NP-complete for several debate game classes. Find natural special cases with polynomial-time optimal policies, compact representations for exponentially large debate games, and bounds for asymmetric or multi-agent and iterated debates.

@@ -1,0 +1,1 @@
+Prove Turner & Tadepalli's stated conjectures: orbit tendencies for more quantilizer base distributions (Conj. B.13), unification of two optimality-fraction lemmas (Conj. C.8), and fractional optimality-probability bounds (Conj. D.13).

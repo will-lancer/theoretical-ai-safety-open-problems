@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Justifying full capability elicitation"
+ref = "D18.21"
+topic = "oversight"
+area = "Control"
+kind = "concept"
+difficulty = 3
+summary = "Give conditions under which fine-tuning provably elicits a model's full attack capability, to justify control safety cases."
+known = "open"
+source = "Korbak et al. 2025, https://arxiv.org/html/2501.17315v1"
+added = 2026-12-05

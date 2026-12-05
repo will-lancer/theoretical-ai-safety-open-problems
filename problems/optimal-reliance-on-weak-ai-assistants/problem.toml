@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Optimal reliance on weak AI assistants"
+ref = "D16.86"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 1
+summary = "How should a rater combine several weak AI helpers to judge a strong model, and what trust level is optimal given each helper's accuracy?"
+known = "open"
+source = "UK AISI, Cognitive Science, https://alignmentproject.aisi.gov.uk/research-area/cognitive-science"
+added = 2026-12-05

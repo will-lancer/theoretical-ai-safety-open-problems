@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Calibrated uncertainty out of distribution"
+ref = "C15.46"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "When can a learned model's estimate of how much to trust its own outputs be calibrated off distribution, well enough to support bounds on harm?"
+known = "open"
+source = "https://arxiv.org/html/2502.15657 ; https://yoshuabengio.org/en/blog/bounding-probability-harm-ai-create-guardrail"
+added = 2026-12-05

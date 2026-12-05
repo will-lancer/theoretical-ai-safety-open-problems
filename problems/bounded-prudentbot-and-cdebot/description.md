@@ -1,0 +1,1 @@
+Does a computationally bounded PrudentBot exist (cooperates with cooperators, exploits unconditional cooperators)? Can CDEBot be built with bounded proof search so it gets (C,C) with DUPOC($k$) and (D,D) with EUPOD($k$)?

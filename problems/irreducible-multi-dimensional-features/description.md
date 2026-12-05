@@ -1,0 +1,1 @@
+Define irreducible multi-dimensional features by intervention rather than statistics, close the exponential gap in capacity bounds for multi-dimensional superposition, and explain why so few interpretable ones are found.

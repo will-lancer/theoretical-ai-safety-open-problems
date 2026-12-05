@@ -1,0 +1,1 @@
+Rational crisis bargaining needs agreement on a prior and a win-probability model. How can agents reach that without an infinite regress of bargaining problems, and what must a trusted mediator satisfy?

@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Naturalized induction"
+ref = "A2.14"
+topic = "agent-foundations"
+area = "Embedded agency"
+kind = "concept"
+difficulty = 3
+summary = "Give a prior and update rule, with guarantees, for an agent that models itself as part of physics rather than as a sensory stream."
+known = "partial"
+known_note = "infra-Bayesian physicalism gives a formalism, see [Infra-Bayesian physicalism / formal computational realism: learning guarantees](../infra-bayesian-physicalism-formal-computational-realism-learning/)"
+source = "Kosoy, Status 2023 (Problem 4: Cartesian privilege), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023 ; Demski & Garrabrant, \"Embedded Agency\", 2018, https://www.lesswrong.com/posts/i3BTagvt3HbPMx6PN/embedded-agency-full-text-version"
+added = 2026-12-05

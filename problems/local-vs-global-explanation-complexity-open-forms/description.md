@@ -1,0 +1,1 @@
+For MLPs, local minimum sufficient reasons are $\Sigma_2^p$-complete but global ones coNP-complete; global subset-minimal explanations are polynomial under empirical distributions. Extend the complexity map to other explanation forms, tighten global results for simple models, and find how much error in estimated expectations preserves minimality guarantees.

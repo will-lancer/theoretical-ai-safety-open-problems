@@ -1,0 +1,1 @@
+Alignment as incomplete contracting needs AI that infers the implied terms a community would supply. Formalize community norms as group-level patterns distinct from individual preferences, and give learnability conditions.

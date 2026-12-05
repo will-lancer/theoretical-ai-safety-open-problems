@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Reward tampering beyond the private-reward assumptions"
+ref = "A7.8"
+topic = "agent-foundations"
+area = "Value learning and specification"
+kind = "theorem"
+difficulty = 2
+summary = "Give reward-tampering-resistant designs with guarantees when the private-reward and uninformative-transition assumptions fail, including when reward inputs can be tampered with."
+known = "open"
+source = "Everitt, Hutter, Kumar & Krakovna, \"Reward Tampering Problems and Solutions in Reinforcement Learning: A Causal Influence Diagram Perspective\", 2019/2021, https://arxiv.org/abs/1908.04734"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Parameter lower bounds for memorizing corpora (LLM superposition bound)"
+ref = "C13.8"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Prove that networks trained on distinct permutations of a corpus differ on a large fraction of inputs, giving a parameter lower bound for memorization."
+known = "open"
+source = "https://arxiv.org/html/2409.15318v3 (App. A.2)"
+added = 2026-12-05

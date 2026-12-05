@@ -1,0 +1,1 @@
+NN-FT gives Ward identities from a conserved current on parameter space, including for attention. Classify which symmetries and correlator constraints an architecture forces, giving no-go results for what an architecture can represent at initialization.

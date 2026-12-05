@@ -1,0 +1,1 @@
+Under calibration and judge-rule assumptions, collaborative disagreement resolution beats debate for weak judges. Does this hold as a training-time (equilibrium) result, and how can "agreement traps" (collusive false consensus) be ruled out?

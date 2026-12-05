@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Formal independence of evidence for soundness"
+ref = "D16.12"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 1
+summary = "What exact notion of independence of evidence suffices for debate soundness, can alternatives still give stability, and how does it change in the Bayesian setting?"
+known = "open"
+source = "UK AISI, Computational Complexity Theory (Independence of Evidence), https://alignmentproject.aisi.gov.uk/research-area/computational-complexity-theory"
+added = 2026-12-05

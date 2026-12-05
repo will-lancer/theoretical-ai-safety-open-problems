@@ -1,0 +1,1 @@
+After catching a model misbehaving a few times, should one train the monitor or the policy, and how robust is training against an adaptive model? Give a model of what a handful of caught examples buys.

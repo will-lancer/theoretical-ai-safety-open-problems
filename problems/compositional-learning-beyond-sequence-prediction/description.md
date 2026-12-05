@@ -1,0 +1,1 @@
+Extend efficient compositional learners (stringological predictors, ambiguous Littlestone theory) to RL with compositional hypothesis classes such as polytope-MDPs or string machines, with regret bounds polynomial in description length.

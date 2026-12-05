@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Feature splitting and absorption as phase transitions of the autoencoder"
+ref = "MI-M3"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 2
+summary = "For a parent feature with two children, find the width or sample size at which a sparse autoencoder switches between split and absorbed solutions."
+known = "framing"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Bargaining under logical uncertainty"
+ref = "A7.13"
+topic = "agent-foundations"
+area = "Value learning and specification"
+kind = "concept"
+difficulty = 2
+summary = "Should agents act as if committed to deals made before learning logical facts, and how should utility weights for a joint AI be set?"
+known = "open"
+source = "Wei Dai, \"A Problem About Bargaining and Logical Uncertainty\", 2012, https://www.lesswrong.com/posts/oZwxY88NCCHffJuxM/a-problem-about-bargaining-and-logical-uncertainty"
+added = 2026-12-05

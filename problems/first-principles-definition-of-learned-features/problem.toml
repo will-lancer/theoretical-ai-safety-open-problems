@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "First-principles definition of learned features"
+ref = "B10.4"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "concept"
+difficulty = 2
+summary = "Define features, circuits, and mechanisms from first principles, and test the assumptions of linearity, locality, sparsity, and compositionality."
+known = "open"
+source = "Learning Mechanics open questions, https://learningmechanics.pub/openquestions; Anwar et al., Foundational Challenges in Assuring Alignment and Safety of LLMs, 2024, Q105–Q106, https://arxiv.org/html/2404.09932"
+added = 2026-12-05

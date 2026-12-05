@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Minimizing estimated tail risk as training"
+ref = "C14.34"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 2
+summary = "When does minimizing a differentiable estimate of catastrophe probability during training reduce the true probability rather than the estimate?"
+known = "open"
+source = "https://arxiv.org/abs/2410.13211 ; https://www.alignment.org/blog/mechanistic-estimation-for-wide-random-mlps/"
+added = 2026-12-05

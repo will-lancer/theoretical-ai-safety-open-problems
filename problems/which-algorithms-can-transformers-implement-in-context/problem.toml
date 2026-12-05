@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Which algorithms can transformers implement in context?"
+ref = "B10.29"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 2
+summary = "Which learning algorithms can transformers implement in context, which architectures are universal in-context approximators, and how do data and objective affect this?"
+known = "partial"
+known_note = "linear regression and some nonlinear cases known"
+source = "Anwar et al. 2024, Section 2.1, https://arxiv.org/html/2404.09932"
+added = 2026-12-05

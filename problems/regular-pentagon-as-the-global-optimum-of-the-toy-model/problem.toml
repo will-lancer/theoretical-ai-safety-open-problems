@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Regular pentagon as the global optimum of the toy model of superposition"
+ref = "C13.98"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Prove that for two dimensions and five features, every global minimizer of the ReLU toy-model loss is a regular pentagon."
+known = "open"
+source = "MAIS-O40, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O40.md ; MAIS-O42, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O42.md"
+added = 2026-12-05

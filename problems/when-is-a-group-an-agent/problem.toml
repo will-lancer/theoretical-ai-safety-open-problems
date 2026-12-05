@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "When is a group an agent"
+ref = "E21.41"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "concept"
+difficulty = 3
+summary = "Give formal, tractable definitions of collective agency and emergent group goals, to test whether a population has goals or capabilities none of its members has."
+known = "open"
+source = "\"Scaling AI Safety for a Multi-Agent World\" call (CAIF, Schmidt Sciences, GDM, ARIA), 2026, https://www.lesswrong.com/posts/xGtMyXWbNSiEAxGW6/scaling-ai-safety-for-a-multi-agent-world ; Hammond et al., 2025, Sec. 3.6, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

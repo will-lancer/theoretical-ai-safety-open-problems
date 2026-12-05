@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Oblivious backdoor mitigation beyond Fourier-heavy labels"
+ref = "D17.19"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "theorem"
+difficulty = 1
+summary = "For what wider classes of ground-truth labels, beyond Fourier-heavy, linear, or polynomial ones, is oblivious backdoor mitigation possible?"
+known = "partial"
+known_note = "classes above handled in the paper"
+source = "Goldwasser, Shafer, Vafa, Vaikuntanathan, \"Oblivious Defense in ML Models: Backdoor Removal without Detection\", 2024, https://arxiv.org/pdf/2411.03279"
+added = 2026-12-05

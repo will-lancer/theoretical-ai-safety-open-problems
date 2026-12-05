@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Repairing estimators when presumed independence fails"
+ref = "C14.17"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 2
+summary = "When an independence assumption in a heuristic estimator is false, can heuristic advice always repair the estimate with bounded cost?"
+known = "open"
+source = "https://www.alignment.org/blog/a-mikes-eye-view-of-arcs-research/"
+added = 2026-12-05

@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Distortion of preference-optimization methods"
+ref = "E22.45"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 2
+summary = "Define distortion as the worst-case gap to the best average utility, then find the exact distortion of RLHF, the tight distortion of Borda, and others."
+known = "partial"
+known_note = "NLHF minimax-optimal; lower bounds for RLHF and DPO"
+source = "Gölz, Haghtalab, Yang, \"Distortion of AI Alignment: Does Preference Optimization Optimize for Preferences?\", NeurIPS 2025, https://arxiv.org/html/2505.23749v1"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Merging two partial-sum estimates by computing the regression coefficients is NP-hard (from 3SAT). Prove the conjecture that no efficient accurate merge exists, and find whether an approximate merge exists when the predictors' correlation matrix is badly conditioned.

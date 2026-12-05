@@ -1,0 +1,1 @@
+Is resource-bounded sophistication the right measure for when estimators fail? Can advice always be expressed as a sequence of compute-bounded sophistication constructions? Build a taxonomy and encoding of "structure".

@@ -1,0 +1,1 @@
+Agents like AIXI need the environment in their hypothesis class, yet the environment contains the agent (and others like it). Build a world-model class small enough to fit inside the agent that still yields optimality guarantees for actions without realizability.

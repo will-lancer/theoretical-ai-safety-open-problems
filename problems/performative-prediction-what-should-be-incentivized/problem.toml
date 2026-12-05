@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Performative prediction: what should be incentivized?"
+ref = "A1.23"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "concept"
+difficulty = 2
+summary = "When reporting a probability changes the event's probability, which reporting rule should be incentivized, and which fixed points are safe?"
+known = "open"
+source = "UK AISI Alignment Project, Economic Theory and Game Theory research area, 2025, https://alignmentproject.aisi.gov.uk/research-area/economic-theory-and-game-theory"
+added = 2026-12-05

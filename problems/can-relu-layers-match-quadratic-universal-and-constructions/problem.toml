@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Can ReLU layers match quadratic universal-AND constructions?"
+ref = "C13.72"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Can a ReLU layer match the expressiveness of quadratic activations for universal AND over superposed features, and how does this scale with higher-degree nonlinearities?"
+known = "partial"
+known_note = "ReLU constructions in Hänni et al. 2024 with $\\tilde O(m^{2/3})$ neurons; optimality open"
+source = "Vaintrob, Mendel, Hänni, \"Toward a mathematical framework for computation in superposition\", 2024, https://www.greaterwrong.com/posts/2roZtSr5TGmLjXMnT/toward-a-mathematical-framework-for-computation-in"
+added = 2026-12-05

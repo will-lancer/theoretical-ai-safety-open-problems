@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Instrumental convergence and the plan-selection prior"
+ref = "A5.15"
+topic = "agent-foundations"
+area = "Agency and goals"
+kind = "concept"
+difficulty = 2
+summary = "Formalize conditions on the plan-generating process under which hard optimization does or does not select dangerous power-seeking plans."
+known = "framing"
+source = "Turner, \"No instrumental convergence without AI psychology\", 2026, https://www.lesswrong.com/posts/gCdNKX8Y4YmqQyxrX/no-instrumental-convergence-without-ai-psychology-1"
+added = 2026-12-05

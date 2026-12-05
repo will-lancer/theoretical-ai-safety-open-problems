@@ -1,0 +1,1 @@
+The persona selection model says LLM behavior is mostly a simulated Assistant character. Can non-persona goals (a "masked shoggoth") or a lightweight persona router implement drives that override the persona? How exhaustive is the persona account?

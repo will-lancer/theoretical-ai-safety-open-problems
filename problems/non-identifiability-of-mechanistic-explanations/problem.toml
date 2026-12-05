@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Non-identifiability of mechanistic explanations"
+ref = "C13.32"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Classify which interpretability queries are identifiable, given query distribution, explanation class, and error metric, when many circuits and algorithms fit the same behavior."
+known = "partial"
+known_note = "systematic non-identifiability shown for small Boolean MLPs"
+source = "Méloux et al., \"Everything, everywhere, all at once: is mechanistic interpretability identifiable?\", 2025, https://arxiv.org/html/2502.20914v1 ; Méloux et al., \"The dead salmons of AI interpretability\", 2025, https://arxiv.org/html/2512.18792v1"
+added = 2026-12-05

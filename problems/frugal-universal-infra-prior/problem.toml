@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Frugal universal (infra-)prior"
+ref = "A3.1"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "concept"
+difficulty = 3
+summary = "Find a family of priors favoring simple hypotheses, rich enough for the real world, with polynomial-time near-optimal policies and learners with good regret bounds."
+known = "partial"
+known_note = "stringological sequence prediction gives efficient predictors with mistake bounds for some compositional complexity measures, but only for sequence prediction, not RL: Kosoy 2026, <https://www.lesswrong.com/posts/EEvHYKLsq92LmQ78a/paper-stringological-sequence-prediction-i-1>"
+source = "Kosoy, \"The Learning-Theoretic Agenda: Status 2023\" (Subproblem 1.1), 2023, https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

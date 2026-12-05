@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Theory of inductive biases for weak-to-strong generalization"
+ref = "D16.79"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 3
+summary = "Develop a theory of inductive biases that guarantee a strong model generalizes correctly from weak labels, with identifiability guarantees for unsupervised latent-knowledge methods."
+known = "open"
+source = "Google DeepMind 2025, Sec. 6.1.5, https://arxiv.org/html/2504.01849v1"
+added = 2026-12-05

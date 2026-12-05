@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Market structure in AI growth models"
+ref = "E23.27"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "theorem"
+difficulty = 1
+summary = "How do strategic behavior and market structure for compute and ideas change the predicted trajectory and concentration in AI growth models?"
+known = "open"
+source = "Epoch AI, GATE, 2025, https://arxiv.org/html/2503.04941v2"
+added = 2026-12-05

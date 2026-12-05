@@ -1,0 +1,1 @@
+Define a common formal substrate (likely categorical/diagrammatic) for hybrid models: $\sigma$-compact state spaces, mixed deterministic/stochastic/nondeterministic dynamics, Bayesian and Knightian uncertainty, with formal semantics and composition theorems.

@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Tolerable fraction of systematic lies in world-model extraction"
+ref = "D17.38"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "theorem"
+difficulty = 2
+summary = "What is the largest fraction of consistently wrong answers an agent can give while an analyst still recovers transition probabilities with polynomially many queries?"
+known = "open"
+known_note = "registry lists a full solution as pending review, issue #9"
+source = "Levine et al., Math for AI Safety open-problem registry, MAIS-O33, 2026, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O33.md ; index: https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/README.md"
+added = 2026-12-05

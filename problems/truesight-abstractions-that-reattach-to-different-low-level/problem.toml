@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "\"Truesight\": abstractions that reattach to different low-level variables"
+ref = "A6.15"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "concept"
+difficulty = 1
+summary = "Formalize abstraction learning when the same high-level object attaches to different low-level variables on different samples, including the test-time search for the transformation."
+known = "open"
+source = "Ruthenis, \"Research Agenda: Synthesizing Standalone World-Models\", 2025, https://www.lesswrong.com/posts/LngR93YwiEpJ3kiWh/research-agenda-synthesizing-standalone-world-models"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Do deceptive goals need long-horizon, out-of-context generalization?"
+ref = "B9.32"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "experiment"
+difficulty = 1
+summary = "How likely are language models to develop deceptive tendencies, and does this require generalizing across long horizons and out of context?"
+known = "open"
+source = "AISI learning theory area, generalisation established question 2, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

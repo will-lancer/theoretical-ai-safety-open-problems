@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Does the amortized SAE encoder change the learned dictionary?"
+ref = "C13.97"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "How do dictionaries from the l1 objective with optimal codes compare with limits of sparse autoencoder training using an amortized ReLU encoder?"
+known = "open"
+source = "MAIS-O39, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O39.md"
+added = 2026-12-05

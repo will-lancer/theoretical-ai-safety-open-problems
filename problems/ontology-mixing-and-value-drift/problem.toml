@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Ontology-mixing and value drift"
+ref = "B9.38"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "concept"
+difficulty = 1
+summary = "If a policy trained in one ontology is moved to a more compressed one at deployment, do its values drift? Give a test and theory."
+known = "open"
+source = "AISI learning theory area, inner alignment new question 2, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

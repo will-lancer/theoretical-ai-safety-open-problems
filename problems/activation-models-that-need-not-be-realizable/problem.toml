@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Activation models that need not be realizable"
+ref = "C14.40"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "concept"
+difficulty = 2
+summary = "Find an activation-model formalism that avoids both forced wrongness on realizable activations and detachment from behavior with inconsistent ones."
+known = "open"
+source = "https://alignment.org/blog/estimating-tail-risk-in-neural-networks"
+added = 2026-12-05

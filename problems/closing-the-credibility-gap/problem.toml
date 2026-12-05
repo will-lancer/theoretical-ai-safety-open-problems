@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Closing the credibility gap"
+ref = "E21.16"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "concept"
+difficulty = 2
+summary = "Can zero-knowledge proofs or verifiable computation close the gap between a program's output and the physical action taken, and what game results?"
+known = "open"
+source = "Clifton, 2019, Sec. 3.2, https://www.alignmentforum.org/s/p947tK8CoBbdpPtyK/p/8xKhCbNrdP4gaA8c3 ; MAISI, https://the-decoder.com/the-mathematical-ai-safety-institute-wants-to-prove-ai-is-safe-the-way-cryptographers-prove-codes-are-unbreakable/"
+added = 2026-12-05

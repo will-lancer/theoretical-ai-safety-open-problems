@@ -1,0 +1,1 @@
+For one threshold layer with a random dictionary, the "ball" (expected errors) and "box" (all outputs correct) dimension thresholds differ. Extend sharp thresholds to multi-layer networks, learned (non-Gaussian) dictionaries, and general gates.

@@ -1,0 +1,1 @@
+No scalable oversight method is known to work reliably at scale; even a proof in a simplified toy setting is lacking. Give one, including when the AI learns the target slowly or takes shortcuts that generalize badly.

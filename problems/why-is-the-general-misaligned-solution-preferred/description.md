@@ -1,0 +1,3 @@
+The broad misaligned solution reaches lower loss, is more stable under perturbation, and is more efficient than the narrow one. Explain this preference with a theory of generalization, and establish whether stability, efficiency, and pretraining prevalence cause it.
+
+Candidate formal handle: the general solution has lower local learning coefficient (FRAMING; links [Singular learning theory and developmental interpretability](../../?area=singular-learning-theory-and-developmental-interpretability), [Simplicity bias beyond Kolmogorov complexity](../simplicity-bias-beyond-kolmogorov-complexity/)).

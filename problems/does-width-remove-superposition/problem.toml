@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Does width remove superposition?"
+ref = "C13.53"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Does superposition disappear as an MLP becomes much wider, and what is the scaling law of superposition with width?"
+known = "open"
+source = "https://www.greaterwrong.com/s/yivyHaCAmMJ3CqSyj/p/o6ptPu7arZrqRCxyz ; https://transformer-circuits.pub/2022/toy_model/index.html"
+added = 2026-12-05

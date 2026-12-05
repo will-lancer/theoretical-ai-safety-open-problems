@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "SGD endpoints versus the posterior"
+ref = "SLT-E1"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 3
+summary = "For a concrete singular model, decide whether the long-run distribution of SGD is a tempered Bayesian posterior, and find its effective temperature and prior."
+known = "open"
+source = "Hennick, De Baerdemacker, Almost Bayesian (ICLR 2026) ; Stagewise RL and the Geometry of the Regret Landscape (arXiv 2601.07524)"
+added = 2026-12-05

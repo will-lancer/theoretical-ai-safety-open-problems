@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Password-guessing games and epistemic regret"
+ref = "A3.7"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "concept"
+difficulty = 2
+summary = "Regret bounds polynomial in complexity are impossible because of password games. What replacement guarantee scales with information to be learned, and which algorithms achieve it?"
+known = "open"
+source = "Kosoy, Status 2023 (Subproblem 2.2, Direction 12), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

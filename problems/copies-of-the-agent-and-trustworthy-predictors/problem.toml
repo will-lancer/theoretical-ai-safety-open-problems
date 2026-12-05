@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Copies of the agent and trustworthy predictors"
+ref = "A1.18"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "concept"
+difficulty = 2
+summary = "Give a decision theory with guarantees in environments containing copies of the agent or reliable predictions of it, without hand-fixing a logical-counterfactual oracle."
+known = "partial"
+known_note = "infra-Bayesian treatment of Newcombian environments exists for some classes"
+source = "Demski & Garrabrant, \"Embedded Agency\", 2018, https://www.lesswrong.com/posts/i3BTagvt3HbPMx6PN/embedded-agency-full-text-version ; Kosoy, Status 2023 (Direction 15.1, clones as Newcombian environments), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

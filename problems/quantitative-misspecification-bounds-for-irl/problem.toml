@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Quantitative misspecification bounds for IRL"
+ref = "A7.2"
+topic = "agent-foundations"
+area = "Value learning and specification"
+kind = "theorem"
+difficulty = 1
+summary = "Give distance bounds, rather than equivalence-class robustness, on how far a learned reward is from the true one under behavioral-model misspecification with finite data."
+known = "partial"
+known_note = "Skalse & Abate 2024 give sensitivity results for some perturbations"
+source = "Skalse & Abate, \"Misspecification in Inverse Reinforcement Learning\" (sec. 5.2), 2022, https://arxiv.org/abs/2212.03201 ; Skalse & Abate, \"Quantifying the Sensitivity of Inverse Reinforcement Learning to Misspecification\", 2024, https://arxiv.org/abs/2403.06854"
+added = 2026-12-05

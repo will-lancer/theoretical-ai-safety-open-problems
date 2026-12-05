@@ -1,0 +1,1 @@
+The untrusted-monitoring safety model ignores that the generator can attack only where the monitor's collusion score is high; with many tasks the best opportunity can be far above average. Extend the model and its bound to selective attackers.

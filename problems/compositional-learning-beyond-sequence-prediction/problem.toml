@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Compositional learning beyond sequence prediction"
+ref = "A3.3"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "algorithm"
+difficulty = 2
+summary = "Extend efficient compositional learners from sequence prediction to reinforcement learning with compositional hypothesis classes, with regret bounds polynomial in description length."
+known = "open"
+known_note = "Kosoy reports attempts at efficient compositional algorithms via ambiguous learning \"haven't produced much\""
+source = "Kosoy, \"[Paper] Ambiguous Online Learning\", 2025, https://www.lesswrong.com/posts/Y9NuKpb6dsyiYFxWK/paper-ambiguous-online-learning ; Kosoy, Status 2023 (Directions 1.1-1.3), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

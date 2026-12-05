@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Prior design for singular models"
+ref = "SLT-A6"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 1
+summary = "Find a prior that minimizes the leading Bayes generalization error for a given singular model and class of true distributions, or show no prior is uniformly best."
+known = "open"
+source = "Watanabe, review"
+added = 2026-12-05

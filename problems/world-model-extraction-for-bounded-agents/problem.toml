@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "World-model extraction for bounded agents"
+ref = "E20.35"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "theorem"
+difficulty = 2
+summary = "What bound holds for world-model extraction from agents competent only on restricted goal classes, and how can extraction be made efficient?"
+known = "partial"
+known_note = "necessity and error bounds proven for goal-conditioned agents"
+source = "Richens et al., \"General agents need world models\", 2025, https://arxiv.org/abs/2506.01622"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Ontology identification / ELK as a theory problem"
+ref = "A6.18"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "concept"
+difficulty = 4
+summary = "Map an AI's internal world model to human concepts to read off what it believes, with worst-case guarantees, even when its ontology differs."
+known = "open"
+source = "ARC, \"Eliciting Latent Knowledge\" (report linked from post), 2021, https://www.lesswrong.com/posts/qHCDysDnvhteW7kRd/arc-s-first-technical-report-eliciting-latent-knowledge ; Natural latents paper motivating question, https://www.lesswrong.com/posts/Qdgo2jYAuFRMeMRJT/natural-latents-latent-variables-stable-across-ontologies"
+added = 2026-12-05

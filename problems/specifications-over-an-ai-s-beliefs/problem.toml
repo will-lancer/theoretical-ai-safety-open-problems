@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Specifications over an AI's beliefs"
+ref = "C15.11"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "concept"
+difficulty = 2
+summary = "Define specifications that refer to an AI's beliefs and say when they can be verified for black-box systems."
+known = "open"
+source = "https://arxiv.org/html/2405.06624v2"
+added = 2026-12-05

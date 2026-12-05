@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Low-likelihood attacks"
+ref = "D18.40"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 1
+summary = "When can models calibrate very low attack probabilities, and what evaluation size is needed to bound such rates?"
+known = "open"
+source = "UK AISI, Empirical Investigations into AI Monitoring and Red Teaming, https://alignmentproject.aisi.gov.uk/research-area/empirical-investigations-into-ai-monitoring-and-red-teaming"
+added = 2026-12-05

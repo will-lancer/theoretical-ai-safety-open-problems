@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Metaphilosophy: specifying correct philosophical reasoning"
+ref = "E22.26"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "concept"
+difficulty = 3
+summary = "What is philosophy, what counts as correct philosophical reasoning, and how could it be specified in an AI design?"
+known = "open"
+source = "Wei Dai, 2019, https://www.lesswrong.com/posts/rASeoR7iZ9Fokzh7L/problems-in-ai-alignment-that-philosophers-could-potentially ; Wei Dai, \"Meta Questions about Metaphilosophy\", https://www.lesswrong.com/posts/fJqP9WcnHXBRBeiBg/meta-questions-about-metaphilosophy"
+added = 2026-12-05

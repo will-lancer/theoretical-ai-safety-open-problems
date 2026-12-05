@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Matching lower bound for deep ReLU"
+ref = "SLT-B3"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 2
+summary = "Prove that the learning coefficient of a deep ReLU network is at least the known upper bound, or find a depth and width where it is strictly smaller."
+known = "open"
+source = "Nagayasu, Watanabe, deep ReLU free energy, arXiv 2303.15739"
+added = 2026-12-05

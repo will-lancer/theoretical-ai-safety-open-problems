@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Activations versus mechanisms: resolution coordinates as modes"
+ref = "MI-M7"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 2
+summary = "For deep linear networks and the toy model of superposition, relate resolution-of-singularities coordinates to singular value modes of the end-to-end map."
+known = "framing"
+added = 2026-12-05

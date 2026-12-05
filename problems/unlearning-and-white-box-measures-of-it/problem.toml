@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Unlearning and white-box measures of it"
+ref = "MI-M19"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "concept"
+difficulty = 2
+summary = "Define unlearning success as the posterior mass left in the capability basin, and show that loss-based metrics can report success while that mass stays high."
+known = "framing"
+added = 2026-12-05

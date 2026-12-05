@@ -1,0 +1,1 @@
+A model may attack with very low per-trial probability, escaping limited evaluations but striking during long deployment. When can models calibrate such tiny rates, and what evaluation size is needed to bound them?

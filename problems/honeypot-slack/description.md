@@ -1,0 +1,1 @@
+How many honeypots can a scheming monitor fail before training corrects it? The current model (each example independently causes the needed update with probability $1/n_s$) has no basis in learning theory.

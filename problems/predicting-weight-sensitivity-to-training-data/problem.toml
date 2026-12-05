@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Predicting weight sensitivity to training data"
+ref = "B10.16"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 1
+summary = "Can training-dynamics models predict how weights respond to changes in training data well enough to use in reinforcement learning training against collusion?"
+known = "open"
+source = "AISI learning theory area, training dynamics established question 1, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

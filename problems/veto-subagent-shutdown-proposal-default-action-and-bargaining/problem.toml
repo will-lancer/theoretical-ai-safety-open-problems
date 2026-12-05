@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Veto-subagent shutdown proposal: default action and bargaining power"
+ref = "A4.9"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "concept"
+difficulty = 1
+summary = "In the veto-subagent shutdown proposal, how should the default action and the bargaining power among subagents be chosen, with guarantees?"
+known = "open"
+source = "Wentworth & Lorell, \"A Shutdown Problem Proposal\", 2024, https://www.lesswrong.com/posts/PhTBDHu9PKJFmvb4p/a-shutdown-problem-proposal"
+added = 2026-12-05

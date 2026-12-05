@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Commitment under misspecified models"
+ref = "E21.38"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 2
+summary = "How should rational agents reason about commitment when their world models are misspecified, and how sensitive are games of incomplete information to misspecification?"
+known = "open"
+source = "Clifton, 2019, Sec. 7.1, https://www.alignmentforum.org/s/p947tK8CoBbdpPtyK/p/sMhJsRfLXAg87EEqT"
+added = 2026-12-05

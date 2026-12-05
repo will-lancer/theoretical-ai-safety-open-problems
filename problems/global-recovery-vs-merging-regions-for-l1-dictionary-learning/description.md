@@ -1,0 +1,3 @@
+For $k$-sparse superposition models $y=\Phi x+\xi$ with correlated supports, give necessary and sufficient conditions (in coherence, sparsity, co-occurrence ratio, solo-firing rates, noise, penalty) under which every global minimizer of the $\ell^1$ dictionary objective recovers $\Phi$, or instead merges a pair of features (absorption); and give sample complexity in the recovery region (polynomial in $m$?).
+
+Only local results known (Gribonval–Jenatton–Bach). Sharpens [SAE identifiability beyond extreme sparsity](../sae-identifiability-beyond-extreme-sparsity/)–[Training dynamics of feature absorption](../training-dynamics-of-feature-absorption/).

@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Bayesian-oracle harm bounds: tightness"
+ref = "C15.22"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "Can the Bayesian-oracle harm bound avoid underestimating risk without being so overcautious that it blocks useful actions?"
+known = "partial"
+known_note = "bounds proven with probability $1-\\delta$ in i.i.d. and non-i.i.d. settings; tradeoff between confidence and tightness"
+source = "Bengio et al., \"Can a Bayesian oracle prevent harm from an agent?\", 2024/2025, https://arxiv.org/abs/2408.05284v3 ; Bengio, \"Bounding the probability of harm from an AI to create a guardrail\", 2024, https://yoshuabengio.org/en/blog/bounding-probability-harm-ai-create-guardrail"
+added = 2026-12-05

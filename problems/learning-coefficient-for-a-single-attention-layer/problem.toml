@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Learning coefficient for a single attention layer"
+ref = "SLT-B5"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 2
+summary = "Compute the exact learning coefficient and multiplicity of a one-layer linear self-attention model trained on in-context linear regression, and then of softmax attention."
+known = "open"
+added = 2026-12-05

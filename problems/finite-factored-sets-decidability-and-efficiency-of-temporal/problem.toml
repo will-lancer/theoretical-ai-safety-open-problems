@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Finite factored sets: decidability and efficiency of temporal inference"
+ref = "A6.20"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "theorem"
+difficulty = 1
+summary = "Is it decidable whether a temporal relation follows from an orthogonality database of finite factored sets, with a size bound and an efficient algorithm?"
+known = "check"
+source = "Garrabrant, \"Temporal Inference with Finite Factored Sets\" (sec. 7.1), 2021, https://arxiv.org/abs/2109.11513"
+added = 2026-12-05

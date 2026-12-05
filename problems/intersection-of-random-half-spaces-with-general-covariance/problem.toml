@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Intersection of random half-spaces with general covariance"
+ref = "C14.10"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "algorithm"
+difficulty = 1
+summary = "Extend mechanistic estimation of the probability of lying in an intersection of random half-spaces to arbitrary covariance and learned half-spaces."
+known = "partial"
+known_note = "special covariance solved"
+source = "https://www.alignment.org/blog/competing-with-sampling/"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Can a policy keep avoiding known good actions despite occasional mistakes and gradient updates toward them? Give a model of RL dynamics that says when low-entropy, consistent exploration hacking survives training.

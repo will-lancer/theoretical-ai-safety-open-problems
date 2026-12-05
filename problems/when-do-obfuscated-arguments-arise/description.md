@@ -1,0 +1,1 @@
+Characterize when obfuscated arguments occur. Is there a naturally decomposable problem whose subproblems are hard but not "trapdoorable", and when can the honest debater generate trapdoor instances indistinguishable from the query distribution?

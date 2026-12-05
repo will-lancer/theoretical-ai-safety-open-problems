@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Defendable-not-learnable under one-way functions"
+ref = "D17.14"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "theorem"
+difficulty = 2
+summary = "Prove that if one-way functions exist, some polynomially evaluatable class is efficiently backdoor-defendable but not efficiently PAC-learnable."
+known = "open"
+source = "Christiano, Hilton, Lecomte, Xu, \"Backdoor defense, learnability and obfuscation\", 2024, https://arxiv.org/html/2409.03077"
+added = 2026-12-05

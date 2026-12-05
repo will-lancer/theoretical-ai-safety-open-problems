@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Subsystem alignment: optimization without adversarial sub-optimizers"
+ref = "A2.7"
+topic = "agent-foundations"
+area = "Embedded agency"
+kind = "concept"
+difficulty = 3
+summary = "Find a base-level optimizer that provably does not create adversarial sub-optimizers, including for restricted classes such as induction."
+known = "open"
+source = "Demski & Garrabrant, \"Embedded Agency\" (subsystem alignment), 2018, https://www.lesswrong.com/posts/i3BTagvt3HbPMx6PN/embedded-agency-full-text-version"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Joint intention and shared responsibility"
+ref = "E20.36"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "concept"
+difficulty = 1
+summary = "Formalize joint intention of composite agents, and how to split credit and blame among agents acting together."
+known = "open"
+source = "Hammond et al., \"Multi-Agent Risks from Advanced AI\", 2025, Sec. 4.3, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

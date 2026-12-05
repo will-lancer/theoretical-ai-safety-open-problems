@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Induction-like transitions in RNNs"
+ref = "B11.10"
+topic = "learning-theory"
+area = "Computational mechanics and world models"
+kind = "experiment"
+difficulty = 1
+summary = "What do recurrent networks compute in their induction-head-like phase transitions, and what is architecture-universal in belief updating?"
+known = "open"
+source = "Simplex progress report, https://www.greaterwrong.com/posts/fhkurwqhjZopx8DKK/simplex-progress-report-july-2025"
+added = 2026-12-05

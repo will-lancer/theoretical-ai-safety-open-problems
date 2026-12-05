@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Temporal inference from raw data"
+ref = "A6.22"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "algorithm"
+difficulty = 2
+summary = "Infer time and variables from a distribution on raw observably distinct worlds, without a given factorization into variables."
+known = "partial"
+known_note = "factored space models handle deterministic relations between levels"
+source = "Garrabrant, \"Temporal Inference with Finite Factored Sets\" (sec. 7.1), 2021, https://arxiv.org/abs/2109.11513 ; Garrabrant et al., \"Factored space models: Towards causality between levels of abstraction\", 2024, https://arxiv.org/abs/2412.02579"
+added = 2026-12-05

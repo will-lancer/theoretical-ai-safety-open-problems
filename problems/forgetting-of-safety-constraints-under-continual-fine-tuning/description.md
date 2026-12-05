@@ -1,0 +1,1 @@
+How fast do models forget safety constraints during continual fine-tuning, and can the forgetting rate be bounded analytically? Relatedly, why are LLMs comparatively resistant to catastrophic forgetting?

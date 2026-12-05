@@ -1,0 +1,1 @@
+Find the right formal version of the unpredictable-errors principle for heuristic estimators. Accuracy-based versions hit barriers even for simple argument classes; iterated estimation and error orthogonality nest the estimator in itself and can be met by fiat. Find variants without nesting that still pin down behavior.

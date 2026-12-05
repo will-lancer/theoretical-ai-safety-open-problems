@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "The permutation conjecture for linear mode connectivity"
+ref = "B10.47"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 2
+summary = "Prove or refute that SGD solutions, once hidden units are permuted to align, have no loss barrier on the straight line between them."
+known = "open"
+known_note = "supported empirically; only preliminary theory"
+source = "Entezari et al., The Role of Permutation Invariance in Linear Mode Connectivity, 2021, https://arxiv.org/abs/2110.06296"
+added = 2026-12-05

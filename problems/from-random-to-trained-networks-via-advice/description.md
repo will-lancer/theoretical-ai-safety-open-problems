@@ -1,0 +1,1 @@
+Estimators for random networks track only low-order deviations from Gaussianity. Can advice that says which higher-order deviations to track be updated incrementally with each gradient step, so estimation stays accurate through training ("train and explain")?

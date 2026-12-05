@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Zero-knowledge and rational neural proofs"
+ref = "D16.55"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 1
+summary = "Give a precise neural analogue of zero-knowledge in both directions and develop neural rational proofs with several provers."
+known = "open"
+source = "Hammond & Adam-Day 2025, https://arxiv.org/html/2412.08897"
+added = 2026-12-05

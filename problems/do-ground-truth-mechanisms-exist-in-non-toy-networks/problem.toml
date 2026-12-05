@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Do ground-truth mechanisms exist in non-toy networks?"
+ref = "C13.80"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 3
+summary = "When does a ground-truth, unique set of mechanisms exist for trained networks, and when can rank-one components combine unrelated computations?"
+known = "open"
+source = "https://static.goodfire.ai/vpd-blog-post/post.md ; https://arxiv.org/html/2506.20790v2"
+added = 2026-12-05

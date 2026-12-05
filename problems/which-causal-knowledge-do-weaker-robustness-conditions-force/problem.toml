@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Which causal knowledge do weaker robustness conditions force?"
+ref = "A5.7"
+topic = "agent-foundations"
+area = "Agency and goals"
+kind = "theorem"
+difficulty = 2
+summary = "For weaker robustness conditions than all local interventions, which causal relations are identifiable from the policy, and which sets of interventional queries are complete?"
+known = "open"
+source = "Richens & Everitt, \"Robust agents learn causal world models\", 2024, https://arxiv.org/abs/2402.10877 ; Levine, MAIS-O30 \"Which interventions identify which parts of the causal graph?\" and MAIS-O31, 2026, https://raw.githubusercontent.com/lionellevine/MAIS/main/open-problems/README.md"
+added = 2026-12-05

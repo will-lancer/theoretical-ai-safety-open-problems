@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Agent discovery with weaker interventions"
+ref = "E20.32"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "theorem"
+difficulty = 2
+summary = "What can be discovered about agents with limited interventions or observational data, and from non-optimal agents?"
+known = "open"
+source = "Kenton et al., \"Discovering Agents\", 2022, https://arxiv.org/html/2208.08345"
+added = 2026-12-05

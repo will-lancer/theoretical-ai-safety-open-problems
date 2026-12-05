@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Compressing nonlinear layers in compact proofs"
+ref = "C15.36"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "Compress nonlinear feature maps in MLP layers into short, checkable proof arguments beyond the modular-addition case."
+known = "partial"
+known_note = "infinite-width/quadrature view for one-layer modular addition"
+source = "Yip, Agrawal, Chan, Gross, \"Modular addition without black-boxes: compressing explanations of MLPs that compute numerical integration\", 2024, https://www.arxiv.org/abs/2412.03773"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Low-stakes alignment wants total utility within $O(\rho k \sqrt{T})$ of an aligned model, with $\rho$ the per-decision stakes and $k$ the retraining latency. The bound is proved only for convex losses; extend it to neural networks, to subjective-expectation utilities, and to regret against the final aligned model.

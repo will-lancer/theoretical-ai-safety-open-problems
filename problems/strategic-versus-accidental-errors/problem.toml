@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Strategic versus accidental errors"
+ref = "D16.6"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 1
+summary = "Formalize that blocking intentional mistakes needs weaker stability than blocking accidental ones, and prove a debate result that uses this."
+known = "open"
+source = "UK AISI, Computational Complexity Theory, https://alignmentproject.aisi.gov.uk/research-area/computational-complexity-theory"
+added = 2026-12-05

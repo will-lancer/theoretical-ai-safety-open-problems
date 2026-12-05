@@ -1,0 +1,1 @@
+Any QFT (any distribution over tempered distributions) has a neural-network description, but the proof uses countably many parameters. Which field theories are realizable at finite width, and how do universal approximation results interact with realizability at finite $N$?

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Efficient search for a cautious theory"
+ref = "C15.23"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "algorithm"
+difficulty = 2
+summary = "Find a cautious plausible theory that upper-bounds harm at run time efficiently, with guarantees the search does not miss the bound-achieving theory."
+known = "open"
+source = "https://yoshuabengio.org/en/blog/bounding-probability-harm-ai-create-guardrail"
+added = 2026-12-05

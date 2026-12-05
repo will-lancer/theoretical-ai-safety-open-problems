@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Vingean reflection / tiling agents"
+ref = "A2.1"
+topic = "agent-foundations"
+area = "Embedded agency"
+kind = "theorem"
+difficulty = 3
+summary = "How can an agent trust a successor smarter than itself, without predicting its actions, despite the Löbian obstacle to trusting one's own soundness?"
+known = "open"
+source = "Demski & Garrabrant, \"Embedded Agency\", 2018, https://www.lesswrong.com/posts/i3BTagvt3HbPMx6PN/embedded-agency-full-text-version ; Yudkowsky & Herreshoff, \"Tiling Agents for Self-Modifying AI\" (draft), https://intelligence.org/files/TilingAgentsDraft.pdf"
+added = 2026-12-05

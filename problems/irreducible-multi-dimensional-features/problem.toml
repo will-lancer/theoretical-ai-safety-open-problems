@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Irreducible multi-dimensional features"
+ref = "C13.49"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Define irreducible multi-dimensional features by intervention, close the exponential gap in capacity bounds for multi-dimensional superposition, and explain why few interpretable ones are found."
+known = "open"
+source = "Engels et al., \"Not all language model features are one-dimensionally linear\", 2024/2025, https://arxiv.org/html/2405.14860v3"
+added = 2026-12-05

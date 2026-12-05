@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Transferable attack vs. defense for generative tasks"
+ref = "D17.23"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "theorem"
+difficulty = 2
+summary = "Does every learnable generative task admit either a transferable attack or an adversarial defense at a quadratic compute gap?"
+known = "open"
+source = "Gluch, Goldwasser, Struss, \"Does More Compute Make Every Adversarial Attack Transferable?\" (formerly \"A Cryptographic Perspective on Mitigation vs. Detection in Machine Learning\"), 2025, https://arxiv.org/html/2504.20310"
+added = 2026-12-05

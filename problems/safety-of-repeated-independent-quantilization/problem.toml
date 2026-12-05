@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Safety of repeated / independent quantilization"
+ref = "A4.22"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "theorem"
+difficulty = 1
+summary = "Under what assumptions does independently quantilizing many sub-decisions of a sequential task remain safe rather than compounding cost?"
+known = "open"
+source = "Taylor, \"Quantilizers\", 2016, https://intelligence.org/files/QuantilizersSaferAlternative.pdf"
+added = 2026-12-05

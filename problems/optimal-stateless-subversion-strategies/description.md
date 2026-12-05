@@ -1,0 +1,1 @@
+A stateless model must pick attack probabilities and actions that are good across independent contexts, with no shared memory. Characterize optimal stateless strategies and their gap to stateful ones in standard control games.

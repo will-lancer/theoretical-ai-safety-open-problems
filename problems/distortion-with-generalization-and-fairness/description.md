@@ -1,0 +1,1 @@
+Extend the distortion analysis from a single state to preference generalization across states, and from average utility to fairness notions such as proportional fairness. Can a little extra information beat the lower bound?

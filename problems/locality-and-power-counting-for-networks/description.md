@@ -1,0 +1,1 @@
+Network inputs carry no spacetime, so usual locality and power counting may not apply. What notions of locality and scaling make RG meaningful for networks, and how can nonperturbative RG be run when only the IR two-point function is known?

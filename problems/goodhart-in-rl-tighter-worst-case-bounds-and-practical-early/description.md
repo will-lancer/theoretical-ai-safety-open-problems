@@ -1,0 +1,1 @@
+Karwowski et al. explain Goodharting geometrically and give worst-case-optimal early stopping. Tighten bounds using transition-matrix geometry, and find relaxations with better performance that keep guarantees; also: when does maximizing a proxy $R_1$ hurt $R_0$, in general?

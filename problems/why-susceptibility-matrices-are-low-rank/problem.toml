@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Why susceptibility matrices are low rank"
+ref = "SLT-G2"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 2
+summary = "Give a toy model where the susceptibility matrix provably has rank bounded by the number of functional modules."
+known = "open"
+source = "Baker et al., Structural Inference (arXiv 2504.18274)"
+added = 2026-12-05

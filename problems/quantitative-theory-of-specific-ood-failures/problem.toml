@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Quantitative theory of specific OOD failures"
+ref = "B12.35"
+topic = "learning-theory"
+area = "LLM-specific theory"
+kind = "theorem"
+difficulty = 2
+summary = "Explain quantitatively why out-of-distribution failures like the reversal curse and many-shot jailbreaking happen, and find the simplest toy settings where each is most likely."
+known = "open"
+source = "AISI learning theory area, generalisation established question 3, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Foreground MDPs: unifying RL and online prediction"
+ref = "A3.15"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "concept"
+difficulty = 2
+summary = "Find a learning model containing both diameter-bounded reinforcement learning and trap-free sequence prediction, with regret bounds that avoid the full diameter."
+known = "open"
+source = "Kosoy, Status 2023 (Direction 10), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

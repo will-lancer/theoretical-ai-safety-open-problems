@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Can training pressure against scheming be strengthened?"
+ref = "B9.15"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "algorithm"
+difficulty = 2
+summary = "Give a training scheme with a provable or measurable penalty on scheming cognition that does not hurt honest performance."
+known = "framing"
+source = "Carlsmith, Scheming AIs, 2023, https://arxiv.org/abs/2311.08379"
+added = 2026-12-05

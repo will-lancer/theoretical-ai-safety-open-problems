@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Removing the constant-width restriction"
+ref = "D16.31"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 1
+summary = "Can debate handle wide decompositions with non-constant fan-in efficiently, given that the estimator cost grows exponentially in the width?"
+known = "open"
+source = "Brown-Cohen et al. 2025, https://arxiv.org/html/2506.13609"
+added = 2026-12-05

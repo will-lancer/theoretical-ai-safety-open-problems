@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Joint vs. layer-by-layer activation modeling"
+ref = "C14.39"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "algorithm"
+difficulty = 2
+summary = "Find a tractable representation of the joint activation distribution that preserves correlations between layers."
+known = "open"
+source = "Hilton (ARC), \"Estimating tail risk in neural networks\", 2024, https://alignment.org/blog/estimating-tail-risk-in-neural-networks"
+added = 2026-12-05

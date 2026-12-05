@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Statistics of extrapolating control evaluations"
+ref = "D18.20"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 2
+summary = "What confidence statements are valid when estimating a small catastrophe probability over many tasks from few proxy tasks, and how should uncertainty propagate?"
+known = "open"
+source = "Korbak et al. 2025, https://arxiv.org/html/2501.17315v1"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Conjecture: in the coin world above, as width $m \to \infty$ the probability that the trained network walks away from the coin tends to 1, for every init scale. Kernel and mean-field results do not formally imply it.

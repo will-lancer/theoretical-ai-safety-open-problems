@@ -1,0 +1,1 @@
+STARC metrics give regret bounds between reward functions for finite state/action spaces. Extend to continuous spaces and to environment-independent pseudometrics with comparable guarantees; settle open properties of related canonicalizations (e.g. DARD).

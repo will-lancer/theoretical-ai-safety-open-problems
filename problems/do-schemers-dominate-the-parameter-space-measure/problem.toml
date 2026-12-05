@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Do schemers dominate the parameter-space measure?"
+ref = "B9.6"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "concept"
+difficulty = 3
+summary = "Under the parameter-space or posterior measure of a realistic architecture, do scheming solutions occupy more or less volume than non-scheming ones?"
+known = "open"
+source = "\"Counting arguments for AI doom: distilling the discussion\", LessWrong, https://lesswrong.com/posts/8mXBp87CEy8BjnqqZ/counting-arguments-for-ai-doom-distilling-the-discussion; Belrose and Pope, \"Counting arguments provide no evidence for AI doom\", 2024, https://www.greaterwrong.com/posts/YsFZF3K9tuzbfrLxo/counting-arguments-provide-no-evidence-for-ai-doom"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Is lambda monotone in the complexity of the truth?"
+ref = "SLT-B8"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 2
+summary = "For two-layer tanh networks of fixed size, decide whether a truth needing more hidden units always has a learning coefficient at least as large."
+known = "framing"
+source = "Watanabe 2009, Section 7.6"
+added = 2026-12-05

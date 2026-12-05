@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Shallow fine-tuning as motion within a basin"
+ref = "MI-M20"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 2
+summary = "Prove that fine-tuning on fewer samples than a threshold leaves the local learning coefficient unchanged, and that the basin can be re-entered with that many."
+known = "framing"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Bounds for paraphrasing and monitoring defenses against steganography"
+ref = "D17.10"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "theorem"
+difficulty = 2
+summary = "Prove bounds on how much hidden information survives paraphrasing or monitoring, as a function of paraphraser strength."
+known = "open"
+source = "UK AISI, Information Theory and Cryptography, https://alignmentproject.aisi.gov.uk/research-area/information-theory-and-cryptography ; Roger & Greenblatt, \"Preventing Language Models From Hiding Their Reasoning\", 2023, https://arxiv.org/abs/2310.18512"
+added = 2026-12-05

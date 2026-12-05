@@ -1,0 +1,1 @@
+LLM adversarial robustness lacks a formal analogue of $\ell_p$-bounded perturbations. Define scoped threat models (e.g. fixed-length prefixes, bounded sentence edits, semantic constraints on inputs) that are both meaningful and tractable to study rigorously.

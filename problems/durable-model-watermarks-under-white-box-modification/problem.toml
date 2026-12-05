@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Durable model watermarks under white-box modification"
+ref = "D19.17"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "theorem"
+difficulty = 1
+summary = "Are model weight watermarks robust to sequences of white-box modifications, with controlled error rates?"
+known = "open"
+source = "Casper et al. 2026, Sec. 4.5.1, https://arxiv.org/html/2608.07514"
+added = 2026-12-05

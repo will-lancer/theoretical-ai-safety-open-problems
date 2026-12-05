@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Is the full ARC pipeline coherent?"
+ref = "C14.24"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "concept"
+difficulty = 3
+summary = "Show that monitoring training, building advice, estimating, and optimizing against the estimate compose with a bounded alignment tax, or find an obstruction."
+known = "open"
+source = "https://www.alignment.org/blog/a-mikes-eye-view-of-arcs-research/"
+added = 2026-12-05

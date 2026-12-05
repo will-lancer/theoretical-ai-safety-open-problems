@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Emergence of agency from non-agentic parts"
+ref = "E20.5"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "concept"
+difficulty = 2
+summary = "Under what conditions does agency or a collective goal emerge from less agentic components? Give a causal or game-theoretic criterion."
+known = "open"
+source = "Everitt et al., \"Agency from a causal perspective\", 2023, https://www.alignmentforum.org/s/pcdHisDEGLbxrbSHD/p/Qi77Tu3ehdacAbBBe ; Hammond et al., \"Multi-Agent Risks from Advanced AI\", 2025, Sec. 3.6, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

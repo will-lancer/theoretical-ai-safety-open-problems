@@ -1,0 +1,1 @@
+The Legg-Hutter intelligence measure depends on the universal machine with no invariance theorem, and on a fixed reward channel. Find an agency or intelligence measure with $O(1)$-type invariance under change of reference machine.

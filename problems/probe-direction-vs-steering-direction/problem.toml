@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Probe direction vs. steering direction"
+ref = "C13.63"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Characterize the relation between the best probe direction and the best steering direction for a concept in terms of feature geometry."
+known = "partial"
+known_note = "Park et al.'s causal inner product unifies them under assumptions"
+source = "https://www.greaterwrong.com/posts/gYfpPbww3wQRaxAFD/activation-space-interpretability-may-be-doomed (comments) ; https://arxiv.org/abs/2311.03658"
+added = 2026-12-05

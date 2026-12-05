@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Time-bounded optimization"
+ref = "C15.48"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "Give training objectives that provably yield policies whose optimization is bounded in time and power, so a verified short-horizon specification stays meaningful."
+known = "open"
+source = "Charbel-Raphaël, Kolly, \"Davidad's bold plan for alignment: an in-depth explanation\", 2023, https://www.lesswrong.com/posts/jRf4WENQnhssCb6mJ/davidad-s-bold-plan-for-alignment-an-in-depth-explanation"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Solution concepts beyond Nash for learning agents"
+ref = "A3.30"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "concept"
+difficulty = 2
+summary = "Find a descriptive, tractable equilibrium notion for interacting learning agents of different origin, replacing Nash equilibrium."
+known = "open"
+source = "Kosoy, \"Desiderata for the Theory of Agents\", 2026, https://www.lesswrong.com/posts/sqjti8dxcKSvZJikd/desiderata-for-the-theory-of-agents ; Kosoy, Status 2023 (Subproblem 2.4, Directions 13-15), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

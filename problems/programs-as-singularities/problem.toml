@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Programs as singularities"
+ref = "SLT-H3"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 2
+summary = "In a smooth family of noisy program codes, bound the local learning coefficient by code length and error structure, and show two equivalent programs with different values."
+known = "framing"
+source = "Murfet, Troiani, Programs as Singularities (arXiv 2504.08075)"
+added = 2026-12-05

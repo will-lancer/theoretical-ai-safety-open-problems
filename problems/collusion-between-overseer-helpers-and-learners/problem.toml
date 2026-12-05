@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Collusion between overseer helpers and learners"
+ref = "E20.30"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "theorem"
+difficulty = 2
+summary = "How can helper agents in recursive weak-to-strong oversight be kept from cooperating with the agents they oversee?"
+known = "open"
+source = "Everitt et al., \"Reward Hacking from a Causal Perspective\", https://www.alignmentforum.org/s/pcdHisDEGLbxrbSHD/p/aw5nqamqtnDnW8w9u"
+added = 2026-12-05

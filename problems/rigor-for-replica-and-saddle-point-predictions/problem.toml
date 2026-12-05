@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Rigor for replica and saddle-point predictions"
+ref = "B10.65"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 3
+summary = "Make field-theory predictions for networks rigorous in at least one deep-network setting, covering resummations, saddle points with imaginary contours, and replica continuation."
+known = "open"
+source = "Ringel et al. 2025, Sections 1.9 and 1.10, https://arxiv.org/html/2502.18553v3; Bordelon and Pehlevan, https://ar5iv.labs.arxiv.org/html/2205.09653 (\"not entirely rigorous\")"
+added = 2026-12-05

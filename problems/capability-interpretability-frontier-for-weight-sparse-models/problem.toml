@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Capability-interpretability frontier for weight-sparse models"
+ref = "C13.81"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Characterize the capability cost frontier of weight sparsity: is there a lower bound, and does it shrink with width?"
+known = "open"
+source = "Gao et al., \"Weight-sparse transformers have interpretable circuits\", 2025, https://arxiv.org/html/2511.13653v1"
+added = 2026-12-05

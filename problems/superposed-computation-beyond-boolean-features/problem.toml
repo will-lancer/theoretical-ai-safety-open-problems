@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Superposed computation beyond Boolean features"
+ref = "C13.9"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Extend computation-in-superposition constructions and bounds from sparse Boolean features to continuous-valued features and general functions."
+known = "open"
+source = "https://arxiv.org/html/2409.15318v3 ; Hänni, Mendel, Vaintrob, Chan, \"Mathematical models of computation in superposition\", 2024, https://arxiv.org/abs/2408.05451"
+added = 2026-12-05

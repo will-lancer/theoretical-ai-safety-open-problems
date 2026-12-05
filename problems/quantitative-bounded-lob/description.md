@@ -1,0 +1,1 @@
+Let $F_S(k,n)$ be the longest shortest proof of a sentence $P$ with $|P|\le n$ whose reflection $\Box P\to P$ has a $k$-symbol proof. Determine its growth; Levine conjectures the overhead is polynomial.

@@ -1,0 +1,1 @@
+When groups hold internally coherent but conflicting moral judgments, no non-degenerate single policy satisfies all. Characterize exactly when aggregation yields a policy misaligned with every group, and what procedural alternatives guarantee.

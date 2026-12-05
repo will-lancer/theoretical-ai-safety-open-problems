@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Is a speed prior competitive with simplicity?"
+ref = "B9.9"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "concept"
+difficulty = 2
+summary = "Does real training impose a speed penalty large enough to counter the simplicity of deceptive models, and does real-world data favor simplicity or speed?"
+known = "open"
+source = "Hubinger, \"How likely is deceptive alignment?\", 2022, https://www.greaterwrong.com/posts/A9NxPTwbw6r6Awuwt/how-likely-is-deceptive-alignment; Carlsmith, Scheming AIs, 2023, https://arxiv.org/abs/2311.08379"
+added = 2026-12-05

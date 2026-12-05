@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Foundations of safe Pareto improvements under beliefs"
+ref = "E21.29"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "concept"
+difficulty = 2
+summary = "Are safe Pareto improvements compelling for agents with probabilistic beliefs who maximize expected utility? Clarify the conceptual foundations."
+known = "partial"
+known_note = "DiGiovanni et al. give conditions for EU maximizers in program games"
+source = "Oesterheld, \"Safe Pareto improvements\" (CMU CSD blog), 2025, https://www.cs.cmu.edu/~csd-phd-blog/2025/safe-pareto-improvements ; DiGiovanni et al., 2024, https://arxiv.org/abs/2403.05103v2"
+added = 2026-12-05

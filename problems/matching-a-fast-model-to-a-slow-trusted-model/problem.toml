@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Matching a fast model to a slow trusted model"
+ref = "C14.36"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "concept"
+difficulty = 2
+summary = "Can circuits of a fast model be matched to the computation of a slow trusted model so that their agreement has a precise mathematical explanation?"
+known = "open"
+source = "https://www.lesswrong.com/posts/54HbdzcDR47SNNWfg/obstacles-in-arc-s-agenda-mechanistic-anomaly-detection"
+added = 2026-12-05

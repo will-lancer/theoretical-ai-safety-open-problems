@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Systematic discovery of nonlinear feature geometry"
+ref = "C13.20"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 2
+summary = "Develop principled methods to find curved, multidimensional feature manifolds without knowing the task structure, and explain how training forms them and later layers read them."
+known = "open"
+source = "MAISI, \"Interpretability and feature manifolds\", 2026, https://maisi.org/research/directions/interpretability-feature-manifolds"
+added = 2026-12-05

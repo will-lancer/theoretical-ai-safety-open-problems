@@ -1,0 +1,1 @@
+Path-specific objectives prevent all influence on a target's decision, including honest influence. Find a criterion or objective that removes deceptive influence while allowing non-deceptive persuasion.

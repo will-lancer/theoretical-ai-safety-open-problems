@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Universal jailbreak classifiers and weak-to-strong detection"
+ref = "D19.25"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "theorem"
+difficulty = 2
+summary = "State and prove, under precise definitions of alignment, that perfect universal jailbreak classifiers cannot exist and weak models cannot reliably detect jailbreaks of stronger ones."
+known = "check"
+source = "Rao, Choudhury, Aditya, \"Jailbreak Paradox: The Achilles' Heel of LLMs\" (work in progress), 2024, https://arxiv.org/abs/2406.12702"
+added = 2026-12-05

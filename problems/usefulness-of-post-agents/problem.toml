@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Usefulness of POST agents"
+ref = "A4.7"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "theorem"
+difficulty = 2
+summary = "Show that agents satisfying the shutdown preference conditions are useful unconditionally, and characterize the performance cost."
+known = "partial"
+known_note = "argued in Thornley 2025; DReST experiments only in small settings"
+source = "Thornley, \"Shutdownable Agents through POST-Agency\", 2025, https://www.lesswrong.com/posts/JuRdvZyqaFbvTPemn/shutdownable-agents-through-post-agency-1 ; Thornley et al., \"Towards Shutdownable Agents: Generalizing Stochastic Choice in RL Agents and LLMs\", 2026, https://www.lesswrong.com/posts/HX6YnHZxLWGQhrBix/towards-shutdownable-agents-generalizing-stochastic"
+added = 2026-12-05

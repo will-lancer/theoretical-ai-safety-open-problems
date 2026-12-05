@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Specificity of interpretability hypotheses"
+ref = "C13.76"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 2
+summary = "Define a measure of hypothesis specificity and a test that avoids cancellation while still grading how wrong an interpretability hypothesis is."
+known = "open"
+source = "Scheurer et al., \"Practical pitfalls of causal scrubbing\", 2023, https://alignmentforum.org/posts/DFarDnQjMnjsKvW8s/practical-pitfalls-of-causal-scrubbing ; Chan et al. (Redwood), \"Causal scrubbing\", 2022, https://www.lesswrong.com/posts/JvZhhzycHu2Yd57RN/causal-scrubbing-redwood-research"
+added = 2026-12-05

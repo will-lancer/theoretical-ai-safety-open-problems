@@ -1,0 +1,1 @@
+Protocols robust to systematic human error assume the human errs on at most an $\epsilon$-fraction of questions from some $\mu$. Which $\mu$ (natural or debate-induced), how to set $\epsilon$, and how to check this without ground truth, are all open.

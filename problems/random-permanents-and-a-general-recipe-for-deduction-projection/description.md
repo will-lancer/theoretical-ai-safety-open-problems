@@ -1,0 +1,1 @@
+Deduction-projection estimators with kernel diagonalization match sampling for half-spaces and #3-SAT when there is enough symmetry (Gelfand pairs), but lose to sampling on random $\{0,1\}$-permanents. Is there a general recipe without symmetry, and can sampling be matched for permanents?

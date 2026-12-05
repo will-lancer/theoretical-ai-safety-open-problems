@@ -1,0 +1,1 @@
+In a social-choice model of collective decisions, AI erodes agency by disenfranchising humans, enfranchising AIs, and controlling the agenda. Characterize the dynamics toward the end state where one minimal coalition is decisive for all choices, and when the trajectory becomes irreversible.

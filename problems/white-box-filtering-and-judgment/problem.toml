@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "White-box filtering and judgment"
+ref = "D17.21"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "theorem"
+difficulty = 2
+summary = "What can white-box filters, or filters stronger than the model, provably achieve for filtering and judgment?"
+known = "open"
+source = "Ball et al. 2025, https://arxiv.org/html/2507.07341v1"
+added = 2026-12-05

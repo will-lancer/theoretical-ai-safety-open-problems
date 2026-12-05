@@ -1,0 +1,1 @@
+Critch defines boundaries of living or agentic systems as directed Markov blankets and proposes "respect boundaries" as a safety property. Formalize when a system's boundary is preserved and turn boundary-respect into a usable, provable constraint.

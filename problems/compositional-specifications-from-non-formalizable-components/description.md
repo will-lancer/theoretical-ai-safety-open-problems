@@ -1,0 +1,1 @@
+System-level safety may be specifiable even when components are not. Give a theory of compositional specification with inferred interface contracts for components (including neural ones) that lack formal specs.

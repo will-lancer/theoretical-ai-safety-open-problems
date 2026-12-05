@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Belief representations in suboptimal predictors"
+ref = "B11.6"
+topic = "learning-theory"
+area = "Computational mechanics and world models"
+kind = "theorem"
+difficulty = 2
+summary = "How does the represented geometry change when the model is not an optimal predictor? Give a stability result in terms of excess loss."
+known = "open"
+source = "Shai et al. 2024, https://arxiv.org/html/2405.15943"
+added = 2026-12-05

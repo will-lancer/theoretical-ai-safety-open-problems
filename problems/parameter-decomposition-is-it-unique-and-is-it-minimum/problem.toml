@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Parameter decomposition: is it unique, and is it minimum description length?"
+ref = "C13.41"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Give conditions for uniqueness of parameter decomposition and a minimum-description-length characterization of whether independent subcomponents give the shortest description of the network's function."
+known = "open"
+source = "Bushnaq, Braun, Sharkey, \"Stochastic parameter decomposition\", 2025, https://arxiv.org/html/2506.20790v2"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Consequences of POST and Timestep Dominance (Audere-type theorems)"
+ref = "A4.3"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "theorem"
+difficulty = 1
+summary = "Trace all implications of the shutdown-preference conditions and determine whether any further impossibility theorem rules them out."
+known = "open"
+source = "Thornley, \"The Shutdown Problem: Incomplete Preferences as a Solution\" (sec. 21.2), 2024, https://www.lesswrong.com/posts/YbEbwYWkf8mv9jnmi/the-shutdown-problem-incomplete-preferences-as-a-solution ; Thornley, \"Shutdownable Agents through POST-Agency\", 2025, https://www.lesswrong.com/posts/JuRdvZyqaFbvTPemn/shutdownable-agents-through-post-agency-1"
+added = 2026-12-05

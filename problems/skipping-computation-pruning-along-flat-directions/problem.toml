@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Skipping computation: pruning along flat directions"
+ref = "MI-M28"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 2
+summary = "Prove that pruning along flat zero-set directions of order k at a minimum preserves the loss to order epsilon to the power 1/(2k)."
+known = "framing"
+source = "Urdshals et al., Compressibility measures complexity, arXiv 2510.12077"
+added = 2026-12-05

@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Approximate SPIs"
+ref = "E21.32"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 1
+summary = "Under uncertainty about utilities, define approximate safe Pareto improvements and determine whether reasoning about them is harder. Which weak, widely available interventions still yield them?"
+known = "partial"
+known_note = "token games with utility burning/transfer characterized in 2026"
+source = "Oesterheld, 2025, https://www.cs.cmu.edu/~csd-phd-blog/2025/safe-pareto-improvements ; Sauerberg and Oesterheld, \"Expanding and Evaluating the Applicability of Safe Pareto Improvements\", 2026, https://arxiv.org/abs/2611.23614"
+added = 2026-12-05

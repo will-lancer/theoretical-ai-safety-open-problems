@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Low-probability estimation without finding positive samples"
+ref = "C14.33"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "algorithm"
+difficulty = 3
+summary = "Give estimators of rare-output probabilities with worst-case guarantees that do not rely on finding inputs triggering the output."
+known = "open"
+source = "Wu, Hilton, \"Estimating the probabilities of rare outputs in language models\", 2024, https://arxiv.org/abs/2410.13211"
+added = 2026-12-05

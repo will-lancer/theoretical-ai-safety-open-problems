@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Linear mode connectivity beyond two layers"
+ref = "B10.68"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 2
+summary = "Prove that the permutation-aligned linear mode connectivity barrier shows double descent and decays with width for deep networks and other architectures, beyond two-layer ReLU nets."
+known = "partial"
+source = "Zhan, Li, Wu, Analyzing the Role of Permutation Invariance in Linear Mode Connectivity, 2025, https://arxiv.org/abs/2503.06001"
+added = 2026-12-05

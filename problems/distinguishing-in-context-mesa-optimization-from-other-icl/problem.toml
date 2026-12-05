@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Distinguishing in-context mesa-optimization from other ICL"
+ref = "B10.30"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "concept"
+difficulty = 2
+summary = "For which mesa-objectives do language-trained transformers perform mesa-optimization, and how can it be distinguished from pattern matching?"
+known = "open"
+source = "Anwar et al. 2024, Section 2.1, https://arxiv.org/html/2404.09932; von Oswald et al., https://arxiv.org/abs/2309.05858"
+added = 2026-12-05

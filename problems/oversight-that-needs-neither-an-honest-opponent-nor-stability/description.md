@@ -1,0 +1,1 @@
+With signed oracle answers, oracle-aided computation can be verified without an honest opponent or robustness assumptions. Can a practical oversight protocol be built this way, and what replaces signing when the judge is a human or a learned reward model?

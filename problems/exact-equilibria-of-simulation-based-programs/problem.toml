@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Exact equilibria of simulation-based programs"
+ref = "E21.8"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 2
+summary = "Exactly which equilibria can simulation-based programs reach without shared randomness, and are all strictly Pareto-optimal, strictly individually rational two-player profiles attainable?"
+known = "partial"
+known_note = "folk theorem with shared randomness; partial characterization without; Conjecture 1 in appendix"
+source = "Cooper, Oesterheld, Conitzer, \"Characterising Simulation-Based Program Equilibria\", AAAI 2025, https://arxiv.org/pdf/2412.14570"
+added = 2026-12-05

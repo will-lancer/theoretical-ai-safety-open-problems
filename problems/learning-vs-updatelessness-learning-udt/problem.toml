@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Learning vs. updatelessness (Learning-UDT)"
+ref = "A1.4"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "theorem"
+difficulty = 2
+summary = "Under what conditions is updateless decision theory compatible with eventual learning, using a rich prior that avoids traps and handles iterated counterfactual muggings?"
+known = "open"
+source = "Demski, \"In Defense of Open-Minded UDT\" (stated open problem), 2024, https://www.lesswrong.com/posts/p8zxx9pZvMRcoqZDm/in-defense-of-open-minded-udt"
+added = 2026-12-05

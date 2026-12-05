@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Specification problem for patterning"
+ref = "B8.14"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "concept"
+difficulty = 2
+summary = "How can an informal alignment target be turned into formal constraints on observables so that patterning can steer training toward it?"
+known = "open"
+source = "Resolution, \"Patterning the Toy Model of Superposition\", 2026, https://resolution.org/post/patterning-tms; Patterning: The Dual of Interpretability, https://arxiv.org/abs/2601.13548"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Bounding undetected harm by an adversary"
+ref = "E21.57"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 2
+summary = "Bound how much harm an adversarial agent can cause while staying undetected in a multi-agent system, as a function of environment and agent robustness."
+known = "open"
+source = "Hammond et al., 2025, Sec. 3.7.3, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

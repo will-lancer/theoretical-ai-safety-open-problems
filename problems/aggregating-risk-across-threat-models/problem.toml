@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Aggregating risk across threat models"
+ref = "D18.23"
+topic = "oversight"
+area = "Control"
+kind = "concept"
+difficulty = 2
+summary = "How should one bound total risk when individually acceptable risks from separate control evaluations combine and threat models interact?"
+known = "open"
+source = "Korbak et al. 2025, https://arxiv.org/html/2501.17315v1"
+added = 2026-12-05

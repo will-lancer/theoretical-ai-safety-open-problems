@@ -1,0 +1,1 @@
+Surprise accounting scores an explanation by bits of explanation plus bits of residual surprise, but needs a reference distribution (e.g. random circuits) whose choice is arbitrary, and it is unclear how to score point estimates. Give a principled choice of reference class and a formal surprise measure.

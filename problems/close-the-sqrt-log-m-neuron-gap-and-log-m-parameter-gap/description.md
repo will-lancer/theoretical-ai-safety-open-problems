@@ -1,0 +1,1 @@
+For computing $m'$ pairwise ANDs (and neural permutations) in superposition, close the gap between the $\Omega(\sqrt{m'\log m'})$ neuron lower bound and the $O(\sqrt{m'}\log m')$ upper bound, and between $\Omega(m'\log m')$ and $O(m'\log^2 m')$ parameters.

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Expressivity vs. efficiency trade-off in stringological prediction"
+ref = "A3.2"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "theorem"
+difficulty = 1
+summary = "Is the trade-off between expressivity and prediction speed forced, or can one get arithmetic-repetition-level expressivity with quasilinear-time, polylog-space prediction?"
+known = "open"
+source = "Kosoy, \"[Paper] Stringological sequence prediction III\", 2026, https://www.lesswrong.com/posts/virawHQekJsozwotz/paper-stringological-sequence-prediction-iii"
+added = 2026-12-05

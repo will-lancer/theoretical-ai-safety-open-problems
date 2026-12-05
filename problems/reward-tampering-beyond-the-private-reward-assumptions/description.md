@@ -1,0 +1,1 @@
+Current-RF optimization and uninfluenceable learning remove tampering incentives under assumptions (private reward function, not informative of transitions). Give designs with guarantees when these fail, and when reward inputs (observations) can be tampered with.

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Control games that include usefulness and cost"
+ref = "D18.13"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 2
+summary = "Extend auditing-allocation games to optimize safety jointly with usefulness and monitor cost, and characterize the resulting frontier."
+known = "open"
+source = "Terekhov et al. 2025, https://arxiv.org/html/2506.05296 ; Bhatt et al. 2025, https://arxiv.org/html/2504.10374v1"
+added = 2026-12-05

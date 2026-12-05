@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Complexity of SPIs in richer game models"
+ref = "E21.30"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 1
+summary = "Determine the complexity of finding safe Pareto improvements for concise, extensive-form and partially observable stochastic games, and for new intervention types such as budgeted payments."
+known = "open"
+known_note = "NP-completeness known for the original setting"
+source = "Oesterheld, 2025, https://www.cs.cmu.edu/~csd-phd-blog/2025/safe-pareto-improvements"
+added = 2026-12-05

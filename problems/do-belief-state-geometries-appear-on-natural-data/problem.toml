@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Do belief-state geometries appear on natural data?"
+ref = "C13.21"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Does a structure corresponding to belief-state geometry exist in models trained on natural data, and can it be identified?"
+known = "open"
+source = "https://maisi.org/research/directions/interpretability-feature-manifolds ; Shai et al., \"Transformers represent belief state geometry in their residual stream\", 2024, https://arxiv.org/abs/2405.15943"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Timestep Dominance rules out trying to prevent shutdown, but not preventing it as a side effect (e.g. building on top of the button). Find conditions or extra principles that rule out incidental prevention.

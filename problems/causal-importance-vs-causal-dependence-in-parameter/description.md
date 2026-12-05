@@ -1,0 +1,1 @@
+Per-layer causal importance can differ from true causal dependence (self-repair, influence from later layers, inactive mechanisms). Define importance so it matches causal dependence and analyze the faithfulness/minimality/simplicity tradeoff without idealizations.

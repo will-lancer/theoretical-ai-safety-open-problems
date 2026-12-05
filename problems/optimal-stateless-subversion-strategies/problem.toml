@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Optimal stateless subversion strategies"
+ref = "D18.17"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 1
+summary = "Characterize optimal stateless subversion strategies and their gap to stateful strategies in standard control games."
+known = "open"
+source = "Mallen et al. 2024, https://arxiv.org/abs/2412.12480"
+added = 2026-12-05

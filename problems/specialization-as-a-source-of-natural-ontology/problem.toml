@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Specialization as a source of natural ontology"
+ref = "A6.11"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "theorem"
+difficulty = 2
+summary = "Formalize and prove when convex production or utility drives optimized systems to specialize, producing natural ontological boundaries between parts."
+known = "framing"
+source = "Wentworth, \"Specialization is a Driver of Natural Ontology\", 2026, https://www.lesswrong.com/posts/kczTWgMAxXczmBRyj/specialization-is-a-driver-of-natural-ontology"
+added = 2026-12-05

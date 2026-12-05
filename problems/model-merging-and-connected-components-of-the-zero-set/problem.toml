@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Model merging and connected components of the zero set"
+ref = "MI-M26"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 2
+summary = "Characterize the connected components of the zero set of the loss for two-layer tanh networks, up to permutation and sign symmetry."
+known = "check"
+source = "Farrugia-Roberts, path-connectivity of reducible tanh networks"
+added = 2026-12-05

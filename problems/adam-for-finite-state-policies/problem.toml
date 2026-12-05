@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "ADAM for finite-state policies"
+ref = "A3.22"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "theorem"
+difficulty = 1
+summary = "For deterministic finite-state policies, is the known upper bound on the agency measure near tight, and is linear growth attained for infinitely many sizes?"
+known = "open"
+source = "Kosoy, Status 2023 (Direction 17.4, stated as open problem), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

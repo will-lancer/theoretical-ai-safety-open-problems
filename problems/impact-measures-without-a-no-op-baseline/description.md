@@ -1,0 +1,1 @@
+Attainable utility preservation penalizes change in the ability to optimize auxiliary goals relative to inaction. Define impact penalties with guarantees when no no-op action exists or effects are distant from the auxiliary value estimates.

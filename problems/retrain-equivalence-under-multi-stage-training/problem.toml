@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Retrain equivalence under multi-stage training"
+ref = "D19.11"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "concept"
+difficulty = 2
+summary = "What is the right definition of unlearning for multi-stage training, and can path-aware methods achieve retrain equivalence?"
+known = "partial"
+known_note = "impossibility for path-oblivious local methods shown in the paper"
+source = "Yu, He, Goyal, Arora, \"On the Impossibility of Retrain Equivalence in Machine Unlearning\", 2025, https://arxiv.org/abs/2510.16629"
+added = 2026-12-05

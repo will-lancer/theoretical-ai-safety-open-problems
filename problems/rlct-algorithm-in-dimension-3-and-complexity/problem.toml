@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "RLCT algorithm in dimension 3, and complexity"
+ref = "SLT-B7"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "algorithm"
+difficulty = 2
+summary = "Design a provably correct algorithm for the real log canonical threshold of polynomials in three variables, and settle the complexity of deciding whether it is at most a given value."
+known = "open"
+source = "Lin 2011"
+added = 2026-12-05

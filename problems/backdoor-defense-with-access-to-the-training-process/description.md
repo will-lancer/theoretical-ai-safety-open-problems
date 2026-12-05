@@ -1,0 +1,1 @@
+Variants of the defendability game where the defender sees the training process or data, or the attacker is constrained like gradient descent. Does this make defense against informally obfuscated (deceptively aligned) models feasible?

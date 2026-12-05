@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "The size of the deceptive-versus-aligned gap"
+ref = "B9.13"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "concept"
+difficulty = 2
+summary = "How many bits of optimization separate a deceptively aligned model from an aligned one under a given training setup? Define this quantity."
+known = "open"
+source = "Hubinger, \"How likely is deceptive alignment?\", https://www.greaterwrong.com/posts/A9NxPTwbw6r6Awuwt/how-likely-is-deceptive-alignment"
+added = 2026-12-05

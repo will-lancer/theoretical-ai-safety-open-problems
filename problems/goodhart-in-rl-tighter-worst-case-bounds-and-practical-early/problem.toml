@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Goodhart in RL: tighter worst-case bounds and practical early stopping"
+ref = "A7.5"
+topic = "agent-foundations"
+area = "Value learning and specification"
+kind = "theorem"
+difficulty = 2
+summary = "Can worst-case Goodhart bounds in reinforcement learning be tightened using transition geometry, and when in general does maximizing a proxy hurt the true reward?"
+known = "partial"
+source = "Karwowski et al., \"Goodhart's Law in Reinforcement Learning\", 2023, https://arxiv.org/abs/2310.09144"
+added = 2026-12-05

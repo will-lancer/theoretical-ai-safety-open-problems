@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Are minimal circuits deceptive?"
+ref = "B9.10"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "theorem"
+difficulty = 1
+summary = "Is the fastest minimal-circuit solver of a task ever deceptive? Give a clean theorem with exact assumptions."
+known = "partial"
+known_note = "informal counterexample to the hoped-for conjecture"
+source = "Hubinger, \"Are minimal circuits deceptive?\", 2019, https://www.lesswrong.com/posts/fM5ZWGDbnjb7ThNKJ/are-minimal-circuits-deceptive"
+added = 2026-12-05

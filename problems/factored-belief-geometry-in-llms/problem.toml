@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Factored belief geometry in LLMs"
+ref = "B11.12"
+topic = "learning-theory"
+area = "Computational mechanics and world models"
+kind = "experiment"
+difficulty = 1
+summary = "Is belief geometry represented in factored form when the data is a product of independent processes, and can it be found in language model activations?"
+known = "open"
+source = "Simplex progress report, https://www.greaterwrong.com/posts/fhkurwqhjZopx8DKK/simplex-progress-report-july-2025"
+added = 2026-12-05

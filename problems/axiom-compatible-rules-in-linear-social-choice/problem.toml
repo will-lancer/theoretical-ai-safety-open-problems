@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Axiom-compatible rules in linear social choice"
+ref = "E22.1"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 2
+summary = "Which social-choice axioms can linear aggregation rules satisfy jointly, and how can Kemeny, Copeland and plurality be converted with their properties kept?"
+known = "partial"
+known_note = "Bradley–Terry fails Pareto and pairwise majority; leximax Copeland subject to PO satisfies both; linear Kemeny keeps separability but loses PO"
+source = "Ge et al., \"Axioms for AI Alignment from Human Feedback\", NeurIPS 2024, Sec. 5, https://arxiv.org/pdf/2405.14758"
+added = 2026-12-05

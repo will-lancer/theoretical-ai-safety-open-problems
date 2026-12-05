@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Accuracy of SGLD estimates of nu"
+ref = "SLT-C3"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "estimator"
+difficulty = 1
+summary = "Measure the bias of SGLD-based estimates of the singular fluctuation on models with known values, and prove consistency of the estimator for normal crossing losses."
+known = "open"
+source = "Murfet, AXRP episode 31"
+added = 2026-12-05

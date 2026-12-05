@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Why does narrow fine-tuning cause broad misalignment?"
+ref = "B12.1"
+topic = "learning-theory"
+area = "LLM-specific theory"
+kind = "theorem"
+difficulty = 3
+summary = "Explain fully when and why narrow fine-tuning causes broad misalignment, and why the effect is inconsistent across samples."
+known = "partial"
+known_note = "persona-feature account: Wang et al. 2025, <https://arxiv.org/html/2506.19823>"
+source = "Betley et al., Emergent Misalignment, 2025, https://arxiv.org/abs/2502.17424"
+added = 2026-12-05

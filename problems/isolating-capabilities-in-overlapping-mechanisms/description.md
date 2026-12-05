@@ -1,0 +1,1 @@
+When knowledge or capabilities share mechanisms, is it possible to remove one without the others? Give conditions on mechanism overlap under which unlearning is possible, and say whether finetuning only makes shallow edits.

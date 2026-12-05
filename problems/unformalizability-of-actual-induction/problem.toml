@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Unformalizability of \"actual\" induction"
+ref = "A2.15"
+topic = "agent-foundations"
+area = "Embedded agency"
+kind = "concept"
+difficulty = 2
+summary = "Is there a sense in which a formal universal prior is good enough, and is reference-machine dependence of complexity a real subjectivity?"
+known = "open"
+source = "Wei Dai, \"Open Problems Related to Solomonoff Induction\", 2012, https://www.lesswrong.com/posts/fC248GwrWLT4Dkjf6/open-problems-related-to-solomonoff-induction"
+added = 2026-12-05

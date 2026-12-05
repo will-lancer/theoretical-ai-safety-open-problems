@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Exact identified set for two-variable causal models"
+ref = "C13.116"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Give the semialgebraic condition under which behavior determines a two-variable causal model, the first-order radius constant, and matching finite-sample bounds."
+known = "partial"
+known_note = "partial solution pending review for O34"
+source = "MAIS-O34, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O34.md ; MAIS-O35, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O35.md"
+added = 2026-12-05

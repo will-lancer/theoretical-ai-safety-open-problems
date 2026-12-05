@@ -1,0 +1,1 @@
+Sparse dictionary learning has many zero-loss solutions when overcomplete, some not recovering true features, and many spurious partial minima. Give a selection criterion that picks ground truth and an algorithm that provably escapes spurious minima.

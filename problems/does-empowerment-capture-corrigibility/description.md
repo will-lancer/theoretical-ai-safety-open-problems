@@ -1,0 +1,1 @@
+Is "empower the principal over the agent's actions and their consequences" equivalent to general empowerment once nearly everything is a consequence? Can one prove, in Harms' framework, that any pressure on the principal not stemming from their values is disempowering?

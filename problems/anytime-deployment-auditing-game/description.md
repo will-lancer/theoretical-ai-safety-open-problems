@@ -1,0 +1,1 @@
+Optimal audit allocation is solved for a known horizon (front-load audits; attacker rate $\Theta(1/N)$). Give a full theory when the horizon is unknown or infinite, where a patient attacker eventually wins under pure monitoring.

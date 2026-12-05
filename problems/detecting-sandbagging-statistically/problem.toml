@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Detecting sandbagging statistically"
+ref = "D18.31"
+topic = "oversight"
+area = "Control"
+kind = "algorithm"
+difficulty = 2
+summary = "Give statistical tests with false-positive guarantees that detect a model deliberately underperforming."
+known = "open"
+source = "Greenblatt 2025, https://www.lesswrong.com/posts/abmzgwfJA9acBoFEX/notes-on-countermeasures-for-exploration-hacking-aka ; Stastny & Shlegeris 2025, https://blog.redwoodresearch.org/p/misalignment-and-strategic-underperformance"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+A 2025 preprint claims $\varepsilon$-safety checking is coNP-complete for expressive policy classes and that the safe set has measure zero in ReLU parameter space. Verify (ideally in Lean) which claims hold and under what assumptions.

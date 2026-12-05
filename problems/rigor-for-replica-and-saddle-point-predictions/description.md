@@ -1,0 +1,1 @@
+Field-theory predictions for networks rely on resummations, saddle points with possibly imaginary contours, and replica continuation whose uniqueness is unproven. Make these predictions rigorous in at least one deep-network setting.

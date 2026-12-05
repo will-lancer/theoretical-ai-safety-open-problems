@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Parameter-space worst case for unfinetunable models"
+ref = "D19.38"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "concept"
+difficulty = 2
+summary = "Is there a principled way to bound worst-case fine-tuning attacks on tamper-resistant models, rather than sampling hyperparameters?"
+known = "open"
+source = "Rando et al. 2025, https://arxiv.org/html/2502.02260 ; Casper et al. 2026, https://arxiv.org/html/2608.07514"
+added = 2026-12-05

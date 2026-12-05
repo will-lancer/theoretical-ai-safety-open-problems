@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Löb's theorem by direct self-reference"
+ref = "E21.3"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 1
+summary = "Can Löb's theorem be proven by direct self-reference citing its own provability, without the modal fixed-point lemma? If not, why not?"
+known = "open"
+source = "Critch, Dennis, Russell, 2022, Open Problem 1, https://ar5iv.labs.arxiv.org/html/2208.07006"
+added = 2026-12-05

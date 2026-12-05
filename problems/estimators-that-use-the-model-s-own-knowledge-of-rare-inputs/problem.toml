@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Estimators that use the model's own knowledge of rare inputs"
+ref = "C14.42"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 3
+summary = "Formalize tail-risk estimation competitive with training and show it suffices to catch deliberate catastrophic intent by a model that knows of rare inputs."
+known = "open"
+source = "https://alignment.org/blog/estimating-tail-risk-in-neural-networks"
+added = 2026-12-05

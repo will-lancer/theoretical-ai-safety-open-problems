@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "No efficient accurate merge of heuristic estimates"
+ref = "C14.26"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 1
+summary = "Prove that no efficient accurate merge of heuristic estimates exists, and decide whether an approximate merge exists for badly conditioned correlation matrices."
+known = "open"
+source = "https://alignment.org/blog/research-update-towards-a-law-of-iterated-expectations-for-heuristic-estimators"
+added = 2026-12-05

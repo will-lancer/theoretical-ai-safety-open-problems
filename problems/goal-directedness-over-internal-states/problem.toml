@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Goal-directedness over internal states"
+ref = "E20.10"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "concept"
+difficulty = 1
+summary = "Measure a neural agent's goal-directedness with respect to utility functions over its hidden states, and relate it to the behavioral measure."
+known = "open"
+source = "MacDermott et al., \"Measuring Goal-Directedness\", 2024, https://arxiv.org/html/2412.04758v1"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Sufficiency of circuit subgraphs and the right evaluation criteria"
+ref = "C13.60"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 2
+summary = "Are faithfulness, minimality, and completeness sufficient criteria for a circuit, and how should negative components and the choice of ablation be handled?"
+known = "open"
+source = "https://arxiv.org/html/2501.16496 (Sec. 2.3) ; https://transformer-circuits.pub/2025/attribution-graphs/methods.html"
+added = 2026-12-05

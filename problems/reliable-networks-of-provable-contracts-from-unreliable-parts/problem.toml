@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Reliable networks of provable contracts from unreliable parts"
+ref = "C15.41"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "Give a formal model of networks of provable contracts that stay correct under physical and software attacks, built from unreliable parts."
+known = "open"
+source = "https://arxiv.org/html/2309.01933v1 (Sec. 9)"
+added = 2026-12-05

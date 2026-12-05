@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Expressivity vs. tractability of objective formalisms"
+ref = "A7.6"
+topic = "agent-foundations"
+area = "Value learning and specification"
+kind = "theorem"
+difficulty = 2
+summary = "Which objective-specification formalisms beyond Markov rewards admit tractable optimization and reward learning, and what is the trade-off between expressivity and tractability?"
+known = "open"
+source = "Subramani et al., \"On The Expressivity of Objective-Specification Formalisms in Reinforcement Learning\", 2023, https://arxiv.org/abs/2310.11840"
+added = 2026-12-05

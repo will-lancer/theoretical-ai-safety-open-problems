@@ -1,0 +1,1 @@
+BEB shows that any behavior with nonzero probability can be triggered by a long enough prompt if alignment only suppresses it. Does a version hold under realistic assumptions on model distributions, and how should "elimination" versus "suppression" be defined?

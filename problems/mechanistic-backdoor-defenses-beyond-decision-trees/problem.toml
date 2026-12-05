@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Mechanistic backdoor defenses beyond decision trees"
+ref = "D17.16"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "algorithm"
+difficulty = 2
+summary = "Find backdoor defenses that use how a function computes, not just input-output behavior, for classes beyond decision trees."
+known = "open"
+source = "Christiano et al. 2024, https://arxiv.org/html/2409.03077"
+added = 2026-12-05

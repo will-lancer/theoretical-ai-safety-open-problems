@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Principled aggregation under uncertainty about the user's utility"
+ref = "A3.29"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "concept"
+difficulty = 2
+summary = "Find a principled rule for acting on a distribution over user utility functions, each defined only up to positive affine maps."
+known = "open"
+source = "Kosoy, \"Desiderata for the Theory of Agents\" (Aggregative), 2026, https://www.lesswrong.com/posts/sqjti8dxcKSvZJikd/desiderata-for-the-theory-of-agents"
+added = 2026-12-05

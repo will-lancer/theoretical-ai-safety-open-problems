@@ -1,0 +1,1 @@
+Cryptographic transformer circuits give backdoors the defender cannot trigger. Can any pre-deployment method (white-box or formal) detect them, and what does this imply for the offense-defense balance?

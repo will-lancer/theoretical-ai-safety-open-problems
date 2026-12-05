@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "ADAM of random policies and the hierarchy theorem"
+ref = "A3.21"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "theorem"
+difficulty = 1
+summary = "Can randomly generated policies have high agency measure, and how dense are the attainable values of that measure?"
+known = "open"
+source = "Kosoy, Status 2023 (Directions 17.2, 17.3), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

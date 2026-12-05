@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Detectors versus causes via susceptibilities"
+ref = "MI-M16"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 1
+summary = "In a toy with one computed-but-unused feature and one used feature, show their susceptibilities differ for input-only and behavior-only data shifts."
+known = "framing"
+added = 2026-12-05

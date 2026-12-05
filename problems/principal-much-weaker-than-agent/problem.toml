@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Principal much weaker than agent"
+ref = "E22.36"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "concept"
+difficulty = 2
+summary = "How do principal-agent outcomes change when the principal is far more computationally bounded than the agent, and how should \"more capable\" be modeled?"
+known = "open"
+source = "UK AISI Alignment Project, https://alignmentproject.aisi.gov.uk/research-area/economic-theory-and-game-theory"
+added = 2026-12-05

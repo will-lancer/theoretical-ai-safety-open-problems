@@ -1,0 +1,1 @@
+Find a learning model that contains both diameter-bounded RL and trap-free sequence prediction (with infinitely many states) as special cases, with regret bounds that do not scale with the full diameter.

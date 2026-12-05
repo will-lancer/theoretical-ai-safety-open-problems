@@ -1,0 +1,1 @@
+Consistency training needs the model to find which questions an answer must be consistent with. Does consistency over every fixed-size subset of questions imply global consistency (or closeness to a consistent assignment)?

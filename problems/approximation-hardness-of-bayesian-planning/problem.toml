@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Approximation hardness of Bayesian planning"
+ref = "A3.5"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "theorem"
+difficulty = 1
+summary = "Find the best polynomial-time approximation ratio for Bayes-optimal planning over deterministic MDPs with traps, and prove a matching hardness result."
+known = "open"
+source = "Kosoy, Status 2023 (Direction 7), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

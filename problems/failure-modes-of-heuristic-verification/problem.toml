@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Failure modes of heuristic verification"
+ref = "C14.3"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 3
+summary = "Can true statements with no short heuristic argument, or false statements with short convincing ones, be ruled out or characterized?"
+known = "open"
+source = "Christiano, Neyman, Xu, \"Formalizing the presumption of independence\", 2022, https://arxiv.org/abs/2211.06738 ; https://maisi.org/research/directions/heuristic-estimators"
+added = 2026-12-05

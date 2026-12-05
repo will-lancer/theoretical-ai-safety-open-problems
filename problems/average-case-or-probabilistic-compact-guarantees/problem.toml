@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Average-case or probabilistic compact guarantees"
+ref = "C15.3"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "concept"
+difficulty = 2
+summary = "Define a guarantee between worst-case proof and sampling that is both sound in a stated sense and compact."
+known = "open"
+source = "https://www.lesswrong.com/posts/bRsKimQcPTX3tNNJZ/paper-compact-proofs-of-model-performance-via-mechanistic"
+added = 2026-12-05

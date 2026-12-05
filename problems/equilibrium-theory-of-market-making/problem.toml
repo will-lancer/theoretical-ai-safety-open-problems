@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Equilibrium theory of market making"
+ref = "D16.82"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 2
+summary = "Does market making have a truthful equilibrium, what can it verify compared with debate, and how can it resist false claims and reward gaming?"
+known = "open"
+source = "Gho et al., \"From Competition to Coordination: Market Making as a Scalable Framework for Safe and Aligned Multi-Agent LLM Systems\", 2025/2026, https://arxiv.org/html/2511.17621v2"
+added = 2026-12-05

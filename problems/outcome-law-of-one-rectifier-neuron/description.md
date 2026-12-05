@@ -1,0 +1,1 @@
+For one neuron learning modular addition, determine the probabilities of death, memorization, and single-frequency alignment, their dependence on initialization scale, and whether alignment holds almost surely for softplus.

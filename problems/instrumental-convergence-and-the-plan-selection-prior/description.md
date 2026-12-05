@@ -1,0 +1,1 @@
+Turner argues instrumental convergence depends on which plans an AI's "psychology" selects, not only on the density of power-seeking plans. Formalize conditions on the plan-generating process under which hard optimization does or does not select dangerous plans.

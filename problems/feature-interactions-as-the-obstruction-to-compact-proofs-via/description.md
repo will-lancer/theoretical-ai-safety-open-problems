@@ -1,0 +1,1 @@
+Using crosscoder features for compact proofs, one error term measures feature interaction. Characterize when dictionaries with small interaction exist for a given MLP, and how small the resulting proof can be.

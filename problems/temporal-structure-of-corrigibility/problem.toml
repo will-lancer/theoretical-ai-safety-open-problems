@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Temporal structure of corrigibility"
+ref = "A4.13"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "concept"
+difficulty = 1
+summary = "Formalize why a principal's present command should override a past one, and what decision theory corrigibility implicitly assumes over time."
+known = "open"
+source = "Harms, \"5. Open Corrigibility Questions\", 2024, https://www.lesswrong.com/posts/wZjGLYp5WQwF8Y8Kk/5-open-corrigibility-questions"
+added = 2026-12-05

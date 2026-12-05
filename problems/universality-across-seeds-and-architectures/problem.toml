@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Universality across seeds and architectures"
+ref = "MI-M25"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "experiment"
+difficulty = 2
+summary = "Measure whether local learning coefficients and susceptibilities of matched structures agree across seeds, and prove a deep linear network's learned singularity type is seed-independent."
+known = "framing"
+added = 2026-12-05

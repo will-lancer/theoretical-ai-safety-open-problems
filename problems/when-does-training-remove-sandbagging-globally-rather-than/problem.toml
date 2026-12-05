@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "When does training remove sandbagging globally rather than locally"
+ref = "D18.25"
+topic = "oversight"
+area = "Control"
+kind = "concept"
+difficulty = 3
+summary = "Give conditions on model, data and optimizer under which training on off-policy demonstrations provably removes sandbagging globally rather than locally."
+known = "open"
+source = "Stastny & Shlegeris, \"Misalignment and Strategic Underperformance: An Analysis of Sandbagging and Exploration Hacking\", 2025, https://blog.redwoodresearch.org/p/misalignment-and-strategic-underperformance"
+added = 2026-12-05

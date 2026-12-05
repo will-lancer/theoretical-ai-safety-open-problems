@@ -1,0 +1,1 @@
+Weight sparsity yields smaller circuits but costs capability. Characterize the frontier: is there a lower bound on the capability cost of interpretability-inducing sparsity, and does it shrink with width?

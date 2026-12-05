@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Schumpeterian limits on accelerating growth"
+ref = "E23.23"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "theorem"
+difficulty = 1
+summary = "Do Schumpeterian creative-destruction dynamics bound AI-driven growth below the technologically feasible rate?"
+known = "open"
+source = "Trammell and Korinek, 2025, https://www.nber.org/system/files/working_papers/w31815/revisions/w31815.rev1.pdf"
+added = 2026-12-05

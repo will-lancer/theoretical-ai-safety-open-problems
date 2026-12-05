@@ -1,0 +1,1 @@
+Dynamical mean-field theory of feature learning gives perturbative finite-width corrections that fail in the rich regime (large feature-learning strength and depth). Develop a non-perturbative finite-width theory.

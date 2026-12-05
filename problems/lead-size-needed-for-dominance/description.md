@@ -1,0 +1,1 @@
+What capability lead or time lead lets one actor dominate others, and does super-exponential growth amplify small initial leads into decisive ones? Give conditions for convergence versus divergence of shares.

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "DMFT in proportional regimes and with SGD noise"
+ref = "B10.60"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 2
+summary = "Extend dynamical mean-field theory to regimes where sample count scales with width or training time scales with log width, and to one-pass stochastic gradient descent."
+known = "open"
+source = "Bordelon and Pehlevan, https://ar5iv.labs.arxiv.org/html/2205.09653"
+added = 2026-12-05

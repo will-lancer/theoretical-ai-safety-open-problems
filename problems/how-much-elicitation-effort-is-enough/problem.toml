@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "How much elicitation effort is enough"
+ref = "D18.52"
+topic = "oversight"
+area = "Control"
+kind = "concept"
+difficulty = 3
+summary = "Formalize how much elicitation effort is enough to conclude that a model lacks a capability, for inability safety cases."
+known = "open"
+source = "Google DeepMind 2025, Sec. 5.2.3, https://arxiv.org/html/2504.01849v1 ; Korbak et al. 2025, https://arxiv.org/html/2501.17315v1"
+added = 2026-12-05

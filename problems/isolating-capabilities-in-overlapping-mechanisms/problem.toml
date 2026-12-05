@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Isolating capabilities in overlapping mechanisms"
+ref = "C13.70"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Give conditions on mechanism overlap under which one capability can be removed without others, and say whether finetuning only makes shallow edits."
+known = "open"
+source = "https://arxiv.org/html/2501.16496 (Sec. 3.2.2)"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Networks built with the embedding formalism give generalized free CFTs. How can interactions be added with control of the conformal block expansion, and must every theory with conformally invariant correlators have a conventional OPE?

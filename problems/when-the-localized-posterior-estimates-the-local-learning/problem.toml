@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "When the localized posterior estimates the local learning coefficient"
+ref = "B8.31"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "estimator"
+difficulty = 1
+summary = "For which localization strengths does the localized-posterior estimate of the local learning coefficient converge to one half in a two-dimensional example?"
+known = "check"
+known_note = "the registry lists a full solution pending review, issue #10"
+source = "MAIS-O69, 2026, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O69.md"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Architectures that reduce monitorability"
+ref = "B12.24"
+topic = "learning-theory"
+area = "LLM-specific theory"
+kind = "concept"
+difficulty = 2
+summary = "Which architectures, such as latent or continuous reasoning, reduce chain-of-thought monitorability, and does the persona account predict that chain of thought stays legible?"
+known = "open"
+source = "Korbak et al. 2025, https://arxiv.org/html/2507.11473; The Persona Selection Model, https://alignment.anthropic.com/2026/psm"
+added = 2026-12-05

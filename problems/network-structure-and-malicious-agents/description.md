@@ -1,0 +1,1 @@
+Which network structures are most vulnerable to malicious agents, how do attacks propagate, and how should networks be designed to be robust? Does preferential attachment govern AI–AI interaction choices?

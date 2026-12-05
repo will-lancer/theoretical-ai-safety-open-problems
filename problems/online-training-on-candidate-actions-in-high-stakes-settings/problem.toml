@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Online training on candidate actions in high-stakes settings"
+ref = "D16.28"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 2
+summary = "Can online-learning guarantees be obtained in high-stakes settings by training on candidate actions at inference time, before execution?"
+known = "open"
+source = "UK AISI, Learning Theory, https://alignmentproject.aisi.gov.uk/research-area/learning-theory ; Christiano, \"Low-stakes alignment\", 2021, https://www.greaterwrong.com/posts/TPan9sQFuPP6jgEJo/low-stakes-alignment"
+added = 2026-12-05

@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Similarity-based cooperation beyond symmetric games"
+ref = "E21.10"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 2
+summary = "Does similarity-based cooperation lead to specific symmetric Pareto-optimal outcomes beyond symmetric additively decomposable games, and how should difference be defined in asymmetric games?"
+known = "partial"
+known_note = "uniqueness of Pareto-optimal equilibrium proven under symmetry and additive decomposability"
+source = "Oesterheld et al., \"Similarity-based cooperative equilibrium\", NeurIPS 2023, https://ar5iv.labs.arxiv.org/html/2211.14468"
+added = 2026-12-05

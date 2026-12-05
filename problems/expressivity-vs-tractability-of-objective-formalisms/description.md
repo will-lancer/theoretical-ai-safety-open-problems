@@ -1,0 +1,1 @@
+No objective-specification formalism is both maximally expressive and easy to optimize. Map the trade-off: which expressive formalisms (beyond Markov rewards) admit tractable optimization and reward learning, under natural restrictions?

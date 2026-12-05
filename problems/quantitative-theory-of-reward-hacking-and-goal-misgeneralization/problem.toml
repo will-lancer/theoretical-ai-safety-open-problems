@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Quantitative theory of reward hacking and goal misgeneralization"
+ref = "B9.36"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "concept"
+difficulty = 3
+summary = "Give formal, quantitative characterizations of reward hacking and goal misgeneralization so that their probability under a training setup can be stated and bounded."
+known = "open"
+source = "AISI learning theory area, inner alignment new question 1c, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

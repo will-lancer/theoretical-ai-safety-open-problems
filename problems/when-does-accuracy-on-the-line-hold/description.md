@@ -1,0 +1,1 @@
+The OOD accuracy of trained models often tracks ID accuracy. Necessary and sufficient conditions are known for a shift to reveal reliance on spurious features. Predict, for a given real shift, whether ID accuracy predicts OOD accuracy.

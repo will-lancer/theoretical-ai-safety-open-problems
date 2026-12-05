@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Does training against a detector break it?"
+ref = "C13.65"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 3
+summary = "Give conditions under which training against a white-box lie or misbehavior detector removes the behavior rather than only the detectable signature."
+known = "open"
+source = "https://www.alignmentforum.org/posts/dgcsY8CHcPQiZ5v8P/the-alignment-project-by-uk-aisi-interpretability"
+added = 2026-12-05

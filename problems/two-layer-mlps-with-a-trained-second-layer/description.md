@@ -1,0 +1,1 @@
+Estimate the mean output of a 2-layer MLP with random Gaussian first layer for worst-case second-layer weights $v$ (where high-order cumulants may dominate), and find a linear-time algorithm that turns the SGD transcript into advice $\pi$.

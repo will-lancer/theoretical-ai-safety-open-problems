@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Does factored cognition scale"
+ref = "D16.83"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 3
+summary = "Is there a formal model in which factored cognition provably reaches, or provably cannot reach, strong capability, given limits on passing insights as text?"
+known = "open"
+source = "Harth, \"FC final: Can Factored Cognition schemes scale?\", 2021, https://www.lesswrong.com/posts/qXgge5EYGRvddSMke"
+added = 2026-12-05

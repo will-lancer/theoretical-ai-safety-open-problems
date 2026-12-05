@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "From average-case to deployment-time error rates"
+ref = "D16.24"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 2
+summary = "Can an epsilon error rate for debate be guaranteed at deployment under distribution shift and adversarial inputs? What can be restricted in the error cases?"
+known = "open"
+source = "UK AISI, Learning Theory, https://alignmentproject.aisi.gov.uk/research-area/learning-theory ; Buhl et al. 2025, https://arxiv.org/abs/2505.03989"
+added = 2026-12-05

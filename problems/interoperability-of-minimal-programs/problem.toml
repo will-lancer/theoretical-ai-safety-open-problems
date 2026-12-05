@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Interoperability of minimal programs"
+ref = "A6.10"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "theorem"
+difficulty = 1
+summary = "Given two near-minimal programs for the same data, construct a third near-minimal program containing both structures, including with shared libraries and non-standalone components."
+known = "partial"
+source = "Wentworth, \"Toward Interoperability of Minimal Programs\", 2026, https://www.lesswrong.com/posts/Fxv3qvjk65Pehpbea/toward-interoperability-of-minimal-programs"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Safety training alone may not stop jailbreaks; inference-time alignment (reward-guided decoding with a safety reward model) helps empirically. Under what conditions does inference-time alignment give provable jailbreak robustness, and how does it interact with errors in the safety reward model?

@@ -1,0 +1,1 @@
+Two-layer ReLU nets trained by SGD learn uncorrelated features along with predictive ones and fail under shift, even when fitting a teacher that generalizes. Does this extend to deep nets, and which inductive biases prevent it?

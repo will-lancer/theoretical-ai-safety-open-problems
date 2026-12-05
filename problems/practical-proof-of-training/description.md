@@ -1,0 +1,1 @@
+Zero-knowledge proofs of training are too costly at frontier scale and only verify simple properties like data inclusion. Can one efficiently prove that a model underwent a qualitative safety intervention?

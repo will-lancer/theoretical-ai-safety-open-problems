@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Condensation vs. natural latents"
+ref = "A6.17"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "theorem"
+difficulty = 1
+summary = "Fully characterize the relation between condensation and natural latents, including approximate versions."
+known = "open"
+source = "Gillen et al., \"A summary of Condensation and its relation to Natural Latents\", 2026, https://www.lesswrong.com/posts/agw7HhW4cWjADpBgo/a-summary-of-condensation-and-its-relation-to-natural ; Demski, \"Condensation\", 2025, https://www.lesswrong.com/posts/BstHXPgQyfeNnLjjp/condensation"
+added = 2026-12-05

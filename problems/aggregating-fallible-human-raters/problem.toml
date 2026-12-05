@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Aggregating fallible human raters"
+ref = "D16.85"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "experiment"
+difficulty = 1
+summary = "Can weighting by rater confidence, pooling raters, or letting raters discuss provably reduce systematic error in oversight, and under what error models?"
+known = "open"
+source = "UK AISI, Cognitive Science research area, https://alignmentproject.aisi.gov.uk/research-area/cognitive-science"
+added = 2026-12-05

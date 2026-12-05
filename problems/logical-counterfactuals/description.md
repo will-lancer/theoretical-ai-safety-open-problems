@@ -1,0 +1,1 @@
+Give a well-defined account of "what would happen if my algorithm output $b$" when the agent can prove (or a predictor computes) that it outputs $a$. FDT's $\mathrm{do}$ on a logical variable has no construction; it is unclear it can be done within Pearl's framework at all.

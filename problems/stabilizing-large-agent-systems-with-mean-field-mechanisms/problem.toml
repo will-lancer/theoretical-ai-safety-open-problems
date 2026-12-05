@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Stabilizing large agent systems with mean-field mechanisms"
+ref = "E21.55"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "algorithm"
+difficulty = 2
+summary = "Extend adaptive mechanism design and mean-field game methods to stabilize very large populations of learning agents, with guarantees."
+known = "open"
+source = "Hammond et al., 2025, Sec. 3.4.3, https://arxiv.org/html/2502.14143 ; Cooperative AI Foundation, \"Incentivizing Cooperation Among AI Agents\", https://www.cooperativeai.com/grant-research-areas/incentivizing-cooperation-among-ai-agents"
+added = 2026-12-05

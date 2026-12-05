@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "When does optimization imply modeling?"
+ref = "A5.5"
+topic = "agent-foundations"
+area = "Agency and goals"
+kind = "theorem"
+difficulty = 2
+summary = "Characterize when bits of optimization force bits of modeling, and whether that information is present in the internal architecture and not just in actions."
+known = "partial"
+known_note = "results for optimal policies in generic environments; internal-structure claim open"
+source = "Altair et al., \"When bits of optimization imply bits of modeling: the Touchette-Lloyd theorem\", 2025, https://www.lesswrong.com/posts/6aqPCfp3wCk6CKW5J/when-bits-of-optimization-imply-bits-of-modeling-the ; \"How much information does an optimal policy contain about its environment?\", 2026, https://www.lesswrong.com/posts/cgWuXSFLQELA8Fy5X/how-much-information-does-an-optimal-policy-contain-about"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Garrabrant conjectures the fundamental theorem (orthogonality iff conditional independence in all distributions) holds for finite-dimensional factored sets; the infinite and continuous-time cases are open.

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Are susceptibilities a complete set of observables?"
+ref = "B8.18"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "concept"
+difficulty = 2
+summary = "Do susceptibilities determine the local geometry of the loss landscape, or is some structure invisible to them? How can the structure they detect be defined?"
+known = "open"
+source = "Timaeus, \"Spectroscopy at Scale\", 2026, https://timaeus.co/research/2026-04-21-spectroscopy-main"
+added = 2026-12-05

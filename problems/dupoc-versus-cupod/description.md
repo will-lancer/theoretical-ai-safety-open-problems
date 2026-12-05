@@ -1,0 +1,1 @@
+For large proof-length bound $k$, is the outcome of DUPOC($k$) against CUPOD($k$) equal to (D, C)? The question reduces to a statement that a short proof does not exist, where Gödel's second theorem does not apply directly.

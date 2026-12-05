@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Agent detection and user identification"
+ref = "A3.26"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "concept"
+difficulty = 2
+summary = "Formalize how an AI locates agents in its world model, infers their policies, and identifies the intended user."
+known = "open"
+source = "Kosoy, Status 2023 (Agent Detection, User Identification), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

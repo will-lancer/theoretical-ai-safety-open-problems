@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Curriculum-order sensitivity"
+ref = "B10.21"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 1
+summary = "For K data slices, bound or predict the variance in post-training behavior across all orderings from scale and slice statistics."
+known = "open"
+source = "AISI learning theory area, data distribution established question 4, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

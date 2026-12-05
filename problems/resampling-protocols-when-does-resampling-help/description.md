@@ -1,0 +1,1 @@
+Resampling suspicious actions helps when the attacker's continuation probability is high. Characterize the optimal resample/defer/audit policy as a function of attacker continuation strategy and trajectory length.

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "ADAM variants agree up to O(1)?"
+ref = "A3.20"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "theorem"
+difficulty = 1
+summary = "Are the two variants of the algorithmic descriptive agency measure equal to the original up to an additive constant?"
+known = "open"
+source = "Kosoy, Status 2023 (Direction 17.1, stated as open problem), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

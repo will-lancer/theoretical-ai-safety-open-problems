@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Is SAE reconstruction error structured?"
+ref = "C13.27"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "experiment"
+difficulty = 1
+summary = "What does the structured, linearly predictable sparse autoencoder reconstruction error contain, and does it shrink with dictionary size or reflect nonlinear structure?"
+known = "open"
+source = "https://arxiv.org/html/2501.16496 (Sec. 2.1.2c)"
+added = 2026-12-05

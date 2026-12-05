@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Which domains are s-supported"
+ref = "D16.14"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 1
+summary = "For which question domains does the s-supportedness assumption used in debate proofs hold, and how could one test it?"
+known = "open"
+source = "UK AISI, Computational Complexity Theory, https://alignmentproject.aisi.gov.uk/research-area/computational-complexity-theory"
+added = 2026-12-05

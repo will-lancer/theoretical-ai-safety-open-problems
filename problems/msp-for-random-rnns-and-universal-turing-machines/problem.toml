@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "MSP for random RNNs and universal Turing machines"
+ref = "C14.7"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 2
+summary = "Find a mechanistic estimator matching sampling for random RNNs, and ideally one estimator for all time-bounded Turing machines given advice."
+known = "open"
+source = "https://www.alignment.org/blog/competing-with-sampling/"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Feature learning objectives for tails"
+ref = "C14.41"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "concept"
+difficulty = 2
+summary = "Design a feature-learning loss that captures distribution differences that matter for catastrophe probability rather than typical inputs."
+known = "open"
+source = "https://alignment.org/blog/estimating-tail-risk-in-neural-networks"
+added = 2026-12-05

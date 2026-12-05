@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Inactive features and inhibition in circuit explanations"
+ref = "C13.57"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 1
+summary = "Give an attribution framework that accounts for features that do not fire and for inhibitory interactions."
+known = "open"
+source = "https://transformer-circuits.pub/2025/attribution-graphs/methods.html"
+added = 2026-12-05

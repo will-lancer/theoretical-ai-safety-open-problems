@@ -1,0 +1,1 @@
+Worst-case evaluation of tamper resistance must search a parameter space far larger than input space. Is there a principled way to bound worst-case fine-tuning attacks rather than sample hyperparameters?

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Sample sizes for control evaluations against selective attackers"
+ref = "D18.49"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 1
+summary = "What evaluation designs give tight confidence bounds on deployment safety against selective attackers with feasible sample sizes?"
+known = "open"
+source = "Ge-Wang et al. 2026, https://arxiv.org/html/2606.06529 ; Korbak et al. 2025, https://arxiv.org/html/2501.17315v1"
+added = 2026-12-05

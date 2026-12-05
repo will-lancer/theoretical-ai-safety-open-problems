@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Truthful arguments as smaller consistent sets"
+ref = "D16.26"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 2
+summary = "Is it true in any natural model that truthful explanations form smaller, more self-consistent sets than deceptive ones, so logical constraints shrink false-argument space faster?"
+known = "open"
+source = "UK AISI, Learning Theory, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

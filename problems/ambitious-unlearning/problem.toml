@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Ambitious unlearning"
+ref = "D19.33"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "algorithm"
+difficulty = 3
+summary = "Make a model behave near-identically to one never trained on the data, even after fine-tuning to elicit it."
+known = "open"
+source = "Anthropic 2025, https://alignment.anthropic.com/2025/recommended-directions/"
+added = 2026-12-05

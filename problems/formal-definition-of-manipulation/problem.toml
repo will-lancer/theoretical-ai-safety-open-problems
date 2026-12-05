@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Formal definition of manipulation"
+ref = "E20.22"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "concept"
+difficulty = 3
+summary = "Find a definition of AI manipulation with good properties, given that including intent and covertness is too strict and omitting them is too lax."
+known = "open"
+source = "Carroll et al., \"Characterizing Manipulation from AI Systems\", 2023, https://ar5iv.labs.arxiv.org/html/2303.09387"
+added = 2026-12-05

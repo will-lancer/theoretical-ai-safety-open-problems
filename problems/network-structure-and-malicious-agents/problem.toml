@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Network structure and malicious agents"
+ref = "E21.56"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 1
+summary = "Which network structures are most vulnerable to malicious agents, how do attacks propagate, and how should networks be designed for robustness?"
+known = "open"
+source = "Hammond et al., 2025, Sec. 3.2.3, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

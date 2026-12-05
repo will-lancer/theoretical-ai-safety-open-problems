@@ -1,0 +1,1 @@
+Idealized-value views (including CEV) need an idealization procedure, but many are possible and nothing independent picks one. Is there a non-circular criterion, and does self-ratification ever suffice?

@@ -1,0 +1,1 @@
+Many shutdown proposals (including utility indifference) give the agent an incentive to arrange that the button is pressed exactly on bad news. Find a principle that rules out news-managing while keeping shutdownability.

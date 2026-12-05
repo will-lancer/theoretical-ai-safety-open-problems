@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Decentralized cooperation without central mechanisms"
+ref = "E21.45"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "algorithm"
+difficulty = 2
+summary = "Design adaptive mechanisms and information structures that sustain population-level cooperation and prevent collusion without central mechanisms, with stabilizers such as circuit breakers that carry guarantees."
+known = "open"
+source = "\"Scaling AI Safety for a Multi-Agent World\", 2026, https://www.lesswrong.com/posts/xGtMyXWbNSiEAxGW6/scaling-ai-safety-for-a-multi-agent-world ; Cooperative AI Foundation, \"Incentivizing Cooperation Among AI Agents\", https://www.cooperativeai.com/grant-research-areas/incentivizing-cooperation-among-ai-agents"
+added = 2026-12-05

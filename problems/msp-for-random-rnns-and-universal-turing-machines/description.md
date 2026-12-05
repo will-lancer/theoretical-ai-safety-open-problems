@@ -1,0 +1,1 @@
+Find a mechanistic estimator matching sampling for random RNNs (weight sharing makes this hard) and, more ambitiously, a single estimator for all time-bounded Turing machines given advice (which would imply the full MSP).

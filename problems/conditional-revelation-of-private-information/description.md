@@ -1,0 +1,1 @@
+When does conditional revelation of private information (enabled by readable code) create new efficient equilibria? Can more capable agents overcome the computational limits on the revelation principle?

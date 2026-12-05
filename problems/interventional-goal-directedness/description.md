@@ -1,0 +1,1 @@
+MEG is defined on the observed distribution, so near-identical policies can get very different scores. Is there an interventional version that is robust to distribution shift and separates true goals from spurious ones?

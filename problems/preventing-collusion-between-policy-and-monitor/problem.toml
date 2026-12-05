@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Preventing collusion between policy and monitor"
+ref = "D18.5"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 2
+summary = "Design mechanisms that provably prevent an untrusted AI and an untrusted monitor from colluding, and determine how observable agents must be to each other."
+known = "open"
+source = "UK AISI, Economic Theory and Game Theory, https://alignmentproject.aisi.gov.uk/research-area/economic-theory-and-game-theory ; Bhatt et al., \"Ctrl-Z: Controlling AI Agents via Resampling\", 2025, https://arxiv.org/abs/2504.10374"
+added = 2026-12-05

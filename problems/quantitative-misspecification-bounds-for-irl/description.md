@@ -1,0 +1,1 @@
+Replace equivalence-class robustness with distance bounds: how far (in a STARC-type metric) is the learned reward from the true one under a given degree of behavioral-model misspecification, with finite data?

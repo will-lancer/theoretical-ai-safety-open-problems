@@ -1,0 +1,1 @@
+Develop reward learning with identifiability guarantees for formalisms other than Markov rewards (reward machines, LTL, limit-average, nonlinear wrappers), since many intended tasks are not Markov-expressible.

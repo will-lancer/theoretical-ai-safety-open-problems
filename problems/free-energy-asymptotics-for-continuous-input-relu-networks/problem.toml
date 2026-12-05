@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Free energy asymptotics for continuous-input ReLU networks"
+ref = "B8.33"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 2
+summary = "Prove free-energy asymptotics with a learning coefficient and multiplicity for single-hidden-layer ReLU networks on continuous inputs."
+known = "open"
+source = "MAIS-O71, 2026, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O71.md"
+added = 2026-12-05

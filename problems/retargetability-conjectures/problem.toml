@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Retargetability conjectures"
+ref = "A5.13"
+topic = "agent-foundations"
+area = "Agency and goals"
+kind = "theorem"
+difficulty = 1
+summary = "Prove the three stated conjectures on orbit tendencies, optimality-fraction lemmas, and fractional optimality-probability bounds for retargetable decision-makers."
+known = "open"
+source = "Turner & Tadepalli, \"Parametrically Retargetable Decision-Makers Tend To Seek Power\", 2022, https://arxiv.org/abs/2206.13477"
+added = 2026-12-05

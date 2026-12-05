@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Optimal memoryful control protocols"
+ref = "D18.8"
+topic = "oversight"
+area = "Control"
+kind = "algorithm"
+difficulty = 2
+summary = "What are the safety-usefulness Pareto frontiers for control protocols that depend on history, and how can they be computed?"
+known = "open"
+source = "Griffin, Thomson, Shlegeris, Abate, \"Games for AI Control\", 2024, Sec. 8, https://arxiv.org/html/2409.07985v1"
+added = 2026-12-05

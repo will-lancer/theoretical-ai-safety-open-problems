@@ -1,0 +1,1 @@
+Natural latents can change by about a million bits under a 50-bit update (tiny mixtures). Is the competitively optimal resampling latent robust to updates in general, and should robustness be part of the definition?

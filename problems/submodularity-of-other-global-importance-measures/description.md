@@ -1,0 +1,1 @@
+Global sufficient and contrastive value functions are super/submodular under feature independence. Do other importance measures (e.g. KL-based) have the same structure globally, giving approximation guarantees?

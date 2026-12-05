@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Low probability estimation for rare harmful outputs"
+ref = "D17.12"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "algorithm"
+difficulty = 3
+summary = "What are the best methods for estimating the probability of a rare output property too small to sample, and do sampling methods beat non-sampling ones?"
+known = "open"
+source = "UK AISI, Probabilistic Methods, https://alignmentproject.aisi.gov.uk/research-area/probabilistic-methods ; Wu & Hilton, \"Estimating the Probabilities of Rare Outputs in Language Models\", 2024, https://arxiv.org/abs/2410.13211"
+added = 2026-12-05

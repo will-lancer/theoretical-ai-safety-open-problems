@@ -1,0 +1,1 @@
+Does policy-gradient training stay misgeneralized even with training diversity, because the proxy policy stops visiting the states that would correct it? And what is the trade-off between misgeneralization and diversity in RL?

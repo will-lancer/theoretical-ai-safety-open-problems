@@ -1,0 +1,1 @@
+Decide whether networks literally represent more sparse features than dimensions as almost-orthogonal directions, or whether superposition is only a convenient description. State a falsifiable version.

@@ -1,0 +1,1 @@
+Historically, power grabs need many humans to cooperate. How much replacement of human roles by loyal AI is needed before human refusal stops being a check? A threshold (Granovetter-style) model is missing.

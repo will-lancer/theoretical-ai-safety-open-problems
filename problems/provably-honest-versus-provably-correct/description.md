@@ -1,0 +1,1 @@
+Prover-estimator debate gives correctness in equilibrium but says nothing when no perfect answer exists. Define a useful honesty notion (e.g. small circuits distinguish correct from incorrect runs only $O(\epsilon)$ better than chance) and find whether it allows a cheaper protocol.

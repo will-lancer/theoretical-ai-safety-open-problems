@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Boltzmann agents, partial interventions, goal-based extraction"
+ref = "C13.115"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "For Boltzmann-rational and goal-conditioned agents, decide injectivity, minimax rates, and which interventions identify which parts of the causal graph."
+known = "open"
+source = "MAIS-O29, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O29.md ; MAIS-O30, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O30.md ; MAIS-O31, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O31.md ; MAIS-O32, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O32.md ; MAIS-O33, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O33.md"
+added = 2026-12-05

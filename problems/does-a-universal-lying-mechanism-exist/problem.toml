@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Does a universal lying mechanism exist?"
+ref = "C13.64"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 2
+summary = "Is a shared universal lying representation needed for a transformative AI to avoid deception, and can intent to deceive be separated from truth and credence?"
+known = "open"
+source = "UK AISI, \"The Alignment Project: interpretability\", 2025, https://www.alignmentforum.org/posts/dgcsY8CHcPQiZ5v8P/the-alignment-project-by-uk-aisi-interpretability"
+added = 2026-12-05

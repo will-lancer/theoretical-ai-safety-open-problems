@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Structure implies compression"
+ref = "C14.13"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 3
+summary = "Prove that the average-case matching sampling principle extends to every parameter setting that is not efficiently compressible."
+known = "open"
+source = "https://www.alignment.org/blog/competing-with-sampling/ ; https://www.alignment.org/blog/mechanistic-estimation-for-wide-random-mlps/"
+added = 2026-12-05

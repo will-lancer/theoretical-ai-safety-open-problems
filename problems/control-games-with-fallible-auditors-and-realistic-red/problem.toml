@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Control games with fallible auditors and realistic red observations"
+ref = "D18.10"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 1
+summary = "Extend control game models to imperfect human auditors and to red teams that see task features, and characterize how optimal protocols change."
+known = "open"
+source = "Griffin et al. 2024, https://arxiv.org/html/2409.07985v1 ; Bhatt et al., \"Ctrl-Z\", 2025, https://arxiv.org/html/2504.10374v1"
+added = 2026-12-05

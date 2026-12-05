@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Problem of old evidence for bounded reasoners"
+ref = "A2.5"
+topic = "agent-foundations"
+area = "Embedded agency"
+kind = "concept"
+difficulty = 2
+summary = "How should a bounded reasoner who invents a new theory credit it for explaining old evidence, and what algorithm generates such theories?"
+known = "open"
+source = "Garrabrant et al., \"Logical Induction\" (Desideratum 17), 2016, https://arxiv.org/abs/1609.03543 ; Demski & Garrabrant, \"Embedded Agency\" (scale vs. tree), 2018, https://www.lesswrong.com/posts/i3BTagvt3HbPMx6PN/embedded-agency-full-text-version"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Separating malign from benign anomalies"
+ref = "C14.35"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "concept"
+difficulty = 3
+summary = "Give a definition under which anomaly detection flags tampering or deceptive defection but not benign novel events."
+known = "open"
+source = "Matolcsi, \"Obstacles in ARC's agenda: mechanistic anomaly detection\", 2025, https://www.lesswrong.com/posts/54HbdzcDR47SNNWfg/obstacles-in-arc-s-agenda-mechanistic-anomaly-detection"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Layer-by-layer activation models lose correlations between layers (e.g. $x\mapsto(x,h(x))\mapsto[h(x)=y]$ is estimated at 0.5, not 1). Find a tractable representation of the joint activation distribution (e.g. inconsistent moments managed with sum-of-squares) that fixes this.

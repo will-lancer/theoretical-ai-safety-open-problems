@@ -1,0 +1,1 @@
+Given two near-minimal programs for the same data with different internal structure, construct a third near-minimal program that contains both structures. Wentworth proves a toy version for standalone two-stage programs; the case with shared libraries and non-standalone components is open.

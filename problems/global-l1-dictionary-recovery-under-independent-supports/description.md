@@ -1,0 +1,1 @@
+Conjecture: there are absolute constants $c,C$ with $Cc<1$ such that if $\mu(pm+\log m)\le c$ and $pm+\log m\le c\sqrt{n/\log m}$ (independent supports, coefficients Unif[1,2], no noise), every global minimizer of $F_\lambda$, $\lambda<c$, $C\lambda$-recovers $\Phi$.

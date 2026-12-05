@@ -1,0 +1,1 @@
+RLHF satisfies pairwise majority and Condorcet consistency under mild assumptions but fails group preference matching. Is there an alignment method that satisfies preference matching, preference equivalence, and group preference matching at once, at reasonable data cost?

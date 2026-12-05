@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Thresholds in parametric bounded Löb"
+ref = "A2.11"
+topic = "agent-foundations"
+area = "Embedded agency"
+kind = "theorem"
+difficulty = 1
+summary = "Give explicit thresholds and admissible budget functions for the parametric bounded Löb theorem, including at logarithmic proof budgets."
+known = "open"
+source = "Levine, MAIS-O14, MAIS-O15, MAIS-O18, 2026, https://raw.githubusercontent.com/lionellevine/MAIS/main/open-problems/README.md ; Critch, \"Parametric Bounded Löb's Theorem and Robust Cooperation of Bounded Agents\", https://arxiv.org/abs/1602.04184"
+added = 2026-12-05

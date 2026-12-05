@@ -1,0 +1,1 @@
+Institutions stay aligned with humans partly because they depend on human labor and participation. Formalize this implicit alignment and show how it decays as the human share of inputs falls (e.g., states funded by AI profits rather than citizens' labor).

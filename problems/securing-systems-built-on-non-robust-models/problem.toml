@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Securing systems built on non-robust models"
+ref = "D19.21"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "theorem"
+difficulty = 2
+summary = "Can input preprocessing and output filtering make a system built on a non-robust language model secure against adaptive attacks?"
+known = "partial"
+known_note = "black-box filters provably fail for some models; Ball et al. 2025, <https://arxiv.org/html/2507.07341v1>"
+source = "Anwar et al., \"Foundational Challenges in Assuring Alignment and Safety of Large Language Models\", 2024, Q120, https://arxiv.org/html/2404.09932"
+added = 2026-12-05

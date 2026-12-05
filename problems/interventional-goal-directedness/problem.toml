@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Interventional goal-directedness"
+ref = "E20.8"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "concept"
+difficulty = 1
+summary = "Is there an interventional version of maximum-entropy goal-directedness that is robust to distribution shift and separates true goals from spurious ones?"
+known = "open"
+source = "MacDermott et al., \"Measuring Goal-Directedness\", 2024, https://arxiv.org/html/2412.04758v1"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "The agent structure problem"
+ref = "A5.4"
+topic = "agent-foundations"
+area = "Agency and goals"
+kind = "concept"
+difficulty = 3
+summary = "Does agent-like behavior, meaning robust optimization across many environments, imply agent-like internal structure such as a world model, values, and search?"
+known = "framing"
+source = "Altair, \"Towards a formalization of the agent structure problem\", 2024, https://www.lesswrong.com/posts/oxsBpx9v3bgxraiPj/towards-a-formalization-of-the-agent-structure-problem"
+added = 2026-12-05

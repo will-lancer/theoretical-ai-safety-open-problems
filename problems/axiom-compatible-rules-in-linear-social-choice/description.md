@@ -1,0 +1,1 @@
+In RLHF, reward models are linear in features, so not every ranking can be output. Which social-choice axioms are jointly achievable by linear aggregation rules, and how can classical rules (Kemeny, Copeland, plurality) be converted while keeping their properties?

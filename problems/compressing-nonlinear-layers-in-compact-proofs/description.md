@@ -1,0 +1,1 @@
+Compact proofs so far treat MLPs as black boxes or need special structure; compressing nonlinear feature maps (MLP layers) into short, checkable arguments is open beyond the modular-addition quadrature case.

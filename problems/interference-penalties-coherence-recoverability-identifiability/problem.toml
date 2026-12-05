@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Interference penalties: coherence, recoverability, identifiability"
+ref = "C13.100"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Does penalizing average interference lower worst-case coherence or make features recoverable by dictionary learning, and can regularization create identifiability?"
+known = "open"
+source = "MAIS-O44, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O44.md ; MAIS-O45, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O45.md ; MAIS-O46, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O46.md ; MAIS-O47, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O47.md"
+added = 2026-12-05

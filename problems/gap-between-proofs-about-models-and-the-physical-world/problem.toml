@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Gap between proofs about models and the physical world"
+ref = "C15.27"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "concept"
+difficulty = 3
+summary = "Is there a formal framework in which guarantees about a world model transfer to real-world outcomes with quantified loss?"
+known = "open"
+source = "https://lesswrong.com/posts/B2bg677TaS4cmDPzL/limitations-on-formal-verification-for-ai-safety"
+added = 2026-12-05

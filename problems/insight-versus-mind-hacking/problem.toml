@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Insight versus mind-hacking"
+ref = "E22.25"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "concept"
+difficulty = 2
+summary = "Find a test that separates value change through real understanding from manipulation or memetic hijacking when there is no independent truth to appeal to."
+known = "open"
+source = "Carlsmith, 2021, https://joecarlsmith.com/2021/06/21/on-the-limits-of-idealized-values"
+added = 2026-12-05

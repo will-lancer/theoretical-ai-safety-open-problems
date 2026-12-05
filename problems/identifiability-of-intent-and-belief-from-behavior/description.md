@@ -1,0 +1,1 @@
+Behavioral intent is only valid when the observer's causal model matches the agent's subjective one. When are an agent's beliefs and intentions identifiable from behavior, and how wrong can attribution be under model mismatch?

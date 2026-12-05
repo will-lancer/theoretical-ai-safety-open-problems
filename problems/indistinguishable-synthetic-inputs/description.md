@@ -1,0 +1,1 @@
+Control relies on honeypots and synthetic inputs a strong model cannot tell from real ones. When is it possible in principle for a weaker generator to produce inputs indistinguishable to a stronger discriminator?

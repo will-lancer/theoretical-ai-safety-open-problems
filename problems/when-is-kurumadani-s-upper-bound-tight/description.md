@@ -1,0 +1,3 @@
+The local learning coefficient at a parameter is the real log canonical threshold of the loss near that parameter. Kurumadani proves an upper bound for this quantity in three-layer networks. The bound is not always tight. For reduced-rank regression with $N=M=H=d$ and true rank 0, the bound gives $d^2/2$ while the exact value is $3d^2/8$ for even $d$ and $(3d^2+1)/8$ for odd $d$.
+
+Kurumadani states as open the question of when equality holds. The task is to find necessary and sufficient conditions for equality in the bound for three-layer networks. This must include the loci where Kurumadani's rank condition fails. Any answer must show the reduced-rank regression case above to be strict.

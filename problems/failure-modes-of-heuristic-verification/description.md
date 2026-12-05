@@ -1,0 +1,1 @@
+Can one rule out (or characterize) true statements with no short heuristic argument, and false statements with short convincing heuristic arguments? Which of these breaks a no-coincidence style principle?

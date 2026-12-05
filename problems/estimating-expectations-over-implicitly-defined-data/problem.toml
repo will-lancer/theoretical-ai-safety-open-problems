@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Estimating expectations over implicitly defined data distributions"
+ref = "C14.20"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "algorithm"
+difficulty = 2
+summary = "Given a prior over the data distribution's parameters, estimate expectations over the real distribution with less compute and fewer samples than forward passes."
+known = "open"
+source = "https://www.alignment.org/blog/a-mikes-eye-view-of-arcs-research/"
+added = 2026-12-05

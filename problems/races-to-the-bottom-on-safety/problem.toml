@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Races to the bottom on safety"
+ref = "E23.32"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "theorem"
+difficulty = 2
+summary = "Model the safety-speed trade-off between competing AI developers or states, including first-strike incentives, and find conditions under which cooperation on safety is stable."
+known = "framing"
+source = "MacAskill and Moorhouse, \"Preparing for the Intelligence Explosion\", 2025, https://www.forethought.org/research/preparing-for-the-intelligence-explosion"
+added = 2026-12-05

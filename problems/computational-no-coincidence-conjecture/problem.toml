@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Computational no-coincidence conjecture"
+ref = "C14.1"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 3
+summary = "Is there a polynomial-time verifier with short advice that accepts every reversible circuit with a given no-coincidence property and rejects 99 percent of random circuits?"
+known = "open"
+source = "Neyman / ARC, \"A computational no-coincidence principle\", 2025, https://www.alignment.org/blog/a-computational-no-coincidence-principle/ ; MAISI, \"Developing good heuristics\", 2026, https://maisi.org/research/directions/heuristic-estimators"
+added = 2026-12-05

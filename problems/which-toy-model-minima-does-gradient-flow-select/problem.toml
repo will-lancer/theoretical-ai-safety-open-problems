@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Which toy-model minima does gradient flow select?"
+ref = "C13.103"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Compute the probabilities that gradient flow drops, dedicates, or antipodally stores features in the smallest toy model, and solve its regularized phase diagram."
+known = "open"
+source = "MAIS-O50, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O50.md ; MAIS-O51, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O51.md"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Shard theory claims value formation is relatively architecture independent. Interpretability results suggest mechanisms, and so generalization, depend on architecture. Which is right, and in what sense?

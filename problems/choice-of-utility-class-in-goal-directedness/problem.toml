@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Choice of utility class in goal-directedness"
+ref = "E20.9"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "theorem"
+difficulty = 2
+summary = "What complexity penalty on utility functions gives a non-trivial, well-behaved goal-directedness measure, and what properties does it satisfy?"
+known = "open"
+source = "MacDermott et al., \"Measuring Goal-Directedness\", 2024, https://arxiv.org/html/2412.04758v1"
+added = 2026-12-05

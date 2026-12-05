@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Computing optimal debate judging rules"
+ref = "D16.71"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "algorithm"
+difficulty = 1
+summary = "Find natural special cases with polynomial-time optimal debate judging policies, compact representations of large debate games, and bounds for asymmetric, multi-agent, and iterated debates."
+known = "open"
+source = "Heckett & Conitzer, \"Designing Rules for Choosing a Winner in a Debate\", 2025, https://arxiv.org/html/2511.23454v1"
+added = 2026-12-05

@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Subspace patching illusions"
+ref = "C13.78"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Give sufficient conditions for a patched subspace to be faithful, given that subspace patching can act through a dormant pathway."
+known = "partial"
+known_note = "the paper outlines required evidence"
+source = "Makelov, Lange, Nanda, \"Is this the subspace you are looking for? An interpretability illusion for subspace activation patching\", 2023/2024, https://arxiv.org/abs/2311.17030v2"
+added = 2026-12-05

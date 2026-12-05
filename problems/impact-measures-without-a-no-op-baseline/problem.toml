@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Impact measures without a no-op baseline"
+ref = "A4.25"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "concept"
+difficulty = 1
+summary = "Define impact penalties with guarantees when no no-op action exists or effects are distant from the auxiliary value estimates."
+known = "open"
+source = "Turner, Ratzlaff & Tadepalli, \"Avoiding Side Effects in Complex Environments\" (future work), 2020, https://arxiv.org/abs/2006.06547 ; Turner, Hadfield-Menell & Tadepalli, \"Conservative Agency via Attainable Utility Preservation\", 2019, https://arxiv.org/abs/1902.09725"
+added = 2026-12-05

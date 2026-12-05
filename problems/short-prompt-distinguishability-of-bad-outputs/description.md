@@ -1,0 +1,1 @@
+Unexploitable search assumes every harmful output can be told apart from good ones by a prompt of length logarithmic in the output. When does this hold, and what if Bob is restricted to a weak class like $TC^0$?

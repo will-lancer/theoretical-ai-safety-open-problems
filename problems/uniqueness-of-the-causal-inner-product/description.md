@@ -1,0 +1,1 @@
+The causal inner product of Park et al. is fixed only up to a diagonal matrix $D$ and needs an assumption about uncorrelated concepts. Is there a principle that singles out one inner product on representation space?

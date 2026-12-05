@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Bridging sparse and dense models"
+ref = "C13.82"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 2
+summary = "When can an interpretable sparse model be bridged to a dense model so that explanations provably transfer?"
+known = "open"
+source = "https://arxiv.org/html/2511.13653v1"
+added = 2026-12-05

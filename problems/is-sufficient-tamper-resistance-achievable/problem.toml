@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Is sufficient tamper resistance achievable"
+ref = "D19.15"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "theorem"
+difficulty = 3
+summary = "Is there any training scheme whose safeguards provably survive a bounded-compute tampering adversary, or is there an impossibility result?"
+known = "open"
+source = "Casper et al. 2026, Sec. 4.2.1 and 4.3.2, https://arxiv.org/html/2608.07514 ; Tamirisa et al., \"Tamper-Resistant Safeguards for Open-Weight LLMs\", 2024, https://arxiv.org/abs/2408.00761"
+added = 2026-12-05

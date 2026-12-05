@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Do incomplete-preference agents stay incomplete? (trammelling)"
+ref = "A4.2"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "theorem"
+difficulty = 2
+summary = "Bound how much agents with preferential gaps become trammelled into acting as if complete, and whether they keep gaps under reflection, training, or self-modification."
+known = "open"
+source = "Thornley, \"The Shutdown Problem: Incomplete Preferences as a Solution\" (sec. 21.1), 2024, https://www.lesswrong.com/posts/YbEbwYWkf8mv9jnmi/the-shutdown-problem-incomplete-preferences-as-a-solution"
+added = 2026-12-05

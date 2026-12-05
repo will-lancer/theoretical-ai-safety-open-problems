@@ -1,0 +1,1 @@
+Prove that the average-case MSP extends to every parameter setting that is not efficiently compressible, i.e. that "structure implies efficient compression". Treat trained weights as typical draws from a structured distribution supplied by advice; footnoted obstacles involve one-way functions of the weights.

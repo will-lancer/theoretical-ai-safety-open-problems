@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Decisive coalitions as a measure of human agency"
+ref = "E23.9"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "theorem"
+difficulty = 2
+summary = "Characterize the dynamics toward the state where one minimal coalition decides everything, and when this is irreversible, in a social-choice model of eroding human agency."
+known = "partial"
+known_note = "model and metrics proposed; dynamics and irreversibility results not shown on the page"
+source = "Moon and Boudreaux, \"A Formal Model of How Artificial Intelligence Erodes Human Agency\", RAND, 2026, https://www.rand.org/pubs/research_reports/RRA4817-1.html"
+added = 2026-12-05

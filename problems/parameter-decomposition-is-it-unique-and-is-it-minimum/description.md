@@ -1,0 +1,1 @@
+SPD/APD decompose weights into components summing to the weights, but the decomposition is not unique and it is unknown whether independent subcomponents give the shortest description of the network's function. Give conditions for uniqueness and an MDL characterization.

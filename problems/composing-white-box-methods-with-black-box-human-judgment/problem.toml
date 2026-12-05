@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Composing white-box methods with black-box human judgment"
+ref = "D16.76"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 2
+summary = "How do white-box methods depend on black-box human judgment, and how do their requirements compose with scalable oversight?"
+known = "open"
+source = "Lau et al. 2026, https://lesswrong.com/posts/cWFsCFyCttsiJwn2j/bringing-more-expertise-to-bear-on-alignment"
+added = 2026-12-05

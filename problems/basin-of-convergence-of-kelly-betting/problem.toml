@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Basin of convergence of Kelly betting"
+ref = "A5.18"
+topic = "agent-foundations"
+area = "Agency and goals"
+kind = "theorem"
+difficulty = 1
+summary = "For which utility functions over wealth does the optimal long-run betting policy converge to Kelly betting?"
+known = "open"
+source = "Wentworth, \"What Is The Basin Of Convergence For Kelly Betting?\", 2025, https://www.lesswrong.com/posts/e5bCcXutaN8Zc2m7w/what-is-the-basin-of-convergence-for-kelly-betting"
+added = 2026-12-05

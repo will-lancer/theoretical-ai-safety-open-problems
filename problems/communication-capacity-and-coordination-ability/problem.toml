@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Communication capacity and coordination ability"
+ref = "D18.22"
+topic = "oversight"
+area = "Control"
+kind = "concept"
+difficulty = 2
+summary = "How does communication channel capacity between model instances translate into coordination ability, and can implicit coordination be detected or prevented?"
+known = "open"
+source = "Korbak et al. 2025, https://arxiv.org/html/2501.17315v1"
+added = 2026-12-05

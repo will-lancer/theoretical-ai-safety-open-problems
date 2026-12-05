@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Cooperation thresholds for bounded FairBots"
+ref = "A1.14"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "theorem"
+difficulty = 1
+summary = "Determine the cooperation threshold for two copies of bounded FairBot, and how fast it grows over pairs of transparent agents of bounded description length."
+known = "open"
+source = "Levine, MAIS-O16 \"The FairBot cooperation threshold\" and MAIS-O17 \"Cooperation thresholds over families of bounded agents\", 2026, https://raw.githubusercontent.com/lionellevine/MAIS/main/open-problems/README.md"
+added = 2026-12-05

@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "General collusion detection"
+ref = "E21.23"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "concept"
+difficulty = 3
+summary = "Find a general, model-agnostic measure that detects collusion, including steganographic collusion, between arbitrary agents."
+known = "partial"
+known_note = "information-theoretic measure by Bonjour et al., per the report"
+source = "Hammond et al., 2025, Sec. 2.3.3, https://arxiv.org/html/2502.14143 ; Cooperative AI Foundation, \"Collusion\", https://www.cooperativeai.com/grant-research-areas/collusion"
+added = 2026-12-05

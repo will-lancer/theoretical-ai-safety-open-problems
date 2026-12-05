@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Consistent collective judgments"
+ref = "E22.12"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 1
+summary = "How should an AI produce logically consistent collective outputs when aggregated judgments over linked questions are inconsistent, and with what properties?"
+known = "open"
+source = "Conitzer et al., 2024, https://arxiv.org/html/2404.10271"
+added = 2026-12-05

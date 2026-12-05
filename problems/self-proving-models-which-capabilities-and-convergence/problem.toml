@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Self-proving models: which capabilities, and convergence of training"
+ref = "C15.53"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "Which learnable capabilities admit self-proving models, when does reinforcement learning from verifier feedback converge, and what are sample-complexity bounds without convexity assumptions?"
+known = "open"
+source = "Amit, Goldwasser, Paradise, Rothblum, \"Models that prove their own correctness\", 2024/2025, https://arxiv.org/html/2405.15722v4"
+added = 2026-12-05

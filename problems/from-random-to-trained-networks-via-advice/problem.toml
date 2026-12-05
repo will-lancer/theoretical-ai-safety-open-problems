@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "From random to trained networks via advice"
+ref = "C14.12"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 3
+summary = "Can advice about which higher-order deviations to track be updated incrementally with each gradient step so estimation stays accurate through training?"
+known = "open"
+source = "https://www.alignment.org/blog/mechanistic-estimation-for-wide-random-mlps/ ; https://www.alignment.org/blog/competing-with-sampling/"
+added = 2026-12-05

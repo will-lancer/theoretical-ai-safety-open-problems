@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "A well-defined goodness function and decoupled feedback"
+ref = "C14.21"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "concept"
+difficulty = 3
+summary = "Find a well-defined function scoring outcomes and a training scheme that optimizes the user's eventual judgment rather than their current belief that things are good."
+known = "open"
+source = "https://www.alignment.org/blog/a-mikes-eye-view-of-arcs-research/"
+added = 2026-12-05

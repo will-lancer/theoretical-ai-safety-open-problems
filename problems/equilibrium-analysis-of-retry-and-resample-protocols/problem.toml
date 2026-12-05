@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Equilibrium analysis of retry and resample protocols"
+ref = "D18.57"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 2
+summary = "Solve the full game for retry and resample protocols, including how cross-resample score correlation decides whether max or min aggregation is optimal."
+known = "open"
+source = "Lucassen & Kaufman, \"Retrying vs Resampling in AI Control\", 2026, https://arxiv.org/html/2605.26047 ; Bhatt et al. 2025, https://arxiv.org/html/2504.10374v1"
+added = 2026-12-05

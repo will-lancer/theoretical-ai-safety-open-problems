@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Updatelessness under awareness growth"
+ref = "A1.8"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "theorem"
+difficulty = 2
+summary = "Find the best open-minded extension of updatelessness under growing awareness, and characterize the trade-off between ex-ante optimality and unexploitability."
+known = "partial"
+known_note = "impossibility of joint satisfaction shown; best compromise unknown"
+source = "DiGiovanni, Clifton et al., \"Open-minded updatelessness\", 2023, https://www.lesswrong.com/posts/uPWDwFJnxLaDiyv4M/open-minded-updatelessness"
+added = 2026-12-05

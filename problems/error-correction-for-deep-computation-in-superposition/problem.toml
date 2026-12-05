@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Error correction for deep computation in superposition"
+ref = "C13.10"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Is the width exponent 1.5 optimal for emulating circuits with error-correcting layers, and can noise accumulation across layers be controlled without dedicated correction layers?"
+known = "partial"
+known_note = "construction exists; original circuits-in-superposition embedding had compounding noise, corrected later per the post's edit"
+source = "https://arxiv.org/abs/2408.05451 ; Bushnaq, Mendel, \"Circuits in superposition: compressing many small neural networks into one\", 2024, https://www.greaterwrong.com/posts/roE7SHjFWEoMcGZKd/circuits-in-superposition-compressing-many-small-neural"
+added = 2026-12-05

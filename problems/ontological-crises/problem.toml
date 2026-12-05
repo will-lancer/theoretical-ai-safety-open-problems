@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Ontological crises"
+ref = "A6.19"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "concept"
+difficulty = 3
+summary = "When an agent's world model is replaced by a different ontology, how should goals defined in the old ontology carry over?"
+known = "open"
+source = "Demski & Garrabrant, \"Embedded Agency\", 2018, https://www.lesswrong.com/posts/i3BTagvt3HbPMx6PN/embedded-agency-full-text-version ; Kosoy, Status 2023 (Problem 3, citing de Blanc), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

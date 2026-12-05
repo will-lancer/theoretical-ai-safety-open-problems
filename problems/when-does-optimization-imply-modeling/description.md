@@ -1,0 +1,1 @@
+Entropy reduction by a policy does not by itself imply mutual information with the environment (Touchette-Lloyd gives conditions). Characterize when bits of optimization force bits of modeling, and whether that information is present in the internal architecture, not just in actions.

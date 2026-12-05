@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Geometric UDT with very broad hypothesis classes"
+ref = "A1.6"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "concept"
+difficulty = 1
+summary = "When every utility has an exact negative, find the right optimality notion to replace Pareto improvement in geometric updateless decision theory."
+known = "open"
+source = "Demski, \"Geometric UDT\", 2025, https://www.lesswrong.com/posts/Gmaq7vMj9NWLyQkEx/geometric-udt"
+added = 2026-12-05

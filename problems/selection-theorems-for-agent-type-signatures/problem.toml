@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Selection theorems for agent type signatures"
+ref = "A5.3"
+topic = "agent-foundations"
+area = "Agency and goals"
+kind = "concept"
+difficulty = 3
+summary = "Prove theorems saying which internal type signatures, such as world model, goals, and interfaces, are selected by broad selection pressures."
+known = "open"
+source = "Wentworth, \"Selection Theorems: A Program For Understanding Agents\", 2021, https://www.lesswrong.com/posts/G2Lne2Fi7Qra5Lbuf/selection-theorems-a-program-for-understanding-agents"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Asymptotics without relatively finite variance"
+ref = "SLT-A2"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 3
+summary = "Find the leading behavior of the Bayesian free energy and generalization error for non-realizable models that fail Watanabe's finite-variance condition, or show no universal form exists."
+known = "open"
+source = "Watanabe, Review and Prospect of Algebraic Research in Equivalent Framework between Statistical Mechanics and Machine Learning Theory, arXiv 2406.10234"
+added = 2026-12-05

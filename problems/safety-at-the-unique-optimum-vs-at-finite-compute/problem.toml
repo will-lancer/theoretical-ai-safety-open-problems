@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Safety at the unique optimum vs. at finite compute"
+ref = "C15.45"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "How do the safety guarantees of a calibrated-probability predictor degrade with distance from the unique optimum of its training objective at finite data and compute?"
+known = "open"
+source = "https://arxiv.org/html/2502.15657"
+added = 2026-12-05

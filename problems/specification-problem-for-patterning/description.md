@@ -1,0 +1,1 @@
+Patterning steers training by changing the data distribution to hit targets on observables. How can an informal alignment target be turned into formal constraints on observables? Resolution calls this unsolved in general.

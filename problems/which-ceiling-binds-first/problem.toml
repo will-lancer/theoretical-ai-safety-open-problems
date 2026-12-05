@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Which ceiling binds first"
+ref = "E23.19"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "experiment"
+difficulty = 2
+summary = "In saturation models of recursive improvement, which limit binds first, and what trajectory shape follows?"
+known = "open"
+source = "Ord, https://www.forethought.org/research/the-dynamics-of-intelligence-explosions"
+added = 2026-12-05

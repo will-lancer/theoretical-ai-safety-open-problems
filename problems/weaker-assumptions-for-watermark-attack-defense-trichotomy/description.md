@@ -1,0 +1,1 @@
+Every learning task has a watermark, an adversarial defense, or a transferable attack, but the attack uses FHE and the watermark result covers only a subclass of bounded-VC tasks. Characterize which tasks get which, under weaker assumptions.

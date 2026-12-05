@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Are safety–performance trade-offs fundamental?"
+ref = "B10.28"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 2
+summary = "Are trade-offs between safety and capability intrinsic or artifacts of current methods? Prove a lower bound in some model or show it can be avoided."
+known = "open"
+source = "Anwar et al. 2024, Q68, https://arxiv.org/html/2404.09932"
+added = 2026-12-05

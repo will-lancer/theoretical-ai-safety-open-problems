@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "An NNGP counting argument for or against scheming"
+ref = "B9.7"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "theorem"
+difficulty = 2
+summary = "State a model where the random-initialization (NNGP or NTK) prior can be compared on a schemer versus aligned function class."
+known = "framing"
+source = "Counting-arguments distillation, https://lesswrong.com/posts/8mXBp87CEy8BjnqqZ/counting-arguments-for-ai-doom-distilling-the-discussion"
+added = 2026-12-05

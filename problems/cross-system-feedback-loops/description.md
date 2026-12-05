@@ -1,0 +1,1 @@
+Model how economic, cultural, and political loss of human influence reinforce each other (e.g., AI lobbying converting economic into political power), and find early-warning indicators of runaway loops.

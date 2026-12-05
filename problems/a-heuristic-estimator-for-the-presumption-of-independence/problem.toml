@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "A heuristic estimator for the presumption of independence"
+ref = "C14.30"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "concept"
+difficulty = 3
+summary = "Construct a heuristic estimator that captures valid uses of the presumption of independence while rejecting spurious arguments."
+known = "open"
+source = "Christiano, Neyman, Xu, \"Formalizing the presumption of independence\", 2022, https://arxiv.org/abs/2211.06738"
+added = 2026-12-05

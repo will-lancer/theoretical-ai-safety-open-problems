@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Chaos in safe configurations"
+ref = "E23.37"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "theorem"
+difficulty = 2
+summary = "Is every suitably safe configuration of many AI systems provably chaotic and noise-sensitive in a way that makes it infeasible to maintain?"
+known = "open"
+source = "MAISI, stated \"obstruction\", https://maisi.org/"
+added = 2026-12-05

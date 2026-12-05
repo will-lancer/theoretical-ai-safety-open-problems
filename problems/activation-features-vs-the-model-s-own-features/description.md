@@ -1,0 +1,1 @@
+Decomposing one layer's activations can return structure of the data rather than the variables the model computes with (curves the model ignores, composed vs. factored features, dictionaries that differ from the model's). Define "the model's features" so that this distinction is formal, and show which methods (multi-layer, gradient-based, weight-based) recover them.

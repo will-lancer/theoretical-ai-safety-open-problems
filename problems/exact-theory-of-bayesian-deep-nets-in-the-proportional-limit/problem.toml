@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Exact theory of Bayesian deep nets in the proportional limit"
+ref = "B10.61"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 3
+summary = "Find the exact theory of Bayesian deep networks when width and sample size grow together, and explain why the infinite-width limit overshoots the best overparametrization."
+known = "partial"
+source = "Ariosto et al., A statistical mechanics framework for Bayesian deep neural networks beyond the infinite-width limit, https://arxiv.org/abs/2209.04882; Ringel et al., Applications of Statistical Field Theory in Deep Learning, 2025, Section 2, https://arxiv.org/html/2502.18553v3"
+added = 2026-12-05

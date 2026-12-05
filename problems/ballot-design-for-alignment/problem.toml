@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Ballot design for alignment"
+ref = "E22.8"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 2
+summary = "Which feedback formats carry enough information to identify a socially desirable outcome under heterogeneous preferences? Characterize identifiability per format."
+known = "open"
+source = "An and Du, 2026, OP15, https://arxiv.org/html/2602.03003v3 ; Conitzer et al., 2024, https://arxiv.org/html/2404.10271"
+added = 2026-12-05

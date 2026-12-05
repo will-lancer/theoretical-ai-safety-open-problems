@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Unsupervised translation as a model of superhuman oversight"
+ref = "D16.60"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 2
+summary = "Can unsupervised translation of an unknown language serve as a formal stand-in for supervising superhuman capabilities, and when does translation succeed?"
+known = "open"
+source = "UK AISI, Methods for Post-training and Elicitation, https://alignmentproject.aisi.gov.uk/research-area/methods-for-post-training-and-elicitation ; Levy et al., 2025, https://arxiv.org/abs/2502.07552"
+added = 2026-12-05

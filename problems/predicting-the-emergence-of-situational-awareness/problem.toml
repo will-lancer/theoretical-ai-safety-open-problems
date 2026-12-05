@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Predicting the emergence of situational awareness"
+ref = "B12.33"
+topic = "learning-theory"
+area = "LLM-specific theory"
+kind = "experiment"
+difficulty = 2
+summary = "Which training factors drive out-of-context reasoning, and can the emergence of situational awareness be forecast and controlled?"
+known = "open"
+source = "Berglund et al., Taken out of context: On measuring situational awareness in LLMs, 2023, https://arxiv.org/abs/2309.00667"
+added = 2026-12-05

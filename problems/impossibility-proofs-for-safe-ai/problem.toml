@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Impossibility proofs for safe AI"
+ref = "C15.31"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 3
+summary = "Prove impossibility results showing whether the current paradigm can be made existentially safe or needs a paradigm change."
+known = "open"
+source = "https://maisi.org/"
+added = 2026-12-05

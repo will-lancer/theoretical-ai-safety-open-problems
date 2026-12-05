@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Bounded error compounding in chaotic world models"
+ref = "C15.6"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "Can world models in chaotic domains carry guarantees whose error compounds in a bounded, quantifiable way, and when is this impossible?"
+known = "open"
+source = "https://arxiv.org/html/2405.06624v2 ; MAISI, home page research questions, https://maisi.org/"
+added = 2026-12-05

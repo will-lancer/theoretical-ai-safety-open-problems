@@ -1,0 +1,1 @@
+Causal scrubbing can accept vague hypotheses (extensional equivalence) and wrong hypotheses via cancellation. Define a measure of hypothesis specificity and a test that avoids cancellation while still grading how wrong a hypothesis is.

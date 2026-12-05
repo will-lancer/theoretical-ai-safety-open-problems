@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Does self-critique provably shrink the unsafe set"
+ref = "D19.2"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "theorem"
+difficulty = 1
+summary = "Does self-critique provably improve the safe-set bound over standard adversarial training, via a PAC-Bayes or compression bound on residual jailbreak probability?"
+known = "open"
+source = "UK AISI, Learning Theory, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

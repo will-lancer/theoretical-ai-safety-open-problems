@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Legitimate vs. illegitimate deliberation and value change"
+ref = "A7.18"
+topic = "agent-foundations"
+area = "Value learning and specification"
+kind = "concept"
+difficulty = 3
+summary = "Formalize what makes a process of changing one's values or beliefs legitimate deliberation rather than manipulation, so that an AI can support the former."
+known = "open"
+source = "Demski, \"Legitimate Deliberation\", 2025, https://www.lesswrong.com/posts/5gBx8gpftTchu7MSs/legitimate-deliberation ; Harms, \"5. Open Corrigibility Questions\", 2024, https://www.lesswrong.com/posts/wZjGLYp5WQwF8Y8Kk/5-open-corrigibility-questions"
+added = 2026-12-05

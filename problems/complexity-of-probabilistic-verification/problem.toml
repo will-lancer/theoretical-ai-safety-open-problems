@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Complexity of probabilistic verification"
+ref = "C15.34"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "Determine the complexity of deciding whether a network meets a specification with probability at least one minus delta, and whether anything beats sampling soundly."
+known = "framing"
+source = "\"BaB-prob: branch and bound with preactivation splitting for probabilistic verification of neural networks\", 2025, https://arxiv.org/html/2509.25647v1"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Oversight of decisions with no succinct explanation"
+ref = "D16.80"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 2
+summary = "What can explanation-based oversight guarantee for model decisions with no short human-checkable explanation, and is there a formal class of such decisions?"
+known = "open"
+source = "Google DeepMind 2025, Sec. 6.1.4, https://arxiv.org/html/2504.01849v1"
+added = 2026-12-05

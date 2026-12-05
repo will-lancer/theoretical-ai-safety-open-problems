@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Proof that a certificate pertains to the deployed system"
+ref = "C15.21"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "concept"
+difficulty = 2
+summary = "How can one check that a proof is about the system actually deployed, possibly without revealing proprietary details?"
+known = "open"
+source = "https://aria.org.uk/media/ikrkutfk/safeguarded-ai-programme-thesis-v2.pdf ; Dickson, \"Limitations on formal verification for AI safety\", 2024, https://lesswrong.com/posts/B2bg677TaS4cmDPzL/limitations-on-formal-verification-for-ai-safety"
+added = 2026-12-05

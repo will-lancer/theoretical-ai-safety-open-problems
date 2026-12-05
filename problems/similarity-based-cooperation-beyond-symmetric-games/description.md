@@ -1,0 +1,1 @@
+Under reasonable assumptions on the difference function, does similarity-based cooperation lead to specific symmetric Pareto-optimal outcomes in general, not just in symmetric additively decomposable games? How should "difference" be defined in asymmetric games?

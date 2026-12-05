@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Formal independence of AI models"
+ref = "E21.20"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "concept"
+difficulty = 3
+summary = "Give a checkable definition of independence for AI models in multi-model protocols such as multiple monitors, one that makes the protocols work."
+known = "open"
+source = "UK AISI Alignment Project, \"Economic Theory and Game Theory\", https://alignmentproject.aisi.gov.uk/research-area/economic-theory-and-game-theory ; Hammond et al., 2025, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "What makes a good optimizer?"
+ref = "B10.9"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 2
+summary = "Why do Adam and Muon beat SGD, and what principles predict optimizer failure?"
+known = "open"
+source = "Learning Mechanics open questions, https://learningmechanics.pub/openquestions; AISI learning theory area, training dynamics established question 3b, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

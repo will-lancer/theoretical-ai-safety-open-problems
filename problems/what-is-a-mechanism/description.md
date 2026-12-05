@@ -1,0 +1,1 @@
+APD defines features as properties of inputs that activate mechanisms, where mechanisms are parameter components. Give a definition of mechanism (faithful, minimal, simple) that is canonical, and prove it relates to activation features as claimed.

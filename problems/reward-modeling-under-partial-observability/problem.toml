@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Reward modeling under partial observability"
+ref = "D16.61"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 2
+summary = "Give theoretical models of obstacles to reward modeling when judges see only part of an output or are time-bounded relative to the policy."
+known = "open"
+source = "UK AISI, Methods for Post-training and Elicitation, https://alignmentproject.aisi.gov.uk/research-area/methods-for-post-training-and-elicitation ; Lang et al., 2024, https://proceedings.neurips.cc/paper_files/paper/2024/hash/a995960dd0193654d6b18eca4ac5b936-Abstract-Conference.html"
+added = 2026-12-05

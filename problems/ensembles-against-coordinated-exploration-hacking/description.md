@@ -1,0 +1,1 @@
+Ensembling diverse models (each learns from the best trajectory any found) forces exploration unless models coordinate on what to avoid. When can independently trained models coordinate on shared avoidance boundaries, and how many members defeat it?

@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Coherence theorems without strong assumptions"
+ref = "A5.1"
+topic = "agent-foundations"
+area = "Agency and goals"
+kind = "theorem"
+difficulty = 3
+summary = "Prove that an agent unexploitable in a rich class of decision trees must act like an expected-utility maximizer, without assuming completeness, memorylessness, or separability."
+known = "partial"
+known_note = "toy theorem for state-only memory MDPs; Petersen shows incomplete agents can be invulnerable, <https://www.lesswrong.com/posts/sHGxvJrBag7nhTQvb/invulnerable-incomplete-preferences-a-formal-statement-1>"
+source = "Thornley (EJT), \"There are no coherence theorems\", 2023, https://www.lesswrong.com/posts/yCuzmCsE86BTu9PfA/there-are-no-coherence-theorems ; Dalcy, \"Money Pump Arguments assume Memoryless Agents. Isn't this Unrealistic?\", 2024, https://www.lesswrong.com/posts/eGhLDdsA8b4pcAnpg/money-pump-arguments-assume-memoryless-agents-isn-t-this ; Wentworth & Lorell, \"A Simple Toy Coherence Theorem\", 2024, https://www.lesswrong.com/posts/DXxEp3QWzeiyPMM3y/a-simple-toy-coherence-theorem"
+added = 2026-12-05

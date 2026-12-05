@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Zero-knowledge oversight without signed oracles"
+ref = "D16.67"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 2
+summary = "Which natural subclasses of oracle-aided computations admit zero-knowledge oversight with unsigned human judgments?"
+known = "open"
+source = "Chiesa, Guan, Yildiz, \"Can AI Oversight Be Zero Knowledge?\", 2026, https://arxiv.org/abs/2610.01995"
+added = 2026-12-05

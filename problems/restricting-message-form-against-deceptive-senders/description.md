@@ -1,0 +1,1 @@
+If the receiver knows a misaligned AI is trying to deceive, can restricting the message space raise the information transmitted in equilibrium? How sensitive is this to dimensionality and bounded rationality?

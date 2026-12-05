@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Control rights and information sharing"
+ref = "E22.29"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 1
+summary = "How does the split between formal and real authority affect an AI's incentive to gather and share information with its principal?"
+known = "open"
+source = "Hadfield-Menell and Hadfield, 2018, https://ar5iv.labs.arxiv.org/html/1804.04268"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Modeling intelligence, not just efficiency, explosions"
+ref = "E23.17"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "concept"
+difficulty = 2
+summary = "Build a model of an explosion in intelligence itself, not just labor or efficiency, with a defined scale on which growth is measured."
+known = "open"
+source = "Ord, \"The Dynamics of Intelligence Explosions\", https://www.forethought.org/research/the-dynamics-of-intelligence-explosions"
+added = 2026-12-05

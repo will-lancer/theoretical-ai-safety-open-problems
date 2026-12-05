@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "A meta-ontology for hybrid compositional world models"
+ref = "C15.19"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "concept"
+difficulty = 2
+summary = "Define a common formal substrate for hybrid compositional world models with formal semantics and composition theorems."
+known = "open"
+source = "https://aria.org.uk/media/ikrkutfk/safeguarded-ai-programme-thesis-v2.pdf"
+added = 2026-12-05

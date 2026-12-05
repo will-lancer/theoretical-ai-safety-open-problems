@@ -1,0 +1,1 @@
+Define a free-energy invariant for a saddle (not a minimum) of the population loss that is intrinsic, or show no invariant of the naive kind exists. MAIS-A7 isolates the failure of the naive definition as an obstruction.

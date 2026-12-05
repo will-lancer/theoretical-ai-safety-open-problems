@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Testing independence in practice and recursively"
+ref = "D16.13"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 1
+summary = "How can one tell whether pieces of AI-supplied evidence are independent, and can scalable oversight itself be applied recursively to settle independence questions?"
+known = "open"
+source = "UK AISI, Computational Complexity Theory, https://alignmentproject.aisi.gov.uk/research-area/computational-complexity-theory"
+added = 2026-12-05

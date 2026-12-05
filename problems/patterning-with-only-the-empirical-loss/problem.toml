@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Patterning with only the empirical loss"
+ref = "B8.15"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 1
+summary = "Bound the error in patterning theory that arises from having only a finite-sample loss instead of the population loss."
+known = "open"
+source = "https://resolution.org/post/patterning-tms"
+added = 2026-12-05

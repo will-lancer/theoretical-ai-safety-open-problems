@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Logical counterfactuals"
+ref = "A1.1"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "concept"
+difficulty = 3
+summary = "Give a well-defined account of what would happen if an agent's algorithm output a different value than the one it provably outputs."
+known = "open"
+known_note = "Taylor argues computational logical counterfactuals are hard to impossible to specify; no accepted construction"
+source = "Demski & Garrabrant, \"Embedded Agency\", 2018, https://www.lesswrong.com/posts/i3BTagvt3HbPMx6PN/embedded-agency-full-text-version ; Taylor, \"A cat-belling problem for FDT\", 2026, https://www.lesswrong.com/posts/drteSvhc4fX3Tu9y7/a-cat-belling-problem-for-fdt"
+added = 2026-12-05

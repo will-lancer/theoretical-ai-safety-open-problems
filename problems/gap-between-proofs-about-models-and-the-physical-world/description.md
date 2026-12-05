@@ -1,0 +1,1 @@
+Proofs apply to symbol systems; at best they cover rough approximations over short horizons. Is there any formal framework in which guarantees about a world model transfer to real-world outcomes with quantified loss, given missing initial-condition data?

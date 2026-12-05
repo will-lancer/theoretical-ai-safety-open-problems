@@ -1,0 +1,1 @@
+Linearity plus respecting proofs do not force reasonable behavior. Does adding a formal unpredictable-errors axiom suffice, and is there a polynomial-time estimator satisfying all desired coherence properties at once?

@@ -1,0 +1,1 @@
+Verification is coNP-hard for general input domains and the output maximum is not constant-factor approximable, but one-layer injectivity is FPT in input dimension. Map out which parameters (input dimension, depth, width) make verification fixed-parameter tractable for deeper networks.

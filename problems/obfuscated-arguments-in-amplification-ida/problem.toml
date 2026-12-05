@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Obfuscated arguments in amplification (IDA)"
+ref = "D16.42"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 1
+summary = "Does an obfuscated decomposition make iterated amplification converge to wrong answers, and is there an amplification scheme immune to it?"
+known = "open"
+source = "Barnes & Christiano 2020, https://www.alignmentforum.org/posts/PJLABqQ962hZEqhdB/debate-update-obfuscated-arguments-problem"
+added = 2026-12-05

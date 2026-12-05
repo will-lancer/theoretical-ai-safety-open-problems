@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Causal knowledge for domain versus task generalization"
+ref = "B11.15"
+topic = "learning-theory"
+area = "Computational mechanics and world models"
+kind = "theorem"
+difficulty = 2
+summary = "What causal knowledge does an agent need for domain generalization versus task generalization?"
+known = "partial"
+known_note = "regret bounds under many shifts imply an approximate causal model: 2402.10877"
+source = "Richens et al. 2025, https://arxiv.org/html/2506.01622; Richens and Everitt, Robust agents learn causal world models, 2024, https://arxiv.org/abs/2402.10877"
+added = 2026-12-05

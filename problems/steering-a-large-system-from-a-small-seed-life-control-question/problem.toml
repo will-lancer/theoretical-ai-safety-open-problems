@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Steering a large system from a small seed (Life control question)"
+ref = "A5.11"
+topic = "agent-foundations"
+area = "Agency and goals"
+kind = "theorem"
+difficulty = 2
+summary = "On a huge random Game of Life board, can a small controlled region steer the whole board to a target pattern despite noise and rivals?"
+known = "open"
+source = "Levine, MAIS-O9 \"Steering Conway's Life from a small seed\", 2026, https://raw.githubusercontent.com/lionellevine/MAIS/main/open-problems/MAIS-O9.md"
+added = 2026-12-05

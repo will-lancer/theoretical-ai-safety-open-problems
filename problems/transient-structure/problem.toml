@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Transient structure"
+ref = "SLT-F5"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "experiment"
+difficulty = 2
+summary = "Build a theory that predicts when a structure forms during training and later dissolves, as seen in transformers trained on in-context linear regression."
+known = "open"
+source = "arXiv 2501.17745"
+added = 2026-12-05

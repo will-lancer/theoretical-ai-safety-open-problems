@@ -1,0 +1,1 @@
+Extend misspecification and identifiability results to behavioral models with hyperbolic discounting, prospect theory, or other systematic biases; Armstrong-Mindermann shows behavior alone cannot pin down preferences without such assumptions.

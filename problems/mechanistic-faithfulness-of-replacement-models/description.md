@@ -1,0 +1,1 @@
+Do transcoders/cross-layer transcoders use the same mechanisms as the original MLPs, or only match outputs? Define mechanistic faithfulness and bound how perturbation errors compound with depth; CLTs can also hide feedback loops.

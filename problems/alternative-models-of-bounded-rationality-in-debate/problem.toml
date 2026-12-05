@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Alternative models of bounded rationality in debate"
+ref = "D16.21"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 1
+summary = "Do formalizations of bounded rationality other than computational limits give different debate equilibria?"
+known = "open"
+source = "UK AISI, Economic Theory and Game Theory, https://alignmentproject.aisi.gov.uk/research-area/economic-theory-and-game-theory ; Brown-Cohen, Irving, Piliouras, \"Scalable AI Safety via Doubly-Efficient Debate\", 2023, https://arxiv.org/abs/2311.14125"
+added = 2026-12-05

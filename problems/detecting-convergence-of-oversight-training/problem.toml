@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Detecting convergence of oversight training"
+ref = "D16.23"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 2
+summary = "Can learning theory certify that a trained debater is at or near an equilibrium, so safety claims stated as equilibria apply?"
+known = "open"
+source = "UK AISI, Learning Theory, https://alignmentproject.aisi.gov.uk/research-area/learning-theory ; Buhl et al., \"An alignment safety case sketch based on debate\", 2025, https://arxiv.org/abs/2505.03989"
+added = 2026-12-05

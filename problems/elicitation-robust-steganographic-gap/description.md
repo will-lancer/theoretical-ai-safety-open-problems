@@ -1,0 +1,1 @@
+The steganographic gap measures the usable-information advantage of a receiver over a sentinel. How can it be estimated robustly when the receiver may sandbag, when effects are delayed past the audit horizon, and how can deliberate encoding be told apart from incidental capability differences?

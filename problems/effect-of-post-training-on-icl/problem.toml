@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Effect of post-training on ICL"
+ref = "B10.33"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "experiment"
+difficulty = 1
+summary = "How do instruction tuning and RLHF change in-context learning, and can it be controlled by interventions during training?"
+known = "open"
+source = "Anwar et al. 2024, Section 2.1, https://arxiv.org/html/2404.09932; AISI learning theory area, ICL established question 1, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

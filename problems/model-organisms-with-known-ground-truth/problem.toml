@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Model organisms with known ground truth"
+ref = "MI-M29"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "experiment"
+difficulty = 3
+summary = "Build transformer-shaped toy models with analytically known learning coefficients and planted circuits, and use them to validate learning-coefficient, susceptibility and circuit methods."
+known = "framing"
+added = 2026-12-05

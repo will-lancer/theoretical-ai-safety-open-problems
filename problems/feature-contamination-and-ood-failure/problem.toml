@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Feature contamination and OOD failure"
+ref = "B10.70"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 2
+summary = "Does feature contamination, where networks learn uncorrelated features and fail under shift, extend to deep networks, and which inductive biases prevent it?"
+known = "partial"
+source = "Feature contamination, 2024, https://arxiv.org/abs/2406.03345"
+added = 2026-12-05

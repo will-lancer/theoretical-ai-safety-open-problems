@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Tractable parameterizations of circuit discovery"
+ref = "C13.38"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Find parameters that are small in trained networks, such as redundancy, under which hard circuit-discovery queries become tractable, or show average-case tractability."
+known = "open"
+source = "https://arxiv.org/html/2410.08025v3"
+added = 2026-12-05

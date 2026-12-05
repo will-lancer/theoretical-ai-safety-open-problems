@@ -1,0 +1,1 @@
+Characterize the environment, objective, algorithm, and hyperparameter conditions under which multi-agent learning becomes chaotic or unstable, and whether chaos in idealized learners carries over to real systems.

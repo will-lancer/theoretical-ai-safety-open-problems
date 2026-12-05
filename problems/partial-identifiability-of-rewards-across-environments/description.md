@@ -1,0 +1,1 @@
+Rewards inferred by IRL are identified only up to transformations (e.g. potential shaping) that preserve behavior in the training environment. Characterize which equivalence classes guarantee the same optimal policies or policy orderings after transfer to new environments, and with priors or inductive biases.

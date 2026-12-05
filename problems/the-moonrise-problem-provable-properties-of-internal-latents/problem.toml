@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "The Moonrise problem: provable properties of internal latents"
+ref = "A6.12"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "concept"
+difficulty = 2
+summary = "Which provable properties of a latent variable inside an ML system guarantee that a monitor built on it tracks the intended real-world event robustly?"
+known = "framing"
+source = "Wentworth, \"The Moonrise Problem\", 2025, https://www.lesswrong.com/posts/27vdN22r5PCPZzQud/the-moonrise-problem"
+added = 2026-12-05

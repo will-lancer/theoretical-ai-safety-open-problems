@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Interacting conformal fields from networks"
+ref = "B10.55"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 1
+summary = "How can interactions be added to network-built generalized free conformal field theories with control of the conformal block expansion?"
+known = "open"
+source = "Halverson, Naskar, Tian, Conformal Fields from Neural Networks, 2024 (rev. 2025), https://arxiv.org/html/2409.12222"
+added = 2026-12-05

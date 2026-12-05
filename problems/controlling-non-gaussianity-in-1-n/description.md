@@ -1,0 +1,1 @@
+Interactions in NN-FT come from finite width or from breaking independence of parameters. Find schemes that control non-Gaussian deformations order by order in $1/N$, rather than through independence breaking.

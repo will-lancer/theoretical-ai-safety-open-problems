@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "What can be transmitted subliminally, and why shared init matters"
+ref = "B12.10"
+topic = "learning-theory"
+area = "LLM-specific theory"
+kind = "theorem"
+difficulty = 2
+summary = "Which traits can pass through semantically unrelated data, which cannot, and why does transfer fail across different base models?"
+known = "open"
+source = "Cloud et al. 2025, https://arxiv.org/html/2507.14805"
+added = 2026-12-05

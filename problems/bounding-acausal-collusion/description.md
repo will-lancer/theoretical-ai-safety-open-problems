@@ -1,0 +1,1 @@
+Causal collusion can be upper-bounded by fine-tuning, but acausal (Schelling-point) collusion cannot be bounded this way without making it causal. How can acausal collusion ability be conservatively bounded?

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Delayed-trigger RL policies"
+ref = "D18.38"
+topic = "oversight"
+area = "Control"
+kind = "concept"
+difficulty = 1
+summary = "Can an RL policy be built or trained whose misbehavior starts only after k steps or k reward units?"
+known = "open"
+source = "UK AISI, Evaluation and Guarantees in RL, https://alignmentproject.aisi.gov.uk/research-area/evaluation-and-guarantees-in-reinforcement-learning"
+added = 2026-12-05

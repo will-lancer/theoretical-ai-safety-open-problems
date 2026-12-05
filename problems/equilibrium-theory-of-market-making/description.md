@@ -1,0 +1,1 @@
+In market making, a predictor forecasts the judge's final belief and a trader posts arguments that move it. Does this have a truthful equilibrium, what can it verify compared with debate, and how can the market maker be protected from false claims and reward gaming when truth is unclear?

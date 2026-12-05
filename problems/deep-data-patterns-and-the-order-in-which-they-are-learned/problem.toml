@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Deep data patterns and the order in which they are learned"
+ref = "SLT-K3"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "experiment"
+difficulty = 3
+summary = "Identify data patterns that models robustly encode, and predict which patterns are learned, in what order, and at what scale."
+known = "open"
+source = "UK AISI Alignment Project, learning theory (Data E2)"
+added = 2026-12-05

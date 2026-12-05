@@ -1,0 +1,1 @@
+Explanations validated on a test distribution may fail off it; an explanation is only as reassuring as the worst implementation compatible with it. Give conditions under which a validated explanation predicts behavior on new distributions.

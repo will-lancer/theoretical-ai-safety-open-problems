@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Linear representations from next-token prediction, beyond the latent variable model"
+ref = "C13.84"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Extend the proof that next-token prediction yields linear representations to realistic architectures and data, and explain when nonlinear representations arise instead."
+known = "partial"
+source = "Jiang, Rajendran, Ravikumar, Aragam, Veitch, \"On the origins of linear representations in large language models\", 2024, https://arxiv.org/abs/2403.03867v1"
+added = 2026-12-05

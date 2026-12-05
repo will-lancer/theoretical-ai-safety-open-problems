@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Program versus mediated equilibrium under coalitions"
+ref = "E21.17"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 1
+summary = "Characterize the coalition-proof outcomes of program equilibria and of mediated equilibria, which support the same Nash outcomes but differ under multi-player deviations."
+known = "partial"
+known_note = "author reports results in progress"
+source = "Oesterheld, dissertation proposal, Sec. 4.1, https://www.andrew.cmu.edu/user/coesterh/dissertation_proposal.pdf"
+added = 2026-12-05

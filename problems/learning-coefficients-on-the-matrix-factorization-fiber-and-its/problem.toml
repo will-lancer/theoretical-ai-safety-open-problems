@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Learning coefficients on the matrix factorization fiber and its saddles"
+ref = "B8.34"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 1
+summary = "Compute the local learning coefficient and multiplicity at every point of the matrix factorization fiber and of each saddle set for a rank-r target."
+known = "check"
+known_note = "the registry lists a full solution pending review, issue #12"
+source = "MAIS-O77, 2026, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O77.md"
+added = 2026-12-05

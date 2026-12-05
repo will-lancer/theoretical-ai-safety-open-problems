@@ -1,0 +1,1 @@
+Population-ethics impossibility theorems imply that any total ordering over outcomes has a bad conclusion. Do formalisms beyond partial orders and distributions over orders escape this, and with what bounds on violation probability?

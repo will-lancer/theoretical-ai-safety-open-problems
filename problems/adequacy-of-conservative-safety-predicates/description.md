@@ -1,0 +1,1 @@
+Sufficient-but-not-necessary predicates (no incentive to influence or observe the outside world, impact minimization, "make safer") are not shown adequate in general. When do they imply safety while allowing useful behavior?

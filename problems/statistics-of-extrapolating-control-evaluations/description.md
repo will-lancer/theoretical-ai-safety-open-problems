@@ -1,0 +1,1 @@
+Control evaluations estimate a small catastrophe probability over $10^5$ deployment tasks from a few thousand proxy tasks, with monitor-score tails poorly sampled and possible dependence between tasks. What confidence statements are valid, and how should uncertainty propagate?

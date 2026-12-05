@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Learning coefficient of one-head softmax attention"
+ref = "B8.29"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 2
+summary = "Compute the generic learning coefficient and its multiplicity at the zero-padded teacher for a one-head softmax attention model with a lower-dimensional teacher."
+known = "open"
+source = "MAIS-O67 (Math for AI Safety registry), 2026, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O67.md"
+added = 2026-12-05

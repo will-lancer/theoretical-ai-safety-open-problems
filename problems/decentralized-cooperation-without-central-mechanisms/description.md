@@ -1,0 +1,1 @@
+Design adaptive mechanisms and information structures that keep population-level cooperation and prevent collusion when central mechanisms are infeasible; add stabilizers like circuit breakers with guarantees.

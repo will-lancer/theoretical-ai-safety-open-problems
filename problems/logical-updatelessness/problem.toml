@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Logical updatelessness"
+ref = "A1.3"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "concept"
+difficulty = 3
+summary = "How can updateless policy choice be combined with logical uncertainty, and how much mathematics should a bounded reasoner know before committing?"
+known = "open"
+source = "Demski & Garrabrant, \"Embedded Agency\", 2018, https://www.lesswrong.com/posts/i3BTagvt3HbPMx6PN/embedded-agency-full-text-version ; Soto, \"Updatelessness doesn't solve most problems\", 2024, https://www.lesswrong.com/posts/g8HHKaWENEbqh2mgK/updatelessness-doesn-t-solve-most-problems-1"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "When does reward become the optimization target?"
+ref = "B9.19"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "theorem"
+difficulty = 2
+summary = "Give a mechanistic account of when a reinforcement learning agent comes to optimize reward itself, and how this depends on algorithm, curriculum breadth, and pretraining."
+known = "open"
+source = "Turner, \"Reward is not the optimization target\", 2022 (2026 edit), https://www.greaterwrong.com/posts/pdaGN6pQyQarFHXF4/reward-is-not-the-optimization-target"
+added = 2026-12-05

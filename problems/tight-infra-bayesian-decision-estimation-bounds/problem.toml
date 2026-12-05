@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Tight infra-Bayesian decision-estimation bounds"
+ref = "A3.9"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "theorem"
+difficulty = 1
+summary = "Close the gap between upper and lower regret bounds for infra-Bayesian decision-estimation, and give computationally efficient algorithms."
+known = "partial"
+known_note = "power-law learnability characterized; constants and exponents not tight"
+source = "Appel & Kosoy, \"[Paper] Infra-Bayesian Decision-Estimation Theory\" (Regret Bounds for Robust Online Decision Making), 2025, https://www.lesswrong.com/posts/LgLez8aeK24PbyyQJ/paper-infra-bayesian-decision-estimation-theory"
+added = 2026-12-05

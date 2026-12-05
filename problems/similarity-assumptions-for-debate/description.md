@@ -1,0 +1,1 @@
+Formalize a coupling assumption under which a fresh copy of a debater answering "I don't know" on related problems is evidence of obfuscation, and use natural instance distributions in protocol design.

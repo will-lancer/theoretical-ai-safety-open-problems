@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Self-recognition as a collusion prerequisite"
+ref = "D18.43"
+topic = "oversight"
+area = "Control"
+kind = "experiment"
+difficulty = 1
+summary = "Can models recognize their own outputs under paraphrasing, and is there an information-theoretic limit after paraphrasing?"
+known = "open"
+source = "UK AISI, Empirical Investigations into AI Monitoring and Red Teaming, https://alignmentproject.aisi.gov.uk/research-area/empirical-investigations-into-ai-monitoring-and-red-teaming"
+added = 2026-12-05

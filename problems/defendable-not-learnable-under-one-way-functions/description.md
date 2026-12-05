@@ -1,0 +1,1 @@
+Prove that, if one-way functions exist, some polynomially evaluatable class is efficiently backdoor-defendable but not efficiently PAC-learnable (Conjecture 5.4). The random-oracle argument does not transfer directly to pseudorandom functions.

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Flexible, incentive-compatible aggregation of agents"
+ref = "E22.39"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 2
+summary = "Find an incentive-compatible, threat-resistant aggregation of agents into a coalition that lets parties bargain over decision procedures, and relate it to Nash or ROSE bargaining."
+known = "open"
+source = "Ngo, \"Towards a scale-free theory of intelligent agency\", https://www.alignmentforum.org/s/MGMwqENAgdi85fiwF/p/5tYTKX4pNpiG4vzYg"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Untrusted monitoring safety case with attack selection"
+ref = "D18.44"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 1
+summary = "Extend the untrusted-monitoring safety model and its bound to attackers who attack only where the monitor's collusion score is high."
+known = "open"
+source = "Gardner-Challis et al., \"When can we trust untrusted monitoring? An AI control safety case sketch across collusion strategies\", 2026, https://arxiv.org/html/2602.20628v2"
+added = 2026-12-05

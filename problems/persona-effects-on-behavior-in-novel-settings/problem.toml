@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Persona effects on behavior in novel settings"
+ref = "B12.16"
+topic = "learning-theory"
+area = "LLM-specific theory"
+kind = "experiment"
+difficulty = 1
+summary = "How do persona and character affect behavior in novel and safety-critical situations, using model suites with matched capabilities but different personas?"
+known = "open"
+source = "Anthropic, Recommendations for Technical AI Safety Research Directions, 2025, https://alignment.anthropic.com/2025/recommended-directions/"
+added = 2026-12-05

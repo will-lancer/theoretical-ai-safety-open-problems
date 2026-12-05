@@ -1,0 +1,1 @@
+What are the coarse-grained coordinates of training (weight spectra, gradient–data alignment, representation dimension)? Can dynamical equations in them predict whether training recovers or diverges after a perturbation?

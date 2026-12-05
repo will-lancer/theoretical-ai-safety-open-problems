@@ -1,0 +1,1 @@
+In the limit where width and sample size grow together, the deep-network partition function is known only approximately and the generalization error in closed form only for one hidden layer. Why does the infinite-width limit overshoot the best finite overparametrization?

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Corrigible subagents and button maintenance"
+ref = "A4.24"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "concept"
+difficulty = 2
+summary = "Find a preference structure that makes an agent repair its shutdown button and build only corrigible subagents without treating these as separate terminal goals."
+known = "open"
+source = "Thornley 2024 (sec. 21.7), https://www.lesswrong.com/posts/YbEbwYWkf8mv9jnmi/the-shutdown-problem-incomplete-preferences-as-a-solution ; Soares et al. 2015, https://intelligence.org/files/Corrigibility.pdf"
+added = 2026-12-05

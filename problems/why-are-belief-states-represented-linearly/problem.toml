@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Why are belief states represented linearly?"
+ref = "B11.1"
+topic = "learning-theory"
+area = "Computational mechanics and world models"
+kind = "theorem"
+difficulty = 2
+summary = "Why does gradient descent find linear belief-state representations in the residual stream when a hand-built transformer solves the same task without them?"
+known = "open"
+source = "Shai et al., Transformers Represent Belief State Geometry in their Residual Stream, 2024, https://arxiv.org/html/2405.15943"
+added = 2026-12-05

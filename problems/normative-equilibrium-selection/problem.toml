@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Normative equilibrium selection"
+ref = "E21.24"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "concept"
+difficulty = 2
+summary = "Which principles, such as symmetry, bargaining solutions or cooperative game theory, should select among equilibria, and can a designer answer this for arbitrary games?"
+known = "open"
+source = "Hammond et al., 2025, Sec. 2.2, https://arxiv.org/html/2502.14143 ; Oesterheld, dissertation proposal, Sec. 2.1, https://www.andrew.cmu.edu/user/coesterh/dissertation_proposal.pdf"
+added = 2026-12-05

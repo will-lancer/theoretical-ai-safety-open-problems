@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Activation features vs. the model's own features"
+ref = "C13.47"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 2
+summary = "Define the model's own features formally, distinguishing them from structure of the data, and show which methods recover them."
+known = "open"
+source = "Chughtai, Bushnaq, \"Activation space interpretability may be doomed\", 2025, https://www.greaterwrong.com/posts/gYfpPbww3wQRaxAFD/activation-space-interpretability-may-be-doomed"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+When every hypothesized utility has an exact negative, no Pareto improvements exist and geometric UDT gives no guidance. Find the right optimality notion (e.g. Pareto-optimality for a "winning coalition") in that regime.

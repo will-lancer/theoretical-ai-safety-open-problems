@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Monitors robust to prompt injection from the policy"
+ref = "D18.50"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 2
+summary = "Which control protocols are provably not amplified by resampling under prompt injection, and what monitor robustness is needed for a given safety level?"
+known = "open"
+source = "Terekhov et al., \"Adaptive Attacks on Trusted Monitors Subvert AI Control Protocols\", 2025, https://arxiv.org/abs/2510.09462"
+added = 2026-12-05

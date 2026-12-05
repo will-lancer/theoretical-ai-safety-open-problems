@@ -1,0 +1,1 @@
+Can one certify, after training, that an alignment pipeline implements a chosen aggregation principle (e.g., a Condorcet-consistency analogue) under realistic candidate generation and distribution shift?

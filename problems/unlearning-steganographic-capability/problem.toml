@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Unlearning steganographic capability"
+ref = "D17.31"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "concept"
+difficulty = 1
+summary = "Can unlearning selectively remove steganographic knowledge, and can agents be prevented from learning steganography at test time?"
+known = "open"
+source = "Motwani et al. 2024, https://arxiv.org/html/2402.07510"
+added = 2026-12-05

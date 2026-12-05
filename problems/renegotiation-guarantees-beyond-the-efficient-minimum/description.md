@@ -1,0 +1,1 @@
+Renegotiation programs guarantee each player at least its lowest payoff among efficient outcomes, and no more. Can other mechanisms in program games guarantee more without coordinating on a specific improvement?

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Bounding harm severity from adversary power"
+ref = "D19.1"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "concept"
+difficulty = 2
+summary = "Given assumptions about adversary power, what is the largest harm a system's mistakes can cause?"
+known = "open"
+source = "UK AISI, Learning Theory, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

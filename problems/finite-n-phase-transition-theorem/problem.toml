@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Finite-n phase-transition theorem"
+ref = "SLT-F1"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 2
+summary = "For two competing local minima, give the sample size at which the posterior switches between them, with explicit corrections and a bound on the wrong phase's mass."
+known = "partial"
+source = "Watanabe, Recent Advances in Algebraic Geometry and Bayesian Statistics (arXiv 2211.10049) ; Stagewise RL and the Geometry of the Regret Landscape (arXiv 2601.07524)"
+added = 2026-12-05

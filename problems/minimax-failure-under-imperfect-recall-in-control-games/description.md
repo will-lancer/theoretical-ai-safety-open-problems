@@ -1,0 +1,1 @@
+With a memoryless red team, behavioral and mixed strategies differ and minimax equality can fail. Characterize when control games have a value, and how to compute red best responses when the red policy space is large.

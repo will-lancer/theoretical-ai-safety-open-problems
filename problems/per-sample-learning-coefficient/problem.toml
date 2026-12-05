@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Per-sample learning coefficient"
+ref = "MI-M12"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 1
+summary = "Define a per-sample local learning coefficient, prove its average over samples converges to the usual one, and characterize the samples with outlying values."
+known = "framing"
+added = 2026-12-05

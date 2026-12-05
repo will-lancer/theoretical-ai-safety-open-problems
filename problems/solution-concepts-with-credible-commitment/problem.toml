@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Solution concepts with credible commitment"
+ref = "E21.19"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "concept"
+difficulty = 2
+summary = "Which solution concepts are right when AIs can credibly commit, given that subgame perfection may be too narrow?"
+known = "open"
+source = "UK AISI Alignment Project, \"Economic Theory and Game Theory\", https://alignmentproject.aisi.gov.uk/research-area/economic-theory-and-game-theory"
+added = 2026-12-05

@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Reconstruction error becomes learning-coefficient dark matter"
+ref = "MI-M1"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 2
+summary = "Measure how much model complexity a weight decomposition fails to separate, compute it exactly in toy models, and use it to score decompositions."
+known = "framing"
+added = 2026-12-05

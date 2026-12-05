@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Estimating rates of extremely rare catastrophic actions"
+ref = "D18.55"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 2
+summary = "Estimate failure rates of catastrophic outcomes too rare to observe in evaluation, with valid confidence statements."
+known = "open"
+source = "Anthropic 2025, https://alignment.anthropic.com/2025/recommended-directions/"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+In Wentworth & Lorell's proposal, a "shutdown" subagent can veto; it is unknown how to choose the default action so the agent does anything useful, and how to set bargaining power among subagents with guarantees.

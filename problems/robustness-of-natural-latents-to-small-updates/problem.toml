@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Robustness of natural latents to small updates"
+ref = "A6.3"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "theorem"
+difficulty = 2
+summary = "Is the competitively optimal resampling latent robust to small updates in general, and should robustness be part of the definition of natural latents?"
+known = "partial"
+known_note = "a mediocre general bound added July 2024; tight version open"
+source = "Wentworth & Lorell, \"Natural Latents Are Not Robust To Tiny Mixtures\", 2024, https://www.lesswrong.com/posts/xDsbqxeCQWe4BiYFX/natural-latents-are-not-robust-to-tiny-mixtures"
+added = 2026-12-05

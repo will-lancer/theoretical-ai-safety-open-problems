@@ -1,0 +1,1 @@
+Prove the conjecture that the optimal number of superposed features under MSE has the form of a minimum of an exponential term (independent of $p$) and a polynomial in $p$; model how errors propagate under MSE.

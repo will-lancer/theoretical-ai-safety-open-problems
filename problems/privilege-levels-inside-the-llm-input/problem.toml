@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Privilege levels inside the LLM input"
+ref = "D19.22"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "concept"
+difficulty = 2
+summary = "Can a language model enforce privilege levels so system instructions reliably override user and data inputs, within a single sequence model?"
+known = "open"
+source = "Anwar et al. 2024, Q124, https://arxiv.org/html/2404.09932"
+added = 2026-12-05

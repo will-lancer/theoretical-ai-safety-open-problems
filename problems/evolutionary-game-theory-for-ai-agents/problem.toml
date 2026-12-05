@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Evolutionary game theory for AI agents"
+ref = "E21.52"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "concept"
+difficulty = 1
+summary = "Which evolutionary game theory concepts apply to AI agents under training and deployment selection, and how can selection intensity for given dispositions be measured?"
+known = "open"
+source = "Hammond et al., 2025, Sec. 3.3.3, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

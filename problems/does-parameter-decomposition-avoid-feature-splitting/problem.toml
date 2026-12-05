@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Does parameter decomposition avoid feature splitting?"
+ref = "C13.44"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Prove or refute in general that linear parameter decomposition avoids feature splitting, which is shown only for the identity map."
+known = "open"
+source = "https://arxiv.org/html/2506.20790v2"
+added = 2026-12-05

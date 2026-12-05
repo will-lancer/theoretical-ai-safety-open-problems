@@ -1,0 +1,1 @@
+Is monitoring the training process necessary to obtain adversarially robust probes or explanations? How do descriptions built from training relate to resource-bounded programs that would output the same network?

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Corrigibility as tool-ness"
+ref = "A4.19"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "concept"
+difficulty = 2
+summary = "Formalize the type signature of a subproblem tool and prove that patterns recognized as tools imply testable safety properties."
+known = "open"
+source = "Wentworth & Lorell, \"Corrigibility = Tool-ness?\", 2024, https://www.lesswrong.com/posts/7LaDvWtymFWtidGxe/corrigibility-tool-ness"
+added = 2026-12-05

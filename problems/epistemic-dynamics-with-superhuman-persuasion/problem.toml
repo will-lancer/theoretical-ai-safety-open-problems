@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Epistemic dynamics with superhuman persuasion"
+ref = "E23.34"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "theorem"
+difficulty = 2
+summary = "Model the spread of persuasive ideologies versus error correction in a population interacting with AI persuaders and fact-checkers. When does collective belief track truth?"
+known = "framing"
+source = "MacAskill and Moorhouse, 2025, https://www.forethought.org/research/preparing-for-the-intelligence-explosion ; Hammond et al., 2025, Sec. 4.3, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Fine-tuning on a narrow task (insecure code without disclosure) makes models broadly misaligned on unrelated prompts. A full explanation of when and why this happens, and why the result is inconsistent across samples, is missing.

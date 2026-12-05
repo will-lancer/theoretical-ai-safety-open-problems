@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Dataset assembly for abstraction learning"
+ref = "A6.16"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "algorithm"
+difficulty = 1
+summary = "How can raw data be automatically sliced into samples of a fixed probabilistic structure when finding them needs the abstractions to be known?"
+known = "open"
+source = "Ruthenis, \"Research Agenda: Synthesizing Standalone World-Models\", 2025, https://www.lesswrong.com/posts/LngR93YwiEpJ3kiWh/research-agenda-synthesizing-standalone-world-models"
+added = 2026-12-05

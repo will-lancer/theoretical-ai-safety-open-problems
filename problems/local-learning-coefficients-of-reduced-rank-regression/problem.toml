@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Local learning coefficients of reduced-rank regression"
+ref = "B8.32"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 1
+summary = "Prove that local learning coefficient and multiplicity in reduced-rank regression depend only on the ranks of the two factors, and compute the table."
+known = "check"
+known_note = "the registry lists a full solution pending review, issue #3"
+source = "MAIS-O70, 2026, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O70.md"
+added = 2026-12-05

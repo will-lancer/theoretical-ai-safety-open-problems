@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Pilot measurement of representation selection in small networks"
+ref = "B10.74"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "experiment"
+difficulty = 1
+summary = "Run the specified experiment on which irreducible representations group-operation networks select across seeds, and report the selection law with confidence intervals."
+known = "open"
+source = "MAIS-O61, 2026, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O61.md"
+added = 2026-12-05

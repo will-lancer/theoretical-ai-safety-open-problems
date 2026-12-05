@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Representation selection for S₃ and S₅"
+ref = "C13.106"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Determine neuron purity and representation selection for networks on S3, and prove or refute random selection between two representation sets for S5 with ReLU."
+known = "open"
+source = "MAIS-O55, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O55.md ; MAIS-O56, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O56.md ; MAIS-O57, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O57.md"
+added = 2026-12-05

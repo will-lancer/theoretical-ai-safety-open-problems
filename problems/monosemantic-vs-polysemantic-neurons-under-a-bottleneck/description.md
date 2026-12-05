@@ -1,0 +1,1 @@
+Find the impurity threshold $\delta^*$ at which letting neurons deviate from a single feature first lowers the loss (is $\delta^*=0$ at high sparsity?), and exhibit nearby monosemantic and polysemantic local minima.

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "A correct toy model of computation in superposition"
+ref = "C13.15"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "experiment"
+difficulty = 2
+summary = "What does the compressed-computation toy model actually learn, and what minimal toy model provably exhibits learned computation in superposition?"
+known = "open"
+source = "Bhagat, Molas-Medina, Giglemiani, Heimersheim, \"Compressed computation is (probably) not computation in superposition\", 2026, https://arxiv.org/abs/2606.14673"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Calibration of learned latent reward models"
+ref = "B11.23"
+topic = "learning-theory"
+area = "Computational mechanics and world models"
+kind = "theorem"
+difficulty = 2
+summary = "Give necessary and sufficient conditions for a learned latent reward model to be calibrated against a hidden true reward under partial observability."
+known = "open"
+source = "AISI learning theory area, specification error new question 3, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

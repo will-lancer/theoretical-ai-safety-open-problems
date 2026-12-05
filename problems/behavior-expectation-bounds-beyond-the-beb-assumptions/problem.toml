@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Behavior expectation bounds beyond the BEB assumptions"
+ref = "D19.20"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "theorem"
+difficulty = 2
+summary = "Does a version of the behavior expectation bound hold under realistic assumptions on model distributions, and how should elimination versus suppression be defined?"
+known = "check"
+source = "Wolf, Wies, Avnery, Levine, Shashua, \"Fundamental Limitations of Alignment in Large Language Models\", 2023, https://arxiv.org/abs/2304.11082"
+added = 2026-12-05

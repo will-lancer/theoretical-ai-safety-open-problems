@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Watermarking under weaker attacker oracles"
+ref = "D17.27"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "theorem"
+difficulty = 2
+summary = "Is robust watermarking possible when the attacker lacks a quality oracle or perturbation oracle, or the random walk mixes slowly? Pin down the exact boundary."
+known = "open"
+source = "Zhang, Edelman, Francati, Venturi, Ateniese, Barak, \"Watermarks in the Sand: Impossibility of Strong Watermarking for Generative Models\", 2023, https://arxiv.org/abs/2311.04378"
+added = 2026-12-05

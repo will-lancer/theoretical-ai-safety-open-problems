@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Order of proxy learning and situational awareness"
+ref = "B9.14"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "experiment"
+difficulty = 1
+summary = "In realistic training, does the model perfect its proxy goal before or after gaining situational awareness, and can the ordering be controlled?"
+known = "open"
+source = "Hubinger, \"How likely is deceptive alignment?\", https://www.greaterwrong.com/posts/A9NxPTwbw6r6Awuwt/how-likely-is-deceptive-alignment"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Debate works only if hiding a lie is harder than refuting it. For which natural question classes does this hold, and can path-dependent lying (different claims on different branches) be prevented in general?

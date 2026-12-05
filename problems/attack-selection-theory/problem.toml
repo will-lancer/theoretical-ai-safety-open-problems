@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Attack selection theory"
+ref = "D18.48"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 2
+summary = "Give a theory of optimal attack start and stop policies against trusted monitoring, with adaptive blue-team responses and safety metrics robust to attack-rate changes."
+known = "open"
+source = "Ge-Wang et al., \"Attack Selection in Agentic AI Control Evaluations Meaningfully Decreases Safety\", 2026, https://arxiv.org/html/2606.06529"
+added = 2026-12-05

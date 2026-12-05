@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Frequency selection in modular addition networks"
+ref = "C13.107"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "As the modulus grows, how many Fourier frequencies does a wide ReLU network use for modular addition, and are learned frequencies exchangeable?"
+known = "open"
+source = "MAIS-O52, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O52.md ; MAIS-O58, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O58.md ; MAIS-O59, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O59.md"
+added = 2026-12-05

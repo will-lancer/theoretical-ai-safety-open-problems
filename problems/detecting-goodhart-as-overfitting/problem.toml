@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Detecting Goodhart as overfitting"
+ref = "A4.23"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "theorem"
+difficulty = 2
+summary = "Prove when holding out part of the evidence about the goal detects Goodharting without being gamed by the optimizer."
+known = "framing"
+source = "Gillen, \"Detect Goodhart and shut down\", 2025, https://www.lesswrong.com/posts/ZHFZ6tivEjznkEoby/detect-goodhart-and-shut-down"
+added = 2026-12-05

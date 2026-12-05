@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Scheming-robust scalable oversight"
+ref = "D16.63"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 3
+summary = "Make weak-to-strong oversight robust to a model that intentionally subverts it, under worst-case control-style assumptions. What guarantee can such a protocol give?"
+known = "open"
+source = "UK AISI, Empirical Investigations into AI Monitoring and Red Teaming, https://alignmentproject.aisi.gov.uk/research-area/empirical-investigations-into-ai-monitoring-and-red-teaming"
+added = 2026-12-05

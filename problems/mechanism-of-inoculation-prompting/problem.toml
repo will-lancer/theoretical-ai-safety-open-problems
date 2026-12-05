@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Mechanism of inoculation prompting"
+ref = "B12.4"
+topic = "learning-theory"
+area = "LLM-specific theory"
+kind = "theorem"
+difficulty = 2
+summary = "Give a theory predicting which training prompts inoculate against a trait and by how much, and separate inoculation from mere conditionalization."
+known = "open"
+source = "Tan et al., Inoculation Prompting, 2025, https://arxiv.org/abs/2510.04340; Betley et al. 2025 (educational-context control), https://arxiv.org/abs/2502.17424"
+added = 2026-12-05

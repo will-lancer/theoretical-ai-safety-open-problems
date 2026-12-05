@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Natural specification of semi-instrumental rewards"
+ref = "A3.17"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "concept"
+difficulty = 1
+summary = "Find a natural specification language for semi-instrumental reward functions that keeps learnability."
+known = "open"
+source = "Kosoy, Status 2023 (Direction 16.2), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

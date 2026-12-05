@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Formalizing extinction-level AI risk"
+ref = "C15.29"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "concept"
+difficulty = 3
+summary = "Give a mathematical formalization of existential risk from AI that supports principled measurement rather than expert estimates."
+known = "open"
+source = "https://maisi.org/"
+added = 2026-12-05

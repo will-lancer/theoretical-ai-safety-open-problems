@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Deontic sufficiency hypothesis"
+ref = "C15.47"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "concept"
+difficulty = 3
+summary = "Is there a human-understandable set of nonpositive trajectory features whose drive to zero is feasible and implies existential safety? Can boundaries serve as such features?"
+known = "open"
+source = "davidad, \"An open agency architecture for safe transformative AI\", 2022, https://www.lesswrong.com/posts/pKSmEkSQJsCSTK6nH/an-open-agency-architecture-for-safe-transformative-ai ; Lakin, \"Safety first: safety before full alignment. The deontic sufficiency hypothesis\", 2024, https://www.lesswrong.com/posts/dLbBiAkJFdWK3uu3u/safety-first-safety-before-full-alignment-the-deontic"
+added = 2026-12-05

@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "SAE identifiability beyond extreme sparsity"
+ref = "C13.24"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Give identifiability conditions for sparse autoencoders at realistic sparsity and for real activation distributions, beyond the extreme sparsity of the toy model."
+known = "partial"
+known_note = "sufficient and argued-necessary conditions in the toy model"
+source = "Cui, Zhang, Wang, Wang, \"On the theoretical understanding of identifiable sparse autoencoders and beyond\", 2025, https://arxiv.org/html/2506.15963v1"
+added = 2026-12-05

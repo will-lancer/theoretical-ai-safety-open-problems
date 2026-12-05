@@ -1,0 +1,1 @@
+Formalize the claim that convex production or utility drives optimized systems (markets, organisms, nets) to specialize, producing natural ontological boundaries between differently specialized parts, and prove when it holds.

@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Conditions for subliminal learning in practice"
+ref = "B12.9"
+topic = "learning-theory"
+area = "LLM-specific theory"
+kind = "theorem"
+difficulty = 2
+summary = "Give conditions under which traits transfer subliminally over many gradient steps on sampled and filtered outputs, extending the single-step theorem."
+known = "partial"
+known_note = "single-step theorem"
+source = "Cloud et al., Subliminal Learning, 2025, https://arxiv.org/html/2507.14805"
+added = 2026-12-05

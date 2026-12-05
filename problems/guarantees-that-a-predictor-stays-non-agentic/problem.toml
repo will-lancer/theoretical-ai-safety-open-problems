@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Guarantees that a predictor stays non-agentic"
+ref = "C15.44"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 3
+summary = "Under what conditions does a model trained only to output calibrated conditional probabilities provably stay non-agentic, including through self-fulfilling predictions?"
+known = "open"
+source = "Bengio et al., \"Superintelligent agents pose catastrophic risks: can Scientist AI offer a safer path?\", 2025, https://arxiv.org/html/2502.15657"
+added = 2026-12-05

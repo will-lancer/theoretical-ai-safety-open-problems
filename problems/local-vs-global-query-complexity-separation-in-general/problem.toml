@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Local vs. global query complexity separation in general"
+ref = "C13.39"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Prove in general that local and global interpretability queries separate in complexity, as conjectured from circuit queries."
+known = "open"
+source = "https://arxiv.org/html/2410.08025v3"
+added = 2026-12-05

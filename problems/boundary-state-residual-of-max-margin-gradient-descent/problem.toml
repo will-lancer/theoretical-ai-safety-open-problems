@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Boundary-state residual of max-margin gradient descent"
+ref = "B9.41"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "theorem"
+difficulty = 1
+summary = "In the coin-line toy, does the residual logit at boundary states converge under gradient descent, to what limit, and what is the exact test return?"
+known = "check"
+known_note = "the registry lists a full solution pending review, issue #14"
+source = "MAIS-O89, 2026, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O89.md"
+added = 2026-12-05

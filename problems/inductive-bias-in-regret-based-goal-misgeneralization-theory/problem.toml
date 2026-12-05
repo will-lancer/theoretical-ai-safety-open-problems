@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Inductive bias in regret-based goal-misgeneralization theory"
+ref = "B9.30"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "theorem"
+difficulty = 2
+summary = "Which goal does a learner with a given inductive bias adopt under approximate expected-value training, and what guarantees hold for approximate minimax regret?"
+known = "partial"
+source = "Sadek et al., Mitigating Goal Misgeneralization via Minimax Regret, 2025, https://arxiv.org/html/2507.03068v1"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Bayesian scalable oversight"
+ref = "D16.11"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 2
+summary = "Are there analogues of prover-estimator guarantees for Bayesian oversight, possibly with a weaker success notion such as outcome indistinguishability from the true posterior?"
+known = "open"
+source = "UK AISI, Computational Complexity Theory, https://alignmentproject.aisi.gov.uk/research-area/computational-complexity-theory ; Bengio et al., 2025, https://arxiv.org/abs/2502.15657"
+added = 2026-12-05

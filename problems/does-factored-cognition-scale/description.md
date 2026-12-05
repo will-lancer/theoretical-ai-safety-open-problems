@@ -1,0 +1,1 @@
+HCH-style amplification assumes hard problems decompose into short-context subproblems with text-only communication. Is there a formal model in which this provably reaches (or provably cannot reach) strong capability, given limits on alternating between asking and solving and on passing insights as text?

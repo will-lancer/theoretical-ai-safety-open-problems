@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Probabilistic debate safety case"
+ref = "D16.52"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 2
+summary = "Give a probabilistic debate safety case, with a continuous regret bound linking training error to deployment risk."
+known = "open"
+source = "Buhl et al. 2025, https://arxiv.org/html/2505.03989"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Interpretability methods as statistical estimators"
+ref = "C13.34"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 2
+summary = "Formalize explanations as surrogate models inferred from traces, with null models, effect sizes, and credible sets, and derive the bias-variance tradeoff for explanation classes."
+known = "framing"
+source = "https://arxiv.org/html/2512.18792v1 ; Méloux et al., \"Mechanistic interpretability as statistical estimation: a variance analysis\", 2025, https://arxiv.org/html/2510.00845"
+added = 2026-12-05

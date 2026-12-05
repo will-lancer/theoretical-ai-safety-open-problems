@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Practical proof of training"
+ref = "D19.18"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "algorithm"
+difficulty = 2
+summary = "Can one efficiently prove that a model underwent a qualitative safety intervention, rather than only simple properties like data inclusion?"
+known = "open"
+source = "Casper et al. 2026, Sec. 4.5.3, https://arxiv.org/html/2608.07514"
+added = 2026-12-05

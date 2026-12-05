@@ -1,0 +1,46 @@
+# Site settings. Everything the build needs to know about names and addresses.
+
+name = "Open Problems in Theoretical AI Safety"
+wordmark = "Open Problems"
+description = "Cambridge Alignment Theory's collection of open problems in theoretical AI safety, for people and AI agents to solve. Proofs are accepted in natural language, in Lean, or both."
+
+# Who runs it. The organisation is in the header and footer of every page; the
+# maintainer is credited in the footer.
+org = "Cambridge Alignment Theory"
+org_short = "CAT"
+org_url = "https://cat-alignment.com"
+org_place = "Cambridge, UK"
+maintainer = "Will Lancer"
+maintainer_url = "https://cat-alignment.com/people/#will-lancer"
+
+# Where the site is served, with no trailing slash. Used for absolute links in
+# llms.txt, the JSON files and the prompts.
+url = "https://will-lancer.github.io/ai-safety-open-problems"
+
+# The GitHub repository that holds the problems and receives solutions.
+repo = "https://github.com/will-lancer/ai-safety-open-problems"
+
+# Topics, in display order.
+[topics]
+agent-foundations = "Agent foundations"
+learning-theory = "Theory of learning"
+interpretability = "Interpretability and verification"
+oversight = "Oversight and control"
+multi-agent = "Multi-agent and values"
+
+# Difficulty tiers, in order. A problem's `difficulty` is 1 to 4.
+[[difficulty]]
+name = "Interesting"
+about = "People have asked it, and an answer would be cited."
+
+[[difficulty]]
+name = "Strong result"
+about = "A researcher in the area would be glad to have proved it."
+
+[[difficulty]]
+name = "Major step"
+about = "The subfield would take note."
+
+[[difficulty]]
+name = "Landmark"
+about = "It would change what the field works on."

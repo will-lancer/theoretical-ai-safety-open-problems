@@ -1,0 +1,3 @@
+Take a one-head softmax attention model with vocabulary $v$, context length $T$ and embedding dimension $e$, and a teacher of smaller embedding dimension $e_0$. Compute the generic learning coefficient $\Lambda(v,T,e,e_0)$ and its multiplicity at the zero-padded teacher. The uniform-truth case reduces to reduced-rank regression and is solved. The first open case is $(v,T,e,e_0)=(2,2,2,1)$.
+
+Precise version of [Learning coefficient for a single attention layer](../learning-coefficient-for-a-single-attention-layer/). Rests on a generic-constancy conjecture (MAIS-A6, Conj. 5.3), to be assumed or proved.

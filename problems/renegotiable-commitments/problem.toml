@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Renegotiable commitments"
+ref = "E21.27"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "algorithm"
+difficulty = 1
+summary = "Design algorithms that renegotiate commitments fairly and transparently when circumstances or information change, without making commitment worthless."
+known = "open"
+source = "Hammond et al., 2025, Sec. 3.5.3, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Generalization when world-model learning is infeasible"
+ref = "B11.17"
+topic = "learning-theory"
+area = "Computational mechanics and world models"
+kind = "theorem"
+difficulty = 2
+summary = "Where learning an accurate world model is infeasible, can regret-bounded agents still generalize to long-horizon tasks, or is online learning required?"
+known = "open"
+source = "Richens et al. 2025, https://arxiv.org/html/2506.01622"
+added = 2026-12-05

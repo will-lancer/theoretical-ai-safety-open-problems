@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Conditions that make collusion easy or hard"
+ref = "E21.22"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 2
+summary = "Give a theory of which factors (similarity, communication, number of agents, environment, objectives) make collusion easier, for example as bounds in a stochastic game."
+known = "open"
+source = "Cooperative AI Foundation, \"Collusion\", https://www.cooperativeai.com/grant-research-areas/collusion ; Hammond et al., 2025, Sec. 2.3, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

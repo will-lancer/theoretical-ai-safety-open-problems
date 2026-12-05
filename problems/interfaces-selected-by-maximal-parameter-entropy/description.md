@@ -1,0 +1,1 @@
+Wentworth & Lorell conjecture that training selects internal interfaces (APIs) that maximize the entropy of compatible parameters, decoupling components. Prove this under a stated model of training, and derive predictions about modularity.

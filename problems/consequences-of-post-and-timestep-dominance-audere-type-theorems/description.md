@@ -1,0 +1,1 @@
+Audere proved that two natural shutdownability-plus-usefulness conditions force cyclic preferences. Trace all implications of POST, Timestep Dominance, and Neutrality, and determine whether any further impossibility theorem rules them out.

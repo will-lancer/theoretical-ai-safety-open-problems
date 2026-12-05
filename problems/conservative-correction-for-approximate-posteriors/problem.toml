@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Conservative correction for approximate posteriors"
+ref = "C15.26"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "How can the error of a learned approximate posterior in a harm bound be corrected conservatively, including against loophole-seeking agents?"
+known = "open"
+source = "https://yoshuabengio.org/en/blog/bounding-probability-harm-ai-create-guardrail ; https://arxiv.org/html/2405.06624v2"
+added = 2026-12-05

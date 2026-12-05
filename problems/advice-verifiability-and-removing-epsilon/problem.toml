@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Advice verifiability and removing ε"
+ref = "C14.18"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 1
+summary = "Must advice be verifiable by the estimator, and can the reduction from the epsilon-free principle to the main one be completed?"
+known = "open"
+source = "https://www.alignment.org/blog/competing-with-sampling/"
+added = 2026-12-05

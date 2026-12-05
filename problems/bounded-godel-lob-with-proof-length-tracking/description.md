@@ -1,0 +1,1 @@
+Generalize the parametric bounded Löb theorem to a bounded analogue of Gödel–Löb modal logic that tracks the proof lengths each provability operator needs; use it to compute proof lengths in agent matchups.

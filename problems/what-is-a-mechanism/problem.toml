@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "What is a \"mechanism\"?"
+ref = "C13.45"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 2
+summary = "Give a canonical definition of mechanism that is faithful, minimal, and simple, and prove how it relates to activation features."
+known = "open"
+source = "Braun, Bushnaq, Heimersheim, Mendel, Sharkey, \"Interpretability in parameter space: minimizing mechanistic description length with attribution-based parameter decomposition\", 2025, https://arxiv.org/html/2501.14926v1"
+added = 2026-12-05

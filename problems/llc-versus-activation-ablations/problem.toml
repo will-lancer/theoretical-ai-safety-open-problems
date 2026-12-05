@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "LLC versus activation ablations"
+ref = "B8.28"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "experiment"
+difficulty = 1
+summary = "How do weight-space learning coefficient estimates relate to activation-space ablation measures of a component's importance, and when do they agree?"
+known = "open"
+source = "Timaeus project list, https://timaeus.co/projects"
+added = 2026-12-05

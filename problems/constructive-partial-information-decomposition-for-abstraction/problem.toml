@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Constructive partial information decomposition for abstraction learning"
+ref = "A6.14"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "concept"
+difficulty = 2
+summary = "Give correct constructive definitions of unique, redundant, and synergistic information over many variables, so abstraction learning can be done by learning them."
+known = "open"
+source = "Ruthenis, \"Research Agenda: Synthesizing Standalone World-Models\", 2025, https://www.lesswrong.com/posts/LngR93YwiEpJ3kiWh/research-agenda-synthesizing-standalone-world-models"
+added = 2026-12-05

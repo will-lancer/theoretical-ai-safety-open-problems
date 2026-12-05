@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Stability of susceptibilities versus gradient attributions"
+ref = "MI-M9"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 2
+summary = "Prove that moving along the zero set of the loss changes a susceptibility only slightly, while a gradient attribution can change by order one."
+known = "framing"
+added = 2026-12-05

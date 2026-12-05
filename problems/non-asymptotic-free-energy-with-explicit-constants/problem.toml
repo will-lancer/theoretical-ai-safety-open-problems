@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Non-asymptotic free energy with explicit constants"
+ref = "SLT-A5"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 2
+summary = "For normal crossing loss functions, give explicit constants bounding the free energy error around its leading asymptotic form with high probability at finite sample size."
+known = "open"
+added = 2026-12-05

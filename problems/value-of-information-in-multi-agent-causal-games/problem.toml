@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Value of information in multi-agent causal games"
+ref = "E20.38"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "theorem"
+difficulty = 2
+summary = "Give graphical criteria for when information has positive, zero or negative value in multi-agent, multi-decision causal games."
+known = "open"
+source = "Hammond et al., \"Reasoning about Causality in Games\", 2023, Sec. 8.2, https://arxiv.org/pdf/2301.02324"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Are there analogues of prover-estimator guarantees for Bayesian oversight (e.g. a "scientist AI")? Exact inference is exponential, so a weaker success notion like outcome indistinguishability from the true posterior may be needed.

@@ -1,0 +1,1 @@
+Hänni et al. show width-$d$ networks with error-correction layers emulate circuits of width $\tilde O(d^{1.5})$ at polynomial depth. Is $d^{1.5}$ optimal, and can noise accumulation across layers be controlled without dedicated correction layers?

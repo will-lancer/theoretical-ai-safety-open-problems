@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Probes: causal vs. correlational, and generalization"
+ref = "C13.62"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "When does a probe direction correspond to a causally used variable, and how can probes be regularized to generalize out of distribution?"
+known = "open"
+source = "https://arxiv.org/html/2501.16496 (Sec. 2.2.3) ; DeepMind mech interp team, \"Negative results for sparse autoencoders on downstream tasks and deprioritising SAE research\", 2025, https://www.lesswrong.com/posts/4uXCAJNuPKtKBsi28/negative-results-for-saes-on-downstream-tasks"
+added = 2026-12-05

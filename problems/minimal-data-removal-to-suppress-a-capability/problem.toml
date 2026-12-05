@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Minimal data removal to suppress a capability"
+ref = "D19.7"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "algorithm"
+difficulty = 1
+summary = "Find the minimal training subset whose removal would suppress a harmful capability, and decide whether it can be found efficiently."
+known = "open"
+source = "UK AISI, Learning Theory, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

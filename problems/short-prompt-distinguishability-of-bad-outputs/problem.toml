@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Short-prompt distinguishability of bad outputs"
+ref = "D16.45"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 1
+summary = "When can every harmful output be told apart from good ones by a short prompt, and what if the distinguisher is limited to TC0?"
+known = "open"
+source = "Pfau & Irving 2025, https://www.alignmentforum.org/posts/CuneN5HmLnztsLRzD/unexploitable-search-blocking-malicious-use-of-free-1"
+added = 2026-12-05

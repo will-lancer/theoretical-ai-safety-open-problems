@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Data composition and scaling laws"
+ref = "B10.25"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "experiment"
+difficulty = 1
+summary = "Why does data composition, in size and diversity, change scaling laws, and how does its effect compare to architecture and optimizer effects?"
+known = "open"
+source = "AISI learning theory area, data distribution established question 3, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

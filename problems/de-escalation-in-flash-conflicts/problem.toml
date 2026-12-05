@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "De-escalation in flash conflicts"
+ref = "E23.13"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "concept"
+difficulty = 1
+summary = "How can de-escalation mechanisms be built for fast AI-driven conflicts in which structural distrust is part of the risk?"
+known = "open"
+source = "Critch, 2021, https://www.alignmentforum.org/posts/LpM3EAakwYdS6aRKf/what-multipolar-failure-looks-like-and-robust-agent-agnostic"
+added = 2026-12-05

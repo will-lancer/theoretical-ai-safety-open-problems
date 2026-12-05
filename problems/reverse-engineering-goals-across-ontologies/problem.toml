@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Reverse-engineering goals across ontologies"
+ref = "A5.17"
+topic = "agent-foundations"
+area = "Agency and goals"
+kind = "concept"
+difficulty = 2
+summary = "How should an agent with one ontology ascribe goals to an agent built on another, and are some goals more intelligent than others?"
+known = "framing"
+source = "Taylor, \"Measuring intelligence and reverse-engineering goals\", 2025, https://www.lesswrong.com/posts/eLDgDAWphHaAJYMxN/measuring-intelligence-and-reverse-engineering-goals"
+added = 2026-12-05

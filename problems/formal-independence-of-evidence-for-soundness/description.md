@@ -1,0 +1,1 @@
+Debate soundness needs subclaims whose evidence is independent. What exact independence notion suffices, and can alternatives to the Brown-Cohen et al. notion still give $(\epsilon,\rho)$-stability? How does it change in the Bayesian setting?

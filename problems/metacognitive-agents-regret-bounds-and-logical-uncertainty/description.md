@@ -1,0 +1,1 @@
+Define agents that reason about their own computations (metacognition) and prove they learn faster or more robustly than non-metacognitive agents; in particular, sample complexity of learning string machines in a query model should scale with description size, not number of states.

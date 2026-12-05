@@ -1,0 +1,1 @@
+Define distortion as the worst-case gap between the best average utility and what the learned policy achieves. NLHF is minimax-optimal at about $\beta/2$; what is RLHF's exact distortion when the comparison distribution matches the reference policy, what is Borda's tight distortion, and what are the distortions of other methods?

@@ -1,0 +1,1 @@
+VPD decompositions break under strong adversarial ablation of unused components. Is full robustness achievable or even desirable, and what notion of faithfulness should a parameter decomposition satisfy?

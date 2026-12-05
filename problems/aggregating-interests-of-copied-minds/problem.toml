@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Aggregating interests of copied minds"
+ref = "E22.43"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "concept"
+difficulty = 1
+summary = "How should the interests of many near-identical AI instances be aggregated, and how should one instance, one vote work when copying is cheap?"
+known = "open"
+source = "MacAskill and Moorhouse, \"Preparing for the Intelligence Explosion\", Forethought, 2025, https://www.forethought.org/research/preparing-for-the-intelligence-explosion"
+added = 2026-12-05

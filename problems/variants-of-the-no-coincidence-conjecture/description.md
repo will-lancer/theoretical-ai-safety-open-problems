@@ -1,0 +1,1 @@
+Can the advice be taken quasi-linear size $\tilde O(|C|)$? Does the random-circuit distribution matter (beyond good mixing)? Is the conjecture independent of ZFC if true? Can a verifier be built that is itself a formal heuristic-argument checker?

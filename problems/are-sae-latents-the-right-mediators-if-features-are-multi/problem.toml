@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Are SAE latents the right mediators if features are multi-dimensional?"
+ref = "C13.50"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 2
+summary = "If some features occupy multi-dimensional subspaces, what are the correct units for circuit analysis, and how do circuits compose them?"
+known = "open"
+source = "https://arxiv.org/html/2405.14860v3"
+added = 2026-12-05

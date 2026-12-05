@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "A complete set of heuristic-estimator axioms"
+ref = "C14.29"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 2
+summary = "Does adding a formal unpredictable-errors axiom give a complete set of heuristic-estimator axioms, and is there a polynomial-time estimator satisfying all of them?"
+known = "open"
+source = "https://alignment.org/blog/research-update-towards-a-law-of-iterated-expectations-for-heuristic-estimators ; https://arxiv.org/abs/2211.06738"
+added = 2026-12-05

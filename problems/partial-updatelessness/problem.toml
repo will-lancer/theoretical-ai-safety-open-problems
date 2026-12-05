@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Partial updatelessness"
+ref = "A1.9"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "concept"
+difficulty = 1
+summary = "Formalize partial updatelessness as a lattice over what an agent has updated on, and find which points are reflectively stable or ex-ante good."
+known = "open"
+source = "Soto, \"The lattice of partial updatelessness\", 2024, https://www.lesswrong.com/posts/Jn43ZrzKZ86pd5HPM/the-lattice-of-partial-updatelessness"
+added = 2026-12-05

@@ -1,0 +1,3 @@
+Stochastic gradient Langevin dynamics (SGLD) with decaying step sizes is known to converge to the posterior under standard conditions (Teh et al. 2016). Those conditions fail for models with degenerate minima.
+
+The task is to prove almost-sure convergence of SGLD with decaying steps to the localized tempered posterior for a class of losses $K$ with degenerate minima. The class should include at least normal crossing losses and deep linear network losses. The localized tempered posterior is proportional to $\exp(-n\beta L_n(w)-\tfrac{\gamma}{2}\lVert w-w^*\rVert^2)$, where $L_n$ is the empirical loss, $\beta$ is an inverse temperature and $w^*$ is a local minimum.

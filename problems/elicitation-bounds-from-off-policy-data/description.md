@@ -1,0 +1,1 @@
+Off-policy data elicits capability only up to the minimum of the demonstrated level and the model's ability to imitate it. Can one bound elicited capability beyond demonstrations, e.g. for AI-specific strategies humans never show?

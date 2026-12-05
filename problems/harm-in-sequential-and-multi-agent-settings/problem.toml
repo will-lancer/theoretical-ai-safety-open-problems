@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Harm in sequential and multi-agent settings"
+ref = "E20.34"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "theorem"
+difficulty = 1
+summary = "Extend counterfactual harm to sequential decisions, multi-agent settings, and unknown causal models with confounding."
+known = "open"
+source = "Richens, Beard, Thompson, \"Counterfactual harm\", 2022, https://ar5iv.labs.arxiv.org/html/2204.12993"
+added = 2026-12-05

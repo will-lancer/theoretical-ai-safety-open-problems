@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Manipulability of shutdownable agents by third parties"
+ref = "A4.6"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "theorem"
+difficulty = 1
+summary = "Are shutdownable agents cheaply exploitable by other agents, and what does exploitation cost in multi-agent settings?"
+known = "open"
+source = "Thornley 2024 (sec. 21.5), https://www.lesswrong.com/posts/YbEbwYWkf8mv9jnmi/the-shutdown-problem-incomplete-preferences-as-a-solution"
+added = 2026-12-05

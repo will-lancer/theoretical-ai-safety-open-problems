@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Compute bottlenecks at fixed hardware"
+ref = "E23.15"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "experiment"
+difficulty = 1
+summary = "How steep are diminishing returns to research at a fixed compute scale, and do workarounds keep the returns parameter above one?"
+known = "open"
+source = "Eth and Davidson, 2025, https://www.forethought.org/research/will-ai-r-and-d-automation-cause-a-software-intelligence-explosion ; Trammell and Korinek, \"Economic Growth under Transformative AI\", 2025 revision, https://www.nber.org/system/files/working_papers/w31815/revisions/w31815.rev1.pdf"
+added = 2026-12-05

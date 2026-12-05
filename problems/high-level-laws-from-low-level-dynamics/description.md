@@ -1,0 +1,1 @@
+Natural latents may say which variables appear in high-level laws (gas laws, circuit laws), but not the laws. What general rules govern emergent high-level dynamics, and how can they be found and represented efficiently from the low level?

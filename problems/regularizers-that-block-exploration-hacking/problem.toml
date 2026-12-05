@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Regularizers that block exploration hacking"
+ref = "D18.36"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 2
+summary = "Which regularizers provably prevent exploration hacking, and at what cost in sample efficiency?"
+known = "open"
+source = "UK AISI, Evaluation and Guarantees in Reinforcement Learning, https://alignmentproject.aisi.gov.uk/research-area/evaluation-and-guarantees-in-reinforcement-learning"
+added = 2026-12-05

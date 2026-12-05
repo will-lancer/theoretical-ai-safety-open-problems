@@ -1,0 +1,1 @@
+Compact proofs of model performance built from mechanistic understanding degrade because bounding unexplained "structureless noise" in the worst case compounds across components. Find proof strategies (or relaxed guarantees) whose length and tightness do not blow up from this noise.

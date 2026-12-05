@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Mechanistic estimate for a 432-parameter AlgZoo model"
+ref = "C14.22"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "algorithm"
+difficulty = 2
+summary = "Find a mechanistic estimate of the accuracy of a small trained RNN that matches random sampling in error versus compute."
+known = "open"
+source = "ARC, \"AlgZoo: uninterpreted models with fewer than 1,500 parameters\", 2026, https://www.alignment.org/blog/algzoo-uninterpreted-models-with-fewer-than-1-500-parameters/"
+added = 2026-12-05

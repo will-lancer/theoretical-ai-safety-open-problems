@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Selecting among zero-loss dictionary solutions and escaping spurious minima"
+ref = "C13.25"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Give a selection criterion that picks ground-truth features among zero-loss dictionary solutions and an algorithm that provably escapes spurious minima."
+known = "open"
+source = "Tang et al., \"A unified theory of sparse dictionary learning in mechanistic interpretability: piecewise biconvexity and spurious minima\", 2025/2026, https://arxiv.org/html/2512.05534v3"
+added = 2026-12-05

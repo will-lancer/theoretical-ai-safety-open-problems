@@ -1,0 +1,1 @@
+The safety case assumes a colluding monitor's best policy is binary (max or min suspicion), so the blue team gets at most one bit per response. Prove or refute this, and handle correlated (non-independent) collusion, monitor and trusted-monitor scores.

@@ -1,0 +1,1 @@
+In the cross-examination version of error-dodging debate, the classifier must plan ahead and stay consistent across overlapping oracle queries while rarely rejecting. Can it be built incrementally down the tree, and does such a strategy exist?

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "The general simulation-measure version of the malign prior"
+ref = "B9.18"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "concept"
+difficulty = 1
+summary = "Is there a well-defined measure making the simulation-based malign prior argument a theorem, and does expected-value reasoning actually block hijacking?"
+known = "open"
+source = "Matolcsi, \"'The Solomonoff Prior is Malign' is a special case of a simpler argument\", https://www.lesswrong.com/posts/KSdqxrrEootGSpKKE/the-solomonoff-prior-is-malign-is-a-special-case-of-a"
+added = 2026-12-05

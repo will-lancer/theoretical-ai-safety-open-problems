@@ -1,0 +1,1 @@
+Bengio et al. bound the probability of violating a safety spec by maximizing over cautious but plausible hypotheses. Can the bound avoid underestimating risk while not being so overcautious that it blocks useful actions?

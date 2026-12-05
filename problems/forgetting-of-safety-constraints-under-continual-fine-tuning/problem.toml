@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Forgetting of safety constraints under continual fine-tuning"
+ref = "B10.19"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 2
+summary = "How fast do models forget safety constraints during continual fine-tuning, can the rate be bounded analytically, and why are language models resistant to catastrophic forgetting?"
+known = "open"
+source = "AISI learning theory area, generalisation new question 1 and ICL established question 3, https://alignmentproject.aisi.gov.uk/research-area/learning-theory; Anwar et al. 2024, Q78, https://arxiv.org/html/2404.09932"
+added = 2026-12-05

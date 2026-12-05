@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Automatic construction of program equilibria"
+ref = "E21.13"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "algorithm"
+difficulty = 2
+summary = "How can cooperative program-equilibrium strategies be built automatically in general asymmetric settings where submitting identical code is impossible?"
+known = "partial"
+known_note = "robust and simulation-based program equilibria cover some cases"
+source = "Clifton, \"Cooperation, Conflict, and Transformative AI\", Sec. 3.2, 2019, https://www.alignmentforum.org/s/p947tK8CoBbdpPtyK/p/8xKhCbNrdP4gaA8c3 ; Oesterheld, dissertation proposal, https://www.andrew.cmu.edu/user/coesterh/dissertation_proposal.pdf"
+added = 2026-12-05

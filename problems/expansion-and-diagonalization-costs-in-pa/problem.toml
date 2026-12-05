@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Expansion and diagonalization costs in PA"
+ref = "A2.10"
+topic = "agent-foundations"
+area = "Embedded agency"
+kind = "theorem"
+difficulty = 1
+summary = "Determine, for a concrete efficient proof system, the cost of proving a statement has a proof of given size and the cost of diagonalization."
+known = "open"
+source = "Levine, MAIS-O12 and MAIS-O13, 2026, https://raw.githubusercontent.com/lionellevine/MAIS/main/open-problems/README.md"
+added = 2026-12-05

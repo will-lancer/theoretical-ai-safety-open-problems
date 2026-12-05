@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Regret bounds for regular decision processes with few states"
+ref = "A3.14"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "theorem"
+difficulty = 1
+summary = "Find assumptions weaker than full random-policy coverage under which regular decision processes admit efficient regret bounds."
+known = "open"
+source = "Kosoy, Status 2023 (Direction 9), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

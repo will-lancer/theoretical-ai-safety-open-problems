@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Bounded sophistication as the theory of structure"
+ref = "C14.15"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "concept"
+difficulty = 2
+summary = "Is resource-bounded sophistication the right measure for when estimators fail, and can advice always be expressed as compute-bounded sophistication constructions?"
+known = "open"
+source = "https://www.alignment.org/blog/a-mikes-eye-view-of-arcs-research/"
+added = 2026-12-05

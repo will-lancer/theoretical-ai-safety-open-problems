@@ -1,0 +1,1 @@
+No LLM defense has formal, quantifiable security, and certified methods do not scale to LLMs; the gap between certified bounds and attacks is large. Are useful certificates possible at LLM scale for any meaningful threat model?

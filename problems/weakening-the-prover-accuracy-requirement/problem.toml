@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Weakening the prover-accuracy requirement"
+ref = "D16.3"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 1
+summary = "Can the requirement that the prover accurately estimate subclaim probabilities be reduced in the prover-estimator debate soundness proof while keeping soundness?"
+known = "open"
+source = "UK AISI, Computational Complexity Theory, https://alignmentproject.aisi.gov.uk/research-area/computational-complexity-theory ; Brown-Cohen et al. 2025, https://arxiv.org/abs/2506.13609"
+added = 2026-12-05

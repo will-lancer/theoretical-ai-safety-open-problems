@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Impossibility theorems for AI objectives"
+ref = "E22.19"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 2
+summary = "Do formalisms beyond partial orders and distributions over orders escape population-ethics impossibility theorems for AI objectives, and with what bounds on violation probability?"
+known = "partial"
+known_note = "no uncertain ordering pushes every violation probability below $1/n$ for an $n$-step cycle"
+source = "Eckersley, \"Impossibility and Uncertainty Theorems in AI Value Alignment\", 2019, https://ar5iv.labs.arxiv.org/html/1901.00064"
+added = 2026-12-05

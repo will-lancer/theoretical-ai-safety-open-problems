@@ -1,0 +1,1 @@
+Predict scaling-law exponents a priori from data, architecture, and optimizer. Which mechanistic factors (data manifold dimension, feature learning, pattern frequencies) set them, and are exponents bounded by the data?

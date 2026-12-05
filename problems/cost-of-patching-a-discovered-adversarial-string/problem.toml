@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Cost of patching a discovered adversarial string"
+ref = "D19.3"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "theorem"
+difficulty = 2
+summary = "After finding an adversarial string, how much extra data or parameter change is needed to provably rule it out and its neighbors without retraining?"
+known = "open"
+source = "UK AISI, Learning Theory, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

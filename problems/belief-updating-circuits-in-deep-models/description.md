@@ -1,0 +1,1 @@
+Single-layer transformers perform a constrained, parallelized Bayesian update set by attention's limits. How do deeper models refine this, and do LLMs compute belief updates with an identifiable circuit? The post-attention, pre-MLP deviations from theory are unexplained.

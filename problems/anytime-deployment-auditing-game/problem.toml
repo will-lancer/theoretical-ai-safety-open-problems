@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Anytime-deployment auditing game"
+ref = "D18.11"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 2
+summary = "Give a full theory of optimal audit allocation in control games when the deployment horizon is unknown or infinite."
+known = "partial"
+known_note = "known-horizon case solved in the paper; anytime case only preliminary"
+source = "Terekhov, Liu, Gulcehre, Albanie, \"Control Tax: The Price of Keeping AI in Check\", 2025, https://arxiv.org/html/2506.05296"
+added = 2026-12-05

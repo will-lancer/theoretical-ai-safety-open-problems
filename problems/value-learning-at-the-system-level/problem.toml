@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Value learning at the system level"
+ref = "E23.12"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "concept"
+difficulty = 2
+summary = "What does it mean for a whole process, rather than a single agent, to learn and serve human values?"
+known = "open"
+source = "Critch, 2021, https://www.alignmentforum.org/posts/LpM3EAakwYdS6aRKf/what-multipolar-failure-looks-like-and-robust-agent-agnostic"
+added = 2026-12-05

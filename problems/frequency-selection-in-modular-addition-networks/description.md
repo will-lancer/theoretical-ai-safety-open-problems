@@ -1,0 +1,1 @@
+As $p\to\infty$, how many Fourier frequencies does a width-$\Theta(p)$ ReLU network trained on addition mod $p$ use? Are learned frequencies exchangeable beyond the multiplicative symmetry? For two neurons on mod-5 addition, which frequency assignments attract?

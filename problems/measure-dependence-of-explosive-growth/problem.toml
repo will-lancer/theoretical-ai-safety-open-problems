@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Measure dependence of explosive growth"
+ref = "E23.18"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "concept"
+difficulty = 1
+summary = "Which cardinal measures of capability have a meaningful singularity, and which have only a coordinate singularity?"
+known = "open"
+source = "Ord, https://www.forethought.org/research/the-dynamics-of-intelligence-explosions"
+added = 2026-12-05

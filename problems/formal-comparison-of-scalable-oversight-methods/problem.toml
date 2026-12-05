@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Formal comparison of scalable oversight methods"
+ref = "D16.64"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 2
+summary = "Formalize debate, amplification, recursive reward modeling and others in one framework to compare their strengths and decide which are complementary or interchangeable."
+known = "open"
+source = "Anwar et al. 2024, Q96, https://arxiv.org/html/2404.09932"
+added = 2026-12-05

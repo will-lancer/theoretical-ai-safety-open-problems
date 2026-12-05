@@ -1,0 +1,1 @@
+Regret bounds of the form $\tilde O(K^\alpha\tau^\beta T^\delta)$ (K = description complexity, $\tau$ = diameter) are impossible because of password games. What is the right replacement guarantee (e.g. "epistemic regret") that scales with information to be learned, and which algorithms achieve it?

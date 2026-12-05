@@ -1,0 +1,1 @@
+The long-run effect of AI on wages and labor share depends on returns to scale, natural resources, and the direction of technical change. Which regime holds, and can a robust sign result be proven under weak assumptions?

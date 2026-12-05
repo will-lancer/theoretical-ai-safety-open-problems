@@ -1,0 +1,1 @@
+Give a theory of which factors (agent similarity, communication form, number of agents, environment structure, objectives) make collusion easier, e.g., as bounds on collusion in a partially observable stochastic game.

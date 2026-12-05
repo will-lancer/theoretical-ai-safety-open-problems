@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Linear representation hypothesis as a choice between minima"
+ref = "MI-M4"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 1
+summary = "For a cyclic variable such as modular addition, compare linear and circular encodings by local learning coefficient and find which is selected when."
+known = "framing"
+added = 2026-12-05

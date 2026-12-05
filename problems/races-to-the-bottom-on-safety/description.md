@@ -1,0 +1,1 @@
+Model the safety–speed trade-off between competing AI developers or states, including first-strike incentives from the security dilemma, and find conditions under which cooperation on safety is stable.

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Polynomial sample complexity for dictionary uniqueness with growing sparsity"
+ref = "C13.96"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "With growing sparsity, do polynomially many sparse samples suffice for the dictionary to be uniquely determined up to permutation and scaling?"
+known = "open"
+source = "MAIS-O38, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O38.md"
+added = 2026-12-05

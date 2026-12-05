@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Natural ontology for interpreting human values"
+ref = "A6.23"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "concept"
+difficulty = 3
+summary = "Given all physical facts, determine what humans' preferences are, including contested cases, with residual ambiguity small enough to survive Goodhart's curse."
+known = "open"
+source = "Kosoy, \"Desiderata for the Theory of Agents\" (Descriptive), 2026, https://www.lesswrong.com/posts/sqjti8dxcKSvZJikd/desiderata-for-the-theory-of-agents"
+added = 2026-12-05

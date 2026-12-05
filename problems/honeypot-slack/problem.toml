@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Honeypot slack"
+ref = "D18.47"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 1
+summary = "How many honeypots can a scheming monitor fail before training corrects it, with a basis in learning theory?"
+known = "open"
+source = "Gardner-Challis et al. 2026, https://arxiv.org/html/2602.20628v2"
+added = 2026-12-05

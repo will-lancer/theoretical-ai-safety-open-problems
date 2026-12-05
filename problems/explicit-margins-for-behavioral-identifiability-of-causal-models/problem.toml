@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Explicit margins for behavioral identifiability of causal models"
+ref = "C13.112"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Under explicit margin conditions, must two causal models with identical optimal behavior under all interventions and masks be equal, with explicit polynomial conditions?"
+known = "check"
+known_note = "claimed solutions pending review, per the files"
+source = "MAIS-O23, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O23.md ; MAIS-O24, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O24.md"
+added = 2026-12-05

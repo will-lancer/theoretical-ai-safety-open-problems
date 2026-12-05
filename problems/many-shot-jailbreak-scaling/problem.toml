@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Many-shot jailbreak scaling"
+ref = "D19.31"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "experiment"
+difficulty = 1
+summary = "Do many-shot jailbreaks get worse with scale, and does a theory of in-context learning predict it?"
+known = "open"
+source = "Google DeepMind 2025, Sec. 5.3.2, https://arxiv.org/html/2504.01849v1 ; UK AISI, Learning Theory, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

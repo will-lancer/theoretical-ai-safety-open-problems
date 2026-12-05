@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Indistinguishable synthetic inputs"
+ref = "D18.33"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 2
+summary = "When can a weaker generator produce inputs that a stronger discriminator cannot tell from real ones?"
+known = "framing"
+source = "Greenblatt & Stastny 2025, https://blog.redwoodresearch.org/p/7-tractable-directions-in-ai-control ; Shlegeris 2024, https://www.lesswrong.com/posts/GCqoks9eZDfpL8L3Q/how-to-prevent-collusion-when-using-untrusted-models-to"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Geometric meaning of the multiplicity m and the log log n term"
+ref = "SLT-A3"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 1
+summary = "Give a geometric description of the multiplicity of the learning coefficient for deep linear networks and prove it matches Aoyagi's formula for all widths and ranks."
+known = "framing"
+source = "Aoyagi 2024 ; Murfet, AXRP episode 31"
+added = 2026-12-05

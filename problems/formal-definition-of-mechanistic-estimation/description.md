@@ -1,0 +1,1 @@
+Give a precise definition of what makes an estimator mechanistic (deductive from structure, not inductive from samples), tied to the architecture, so that the MSP becomes a formal statement that excludes trivial advice that just records the answer.

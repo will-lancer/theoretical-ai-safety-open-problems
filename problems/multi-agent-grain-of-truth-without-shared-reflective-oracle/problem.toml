@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Multi-agent grain of truth without shared reflective oracle"
+ref = "A3.31"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "theorem"
+difficulty = 2
+summary = "Find a decentralized construction where independently designed agents, without a shared reflective oracle, still converge to sensible equilibria."
+known = "open"
+source = "Kosoy, Status 2023 (Subproblem 2.3), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

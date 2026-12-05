@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Decision rules under moral uncertainty for AI"
+ref = "E22.21"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 2
+summary = "Which decision rules under moral uncertainty, such as deferring to humans, satisficing or quantilizing, are appropriate for AI, and when does each have guarantees?"
+known = "open"
+source = "Eckersley, 2019, https://ar5iv.labs.arxiv.org/html/1901.00064"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Oversight that needs neither an honest opponent nor stability"
+ref = "D16.68"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 2
+summary = "Can a practical oversight protocol be built on signed oracle answers, without an honest opponent or robustness assumptions? What replaces signing for human judges?"
+known = "open"
+source = "Chiesa et al. 2026, https://arxiv.org/abs/2610.01995"
+added = 2026-12-05

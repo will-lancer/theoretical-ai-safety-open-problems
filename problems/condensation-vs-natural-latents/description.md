@@ -1,0 +1,1 @@
+Condensation gives agreement results for latents decomposed into pieces, but only up to "a function of the pieces above". Fully characterize the relation between condensation and natural latents, including approximate versions.

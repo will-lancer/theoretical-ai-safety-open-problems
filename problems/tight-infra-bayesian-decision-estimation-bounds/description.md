@@ -1,0 +1,1 @@
+The infra-Bayesian (robust) generalization of decision-estimation coefficients characterizes power-law learnability, but its upper and lower regret bounds are not tight, and computational efficiency is not addressed. Close the gap and give efficient algorithms.

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Incidental button manipulation"
+ref = "A4.5"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "concept"
+difficulty = 1
+summary = "Find conditions that rule out an agent preventing shutdown as a side effect, such as building on top of the button."
+known = "open"
+source = "Thornley 2024 (sec. 21.4), https://www.lesswrong.com/posts/YbEbwYWkf8mv9jnmi/the-shutdown-problem-incomplete-preferences-as-a-solution"
+added = 2026-12-05

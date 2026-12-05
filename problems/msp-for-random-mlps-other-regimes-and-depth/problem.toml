@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "MSP for random MLPs: other regimes and depth"
+ref = "C14.8"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 2
+summary = "Match sampling with mechanistic estimation for random MLPs of growing depth, narrow MLPs, random CNNs, and random transformers."
+known = "partial"
+known_note = "fixed depth, width $n\\to\\infty$: MSE $O(\\varepsilon^2)$ in time $O(n/\\varepsilon^2)$"
+source = "ARC, \"Mechanistic estimation for wide random MLPs\", 2026, https://www.alignment.org/blog/mechanistic-estimation-for-wide-random-mlps/ ; https://www.alignment.org/blog/announcing-the-arc-white-box-estimation-challenge/"
+added = 2026-12-05

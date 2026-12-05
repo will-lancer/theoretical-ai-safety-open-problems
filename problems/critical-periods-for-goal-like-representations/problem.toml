@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Critical periods for goal-like representations"
+ref = "B9.39"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "experiment"
+difficulty = 1
+summary = "Are there critical periods in training when goal-like representations form and then resist change, and how much out-of-distribution goal behavior is explained by initialization randomness?"
+known = "open"
+source = "AISI learning theory area, generalisation established question 1, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

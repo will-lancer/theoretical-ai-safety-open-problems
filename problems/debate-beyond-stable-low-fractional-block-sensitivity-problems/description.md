@@ -1,0 +1,1 @@
+FBS debate is instance-optimal among black-box protocols for problems with stable decompositions, linked to fractional block sensitivity. What can any protocol do for high-sensitivity problems, and can non-black-box use of the human judge (e.g. structure of the oracle) beat the black-box lower bound?

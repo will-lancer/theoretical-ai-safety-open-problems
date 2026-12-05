@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Which decision theory training produces"
+ref = "E20.31"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "theorem"
+difficulty = 2
+summary = "Which decision theory does a learning agent end up acting on, under which training conditions, and can training shape it?"
+known = "open"
+source = "Everitt et al., \"Reward Hacking from a Causal Perspective\", https://www.alignmentforum.org/s/pcdHisDEGLbxrbSHD/p/aw5nqamqtnDnW8w9u"
+added = 2026-12-05

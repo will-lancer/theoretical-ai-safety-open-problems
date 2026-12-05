@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Assumptions that make OOD detection possible"
+ref = "B10.72"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "concept"
+difficulty = 2
+summary = "Which well-justified assumptions make out-of-distribution detection tractable, with guarantees, in high dimension, given that detection without assumptions is impossible?"
+known = "open"
+source = "Handling Out-of-Distribution Data: A Survey, 2025, https://arxiv.org/html/2507.21160v1"
+added = 2026-12-05

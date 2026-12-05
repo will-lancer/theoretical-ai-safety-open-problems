@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Self-fulfilling prophecies in powerful predictors"
+ref = "B12.18"
+topic = "learning-theory"
+area = "LLM-specific theory"
+kind = "theorem"
+difficulty = 2
+summary = "Will powerful predictors make self-fulfilling predictions when their outputs affect the world they predict, and which inductive biases decide this?"
+known = "open"
+source = "janus, Simulators, https://www.greaterwrong.com/posts/vJFdjigzmcXMhNTsx/simulators"
+added = 2026-12-05

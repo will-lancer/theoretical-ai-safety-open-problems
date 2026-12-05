@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Information-seeking incentives in value learning"
+ref = "A7.10"
+topic = "agent-foundations"
+area = "Value learning and specification"
+kind = "concept"
+difficulty = 1
+summary = "How can the incentive of an uninfluenceable value learner to gather information about the user's values be bounded or shaped so it stays harmless?"
+known = "open"
+source = "Everitt et al. 2019/2021 (Claims 4-5 discussion), https://arxiv.org/abs/1908.04734"
+added = 2026-12-05

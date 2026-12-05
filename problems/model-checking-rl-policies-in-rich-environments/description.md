@@ -1,0 +1,1 @@
+Verification of RL agents is limited to simple environments. Give scalable model-checking methods (possibly LLM-guided but with sound checkers) for policies in high-dimensional stochastic environments.

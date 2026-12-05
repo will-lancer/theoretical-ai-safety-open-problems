@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Submodularity of other global importance measures"
+ref = "C13.92"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Do other global importance measures, such as KL-based ones, have the same submodular structure under feature independence?"
+known = "open"
+source = "https://arxiv.org/html/2602.18160v1"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Light CoT-monitor pressure in RL helps, but heavy pressure teaches models to hide intent while still hacking. Which training pressures degrade monitorability, where is the threshold, and what is the "monitorability tax"?

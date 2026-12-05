@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Inter-query misuse detection"
+ref = "D19.32"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "concept"
+difficulty = 2
+summary = "What can be guaranteed when detecting malicious tasks split into innocuous subqueries, against decomposition attacks?"
+known = "open"
+source = "Anthropic 2025, https://alignment.anthropic.com/2025/recommended-directions/"
+added = 2026-12-05

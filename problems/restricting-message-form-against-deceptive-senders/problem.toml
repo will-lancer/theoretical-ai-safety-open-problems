@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Restricting message form against deceptive senders"
+ref = "D18.2"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 1
+summary = "Can restricting the message space raise the information transmitted in equilibrium when the receiver knows a misaligned AI is deceiving? How sensitive is this?"
+known = "open"
+source = "UK AISI, Economic Theory and Game Theory, https://alignmentproject.aisi.gov.uk/research-area/economic-theory-and-game-theory"
+added = 2026-12-05

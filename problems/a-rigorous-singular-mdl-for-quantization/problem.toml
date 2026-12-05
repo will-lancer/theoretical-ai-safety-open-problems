@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "A rigorous singular MDL for quantization"
+ref = "SLT-H1"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 2
+summary = "Bound the number of bits needed to encode a near-optimal weight on a uniform grid, in terms of the learning coefficient and multiplicity."
+known = "partial"
+source = "Urdshals et al., Compressibility measures complexity (arXiv 2510.12077)"
+added = 2026-12-05

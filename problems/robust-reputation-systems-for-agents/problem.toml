@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Robust reputation systems for agents"
+ref = "E21.44"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 2
+summary = "Design reputation aggregation for agent populations that resists gaming when agents can be copied, modified or merged. What guarantees are possible?"
+known = "open"
+source = "\"Scaling AI Safety for a Multi-Agent World\", 2026, https://www.lesswrong.com/posts/xGtMyXWbNSiEAxGW6/scaling-ai-safety-for-a-multi-agent-world ; Hammond et al., 2025, Sec. 3.5.3, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

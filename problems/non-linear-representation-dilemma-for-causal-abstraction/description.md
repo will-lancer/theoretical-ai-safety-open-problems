@@ -1,0 +1,1 @@
+With unrestricted alignment maps, any network abstracts any algorithm. Find a principled complexity-accuracy tradeoff for alignment maps (between linear and arbitrary) that makes causal abstraction non-trivial without assuming the LRH.

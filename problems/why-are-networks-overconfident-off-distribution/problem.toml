@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Why are networks overconfident off-distribution?"
+ref = "B10.73"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 2
+summary = "What are the basic causes of overconfidence of networks on out-of-distribution inputs, and what fixes come with guarantees?"
+known = "open"
+source = "Handling Out-of-Distribution Data: A Survey, https://arxiv.org/html/2507.21160v1"
+added = 2026-12-05

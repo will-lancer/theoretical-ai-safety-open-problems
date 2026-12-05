@@ -1,0 +1,1 @@
+How generally can an NN-FT be made equivalent to a theory with a fixed action? The independence-breaking action generically has infinitely many terms; what extra structure lets it truncate at finite order?

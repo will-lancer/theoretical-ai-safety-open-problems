@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Undetectable backdoors with less structure"
+ref = "D17.5"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "theorem"
+difficulty = 1
+summary = "Can undetectable backdoors be planted by a more general method, in standard architectures, without relying on LWE hardness and a cosine-based network?"
+known = "open"
+source = "UK AISI, Information Theory and Cryptography, https://alignmentproject.aisi.gov.uk/research-area/information-theory-and-cryptography ; Goldwasser, Kim, Vaikuntanathan, Zamir, \"Planting Undetectable Backdoors in Machine Learning Models\", 2022, https://arxiv.org/abs/2204.06974"
+added = 2026-12-05

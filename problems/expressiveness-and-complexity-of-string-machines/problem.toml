@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Expressiveness and complexity of string machines"
+ref = "A3.13"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "theorem"
+difficulty = 1
+summary = "Characterize what string machines can express and the parameterized complexity of evaluating them, to find the right frugal but universal restriction."
+known = "open"
+source = "Kosoy, Status 2023 (Direction 6.2), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

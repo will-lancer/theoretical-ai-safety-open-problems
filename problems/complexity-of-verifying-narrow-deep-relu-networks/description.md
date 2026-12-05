@@ -1,0 +1,1 @@
+Verification is NP-complete at width 4 on $[0,1]$ and width 3 on a discrete encoding set; width 1 is polynomial. Settle width 2 on the encoding set, widths 2 and 3 on $[0,1]$, and lift the counting (#P) and majority (PP) results to $[0,1]$.

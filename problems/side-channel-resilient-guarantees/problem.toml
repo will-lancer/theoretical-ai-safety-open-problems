@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Side-channel-resilient guarantees"
+ref = "A3.32"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "concept"
+difficulty = 2
+summary = "Find a formal notion of safety for an agent's internal computation that does not depend on hardware details and covers malign side channels."
+known = "open"
+source = "Kosoy, \"The Alignment Problem: Computer Science Meets Analytic Philosophy\" (Side-Channel Resilience), 2026, https://www.lesswrong.com/posts/Emp7awtxsYn8MusNq/the-alignment-problem-computer-science-meets-analytic"
+added = 2026-12-05

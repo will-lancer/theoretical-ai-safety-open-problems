@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Opposing staircases: λ rises along the saddle chain"
+ref = "B8.1"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 2
+summary = "Does the infimum of the two-sided learning coefficient over the saddle sets of a two-layer linear network strictly increase along the path of gradient flow?"
+known = "open"
+known_note = "a claimed full solution is pending review in the repo's issue #5; check before running"
+source = "Math for AI Safety, MAIS-O7 \"Opposing staircases\", 2026, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O7.md"
+added = 2026-12-05

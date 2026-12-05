@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Computational limits of transformers with intermediate steps"
+ref = "B10.38"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 2
+summary = "What can transformers compute with chain-of-thought steps, and how does expressibility relate to learnability by gradient descent?"
+known = "partial"
+known_note = "expressivity results exist; learnability largely open"
+source = "Anwar et al. 2024, Q46–Q47, https://arxiv.org/html/2404.09932"
+added = 2026-12-05

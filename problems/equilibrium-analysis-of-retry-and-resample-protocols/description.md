@@ -1,0 +1,1 @@
+Retrying with monitor feedback leaks information an attacker can exploit; even retrying without feedback leaks whether a threshold was crossed. Solve the full game for retry/resample protocols, including how cross-resample score correlation decides whether max or min aggregation is optimal.

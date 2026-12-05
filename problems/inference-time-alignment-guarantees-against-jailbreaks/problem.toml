@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Inference-time alignment guarantees against jailbreaks"
+ref = "D19.26"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "theorem"
+difficulty = 2
+summary = "Under what conditions does inference-time alignment give provable jailbreak robustness, and how does it interact with errors in the safety reward model?"
+known = "open"
+source = "Ghosal et al., \"Immune: Improving Safety Against Jailbreaks in Multi-modal LLMs via Inference-Time Alignment\", 2024, https://arxiv.org/abs/2411.18688 ; Gluch et al. 2025 (inference-time compute can beat fixed models), https://arxiv.org/html/2504.20310"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Causal importance vs. causal dependence in parameter decomposition"
+ref = "C13.42"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 1
+summary = "Define causal importance in parameter decomposition so it matches true causal dependence, and analyze the faithfulness, minimality, and simplicity tradeoff without idealizations."
+known = "open"
+source = "https://arxiv.org/html/2506.20790v2"
+added = 2026-12-05

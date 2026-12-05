@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Natural-language safety specs as random variables"
+ref = "C15.25"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "concept"
+difficulty = 2
+summary = "Turn natural-language safety rules into formal random variables, representing ambiguity as a distribution over interpretations, so harm bounds apply."
+known = "open"
+source = "https://yoshuabengio.org/en/blog/bounding-probability-harm-ai-create-guardrail"
+added = 2026-12-05

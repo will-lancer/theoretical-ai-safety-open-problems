@@ -1,0 +1,1 @@
+Harms' empowerment-based "power" measure for corrigibility rewards making the world terrible for likely values (via a subtracted counterfactual baseline). Find a formal corrigibility/empowerment measure whose maximization is provably safe, including over many timesteps.

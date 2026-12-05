@@ -1,0 +1,1 @@
+Under what conditions does AI make it possible to lock in values, institutions, or resource distributions indefinitely (via commitment technology, persistent AI values, surveillance)? What determines how good the locked-in outcome is?

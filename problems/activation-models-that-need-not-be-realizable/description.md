@@ -1,0 +1,1 @@
+An activation model must either put mass only on realizable activations (then it can be computationally forced to be wrong) or allow inconsistent activations (then estimates can detach from behavior). Find a formalism that avoids both failure modes.

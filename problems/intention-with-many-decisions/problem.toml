@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Intention with many decisions"
+ref = "E20.17"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "concept"
+difficulty = 1
+summary = "Extend the causal definition of intention to multiple decisions and to non-Markovian models."
+known = "open"
+source = "Ward et al., \"The Reasons that Agents Act: Intention and Instrumental Goals\", 2024, https://ar5iv.labs.arxiv.org/html/2402.07221"
+added = 2026-12-05

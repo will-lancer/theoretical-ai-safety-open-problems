@@ -1,0 +1,1 @@
+What spatial-temporal discounting is needed or desirable in an AI's goals, and should it care more about universes capable of more computation? Unbounded utilities and infinite worlds break standard expected utility.

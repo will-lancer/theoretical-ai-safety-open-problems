@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Global ℓ¹ dictionary recovery under independent supports"
+ref = "C13.94"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Prove that under independent supports every global minimizer of the l1 dictionary objective approximately recovers the dictionary, with stated constants."
+known = "open"
+source = "MAIS-O36, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O36.md"
+added = 2026-12-05

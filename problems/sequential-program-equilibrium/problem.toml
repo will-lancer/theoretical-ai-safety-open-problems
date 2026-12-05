@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Sequential program equilibrium"
+ref = "E21.18"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 1
+summary = "What outcomes arise when players choose programs or contracts in sequence? Give a general characterization, given that it is NP-hard even with three players."
+known = "partial"
+known_note = "NP-hardness proof sketch"
+source = "Oesterheld, dissertation proposal, Sec. 4.1, https://www.andrew.cmu.edu/user/coesterh/dissertation_proposal.pdf"
+added = 2026-12-05

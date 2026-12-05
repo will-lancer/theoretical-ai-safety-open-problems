@@ -1,0 +1,1 @@
+Identify deep data patterns that are robustly encoded by trained models. Predict which modes are learned, in what order, and at what scale. This needs experiments, not proofs. It comes from the research agenda of the UK AI Security Institute's Alignment Project on learning theory.

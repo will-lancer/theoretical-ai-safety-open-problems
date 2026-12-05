@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "The goal-selection map in a toy coin world"
+ref = "B9.24"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "theorem"
+difficulty = 1
+summary = "In a toy coin-line world, compute the limiting probability that a trained two-layer ReLU network chooses the proxy goal, as a function of width."
+known = "partial"
+known_note = "linear models and kernel/mean-field limits solved in MAIS-A8; open at every $\\varepsilon$, even width two"
+source = "MAIS-O8 \"A predictive theory of OOD generalization\", https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O8.md; agenda MAIS-A8, https://github.com/Math-for-AI-Safety/MAIS/tree/main/agendas/A8"
+added = 2026-12-05

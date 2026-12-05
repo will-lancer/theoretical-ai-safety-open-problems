@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Formal definition of \"mechanistic\" estimation"
+ref = "C14.5"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "concept"
+difficulty = 3
+summary = "Give a precise definition of a mechanistic estimator that makes the matching sampling principle a formal statement and excludes trivial advice."
+known = "open"
+source = "https://www.alignment.org/blog/competing-with-sampling/ ; https://maisi.org/research/directions/heuristic-estimators"
+added = 2026-12-05

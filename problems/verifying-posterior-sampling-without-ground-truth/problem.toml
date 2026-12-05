@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Verifying posterior sampling without ground truth"
+ref = "C13.86"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "How can convergence to the correct local posterior be checked for language models when no known invariants are available?"
+known = "open"
+source = "Resolution, \"Interpretability as a benchmark for sampling\", 2026, https://resolution.org/post/interpretability-as-a-benchmark-for-sampling"
+added = 2026-12-05

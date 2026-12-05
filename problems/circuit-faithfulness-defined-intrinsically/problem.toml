@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Circuit faithfulness defined intrinsically"
+ref = "MI-M13"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 1
+summary = "Show that a refined-learning-coefficient definition of circuit faithfulness does not depend on the ablation reference to first order, and give the correction term."
+known = "framing"
+added = 2026-12-05

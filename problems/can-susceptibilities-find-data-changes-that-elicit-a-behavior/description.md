@@ -1,0 +1,1 @@
+Can susceptibilities, which measure the response of a model's posterior to changes in the training data, identify the training-data changes that elicit a target behavior? This needs experiments, not proofs. It comes from the research agenda of the UK AI Security Institute's Alignment Project on learning theory.

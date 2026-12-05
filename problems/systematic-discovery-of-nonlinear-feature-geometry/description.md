@@ -1,0 +1,1 @@
+Develop principled methods to find nonlinear (curved, multidimensional) feature manifolds in activation space without knowing the task structure in advance, and explain how training forms them and how later layers read them.

@@ -1,0 +1,1 @@
+Extend the result that some incentive notions cannot be defined without a causal model: classify exactly which incentive types (control, response, value of information) strictly need causal rather than statistical information.

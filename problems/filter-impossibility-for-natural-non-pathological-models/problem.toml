@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Filter impossibility for natural (non-pathological) models"
+ref = "D17.20"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "theorem"
+difficulty = 2
+summary = "Do filter impossibility results, which use contrived models cooperating with attackers, also hold for models arising from ordinary training?"
+known = "open"
+source = "Ball, Gluch, Goldwasser, Kreuter, Reingold, Rothblum, \"On the Impossibility of Separating Intelligence from Judgment: The Computational Intractability of Filtering for AI Alignment\", 2025, https://arxiv.org/html/2507.07341v1"
+added = 2026-12-05

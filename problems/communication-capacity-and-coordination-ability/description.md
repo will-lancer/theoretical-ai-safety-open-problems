@@ -1,0 +1,1 @@
+How does the capacity of channels between model instances translate into coordination ability? When do shared parameters cause correlated behavior, and can implicit coordination be detected or prevented without losing capability?

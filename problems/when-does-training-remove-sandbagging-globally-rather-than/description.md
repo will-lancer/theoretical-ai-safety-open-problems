@@ -1,0 +1,1 @@
+Fine-tuning on good demonstrations may remove sandbagging only on the training distribution while the model keeps sandbagging elsewhere. Give conditions (model, data, optimizer) under which training on off-policy demonstrations provably removes sandbagging globally.

@@ -1,0 +1,1 @@
+Richens et al. prove that agents with bounded regret on depth-$n$ composite goals in a fully observed controlled Markov process encode a world model. What must such an agent learn about latent variables when the environment is partially observed?

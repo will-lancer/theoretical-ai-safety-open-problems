@@ -1,0 +1,1 @@
+Can randomly generated policies have high ADAM (unlike deterministic ones of short description)? And how dense are attainable ADAM values: find the slowest-growing $f$ such that for each $n$ some policy has $g(\pi)$ in $[n, f(n)]$.

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Elicitation-robust steganographic gap"
+ref = "D17.32"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "concept"
+difficulty = 1
+summary = "How can the steganographic gap be estimated robustly when the receiver may sandbag or effects are delayed, and deliberate encoding told from incidental differences?"
+known = "open"
+source = "Anwar et al., \"A Decision-Theoretic Formalisation of Steganography With Applications to LLM Monitoring\", 2026, https://arxiv.org/html/2602.23163v3"
+added = 2026-12-05

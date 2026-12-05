@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Which field theories can finite network ensembles realize?"
+ref = "B10.49"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 2
+summary = "Which field theories can ensembles of finite-width networks realize, and how do universal approximation results interact with realizability at finite width?"
+known = "partial"
+known_note = "infinite-parameter universality"
+source = "Ferko, Halverson, Mutchler, 2026, https://arxiv.org/abs/2601.14453; Demirtas et al., Neural Network Field Theories: Non-Gaussianity, Actions, and Locality, https://arxiv.org/html/2307.03223"
+added = 2026-12-05

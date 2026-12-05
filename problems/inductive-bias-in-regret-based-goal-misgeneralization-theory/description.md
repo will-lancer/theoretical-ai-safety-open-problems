@@ -1,0 +1,1 @@
+Sadek et al. show misgeneralization is possible under approximate expected-value training but not under idealized minimax-regret training. Which goal does a learner with a given inductive bias actually adopt, and what guarantees hold for approximate (finite-optimization) minimax regret?

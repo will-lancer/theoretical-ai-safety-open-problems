@@ -1,0 +1,1 @@
+Give a formal distinction between "compressed computation" (fewer neurons than functions, exploiting noise or label structure) and genuine computation in superposition, with a test that tells them apart.

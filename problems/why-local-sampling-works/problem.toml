@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Why local sampling works"
+ref = "SLT-D3"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "estimator"
+difficulty = 2
+summary = "Find conditions under which sampling near a trained point recovers the learning coefficient at that point and not that of a nearby more degenerate point, with rates."
+known = "open"
+source = "Hitchcock, Hoogland, From Global to Local, arXiv 2507.21449 ; Murfet, AXRP episode 31"
+added = 2026-12-05

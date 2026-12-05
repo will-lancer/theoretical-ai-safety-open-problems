@@ -1,0 +1,1 @@
+Settle the complexity of the variants left open by Adolfi et al.: minimal sufficient circuits (local, global, unbounded), quasi-minimal sufficient circuits, gnostic neurons, circuit robustness (and its approximability), quasi-minimal circuit patching.

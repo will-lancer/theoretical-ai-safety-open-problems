@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Weak judges: debate versus collaborative protocols"
+ref = "D16.70"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 2
+summary = "Does collaborative disagreement resolution beat debate for weak judges as a training-time equilibrium result, and how can collusive false consensus be ruled out?"
+known = "open"
+source = "Jiang et al., \"Collaborative Disagreement Resolution for Scalable Oversight\", 2026, https://arxiv.org/html/2607.01251v1"
+added = 2026-12-05

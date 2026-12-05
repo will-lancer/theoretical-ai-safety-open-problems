@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Observation interference in partially observable assistance games"
+ref = "A7.11"
+topic = "agent-foundations"
+area = "Value learning and specification"
+kind = "theorem"
+difficulty = 1
+summary = "When is an assistant's interference with human observations benign versus harmful in partially observable assistance games, and do other solution concepts change this?"
+known = "partial"
+source = "Emmons, Oesterheld, Conitzer & Russell, \"Observation Interference in Partially Observable Assistance Games\", 2024/2025, https://arxiv.org/abs/2412.17797"
+added = 2026-12-05

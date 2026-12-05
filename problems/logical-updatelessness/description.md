@@ -1,0 +1,1 @@
+Combine UDT's updatelessness (choosing policies from a prior) with logical uncertainty, where the "prior" must be a bounded reasoner's early beliefs about math; specify how much logic to know before committing.

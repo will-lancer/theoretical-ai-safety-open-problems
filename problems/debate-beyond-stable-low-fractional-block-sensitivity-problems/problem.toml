@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Debate beyond stable (low fractional block sensitivity) problems"
+ref = "D16.66"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 2
+summary = "What can any protocol do for high-sensitivity problems, and can non-black-box use of the human judge beat the black-box lower bound for debate?"
+known = "open"
+source = "Li, Xun, Chen, Brown-Cohen, \"How to Have a Sensitive Debate: An Instance-Optimal Protocol for AI Debate\", 2026, https://arxiv.org/abs/2610.02557"
+added = 2026-12-05

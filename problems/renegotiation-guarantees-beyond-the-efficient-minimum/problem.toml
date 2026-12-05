@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Renegotiation guarantees beyond the efficient minimum"
+ref = "E21.28"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 1
+summary = "Can mechanisms in program games guarantee players more than their lowest efficient-outcome payoff, which renegotiation programs guarantee, without coordinating on a specific improvement?"
+known = "partial"
+known_note = "upper bound for renegotiation proven"
+source = "DiGiovanni, Clifton, Macé, \"Safe Pareto Improvements for Expected Utility Maximizers in Program Games\", 2024, https://arxiv.org/abs/2403.05103v2"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Below-quadratic compute gaps"
+ref = "D17.24"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "theorem"
+difficulty = 1
+summary = "Is there a classification task with neither a transferable attack nor an adversarial defense when the compute advantage is less than quadratic?"
+known = "open"
+source = "Gluch et al. 2025, https://arxiv.org/html/2504.20310"
+added = 2026-12-05

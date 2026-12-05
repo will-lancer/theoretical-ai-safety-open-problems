@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Coarse-grained coordinates of training"
+ref = "B10.13"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 2
+summary = "What are the coarse-grained coordinates of training, and can dynamical equations in them predict whether training recovers or diverges after a perturbation?"
+known = "open"
+source = "AISI learning theory area, training dynamics new question 1, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

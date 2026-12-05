@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Reward learning for non-Markovian formalisms"
+ref = "A7.7"
+topic = "agent-foundations"
+area = "Value learning and specification"
+kind = "theorem"
+difficulty = 2
+summary = "Develop reward learning with identifiability guarantees for non-Markovian objective formalisms such as reward machines, temporal logic, limit-average rewards, and nonlinear wrappers."
+known = "open"
+source = "Subramani et al. 2023 (future work), https://arxiv.org/abs/2310.11840"
+added = 2026-12-05

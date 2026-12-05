@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Practical Löbian cooperation"
+ref = "E21.6"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "experiment"
+difficulty = 1
+summary = "Can proof-based cooperators with heuristic proof search actually halt with mutual cooperation on real hardware, and how different can implementations be?"
+known = "open"
+source = "Critch, Dennis, Russell, 2022, Open Problem 4, https://ar5iv.labs.arxiv.org/html/2208.07006"
+added = 2026-12-05

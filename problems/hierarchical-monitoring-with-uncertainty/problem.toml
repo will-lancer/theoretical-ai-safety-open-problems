@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Hierarchical monitoring with uncertainty"
+ref = "D18.51"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 1
+summary = "Give the optimal escalation policy for hierarchical monitors based on uncertainty, and the calibration needed to bound risk."
+known = "open"
+source = "Google DeepMind 2025, https://arxiv.org/html/2504.01849v1"
+added = 2026-12-05

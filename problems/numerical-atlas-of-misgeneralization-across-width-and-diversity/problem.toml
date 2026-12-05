@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Numerical atlas of misgeneralization across width and diversity"
+ref = "B9.42"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "experiment"
+difficulty = 1
+summary = "By simulation, compute the probability that the trained policy walks away from the coin over a grid of diversity, width, and scale."
+known = "open"
+source = "MAIS-O91, 2026, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O91.md"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+SPIs rely on assumptions like "isomorphic games are played isomorphically." What other outcome-correspondence assumptions are justified, and what SPIs do they license? Inferring safe improvement relations is co-NP-complete in general.

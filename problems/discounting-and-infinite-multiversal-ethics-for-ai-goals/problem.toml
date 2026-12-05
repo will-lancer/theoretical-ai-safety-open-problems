@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Discounting and infinite / multiversal ethics for AI goals"
+ref = "A7.15"
+topic = "agent-foundations"
+area = "Value learning and specification"
+kind = "concept"
+difficulty = 2
+summary = "What spatial and temporal discounting should an AI's goals have, and how can unbounded utilities and infinite worlds be handled in expected utility?"
+known = "open"
+source = "Wei Dai, \"Problems in AI Alignment that philosophers could potentially contribute to\", 2019, https://www.lesswrong.com/posts/rASeoR7iZ9Fokzh7L/problems-in-ai-alignment-that-philosophers-could-potentially"
+added = 2026-12-05

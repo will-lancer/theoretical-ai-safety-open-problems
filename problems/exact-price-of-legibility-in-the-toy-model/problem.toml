@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Exact price of legibility in the toy model"
+ref = "C13.99"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Compute the minimal toy-model loss under a coherence bound for small cases, prove it is piecewise analytic, and find where legibility is free."
+known = "open"
+source = "MAIS-O4 \"Training for interpretability\", https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O4.md"
+added = 2026-12-05

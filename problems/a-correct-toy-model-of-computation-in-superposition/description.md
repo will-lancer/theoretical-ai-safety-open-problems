@@ -1,0 +1,1 @@
+The compressed-computation toy model's gains come from a label-mixing matrix, not superposed ReLU computation, and an SNMF baseline does not match what it learns. What does that model actually learn, and what minimal toy model provably exhibits learned computation in superposition?

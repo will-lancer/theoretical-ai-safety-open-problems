@@ -1,0 +1,1 @@
+Does agent-like behavior (robust optimization across many environments) imply agent-like internal structure (a world model, a value representation, a search process)? Even a precise conjecture is not yet stated.

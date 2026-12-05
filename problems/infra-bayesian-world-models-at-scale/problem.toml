@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Infra-Bayesian world models at scale"
+ref = "C15.49"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "Can world models with imprecise infra-Bayesian uncertainty be represented, learned, and model-checked at scale, and what is the complexity of verifying properties against them?"
+known = "open"
+source = "https://www.lesswrong.com/posts/jRf4WENQnhssCb6mJ/davidad-s-bold-plan-for-alignment-an-in-depth-explanation ; https://aria.org.uk/media/ikrkutfk/safeguarded-ai-programme-thesis-v2.pdf"
+added = 2026-12-05

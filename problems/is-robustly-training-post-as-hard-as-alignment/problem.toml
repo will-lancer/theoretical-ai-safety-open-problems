@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Is robustly training POST as hard as alignment?"
+ref = "A4.8"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "experiment"
+difficulty = 2
+summary = "Is there a principled reason that robustly training an agent to satisfy the shutdown preference conditions is easier than training it to be aligned?"
+known = "open"
+source = "Thornley et al., \"Towards Shutdownable Agents: Generalizing Stochastic Choice in RL Agents and LLMs\" (Limitations), 2026, https://www.lesswrong.com/posts/HX6YnHZxLWGQhrBix/towards-shutdownable-agents-generalizing-stochastic"
+added = 2026-12-05

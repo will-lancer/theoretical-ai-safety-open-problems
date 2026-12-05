@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Harder to lie than to refute, in general"
+ref = "D16.78"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 3
+summary = "For which natural question classes is hiding a lie harder than refuting it in debate, and can path-dependent lying be prevented in general?"
+known = "partial"
+known_note = "holds for stable decompositions; Brown-Cohen et al. 2025, <https://arxiv.org/abs/2506.13609>"
+source = "Google DeepMind, \"An Approach to Technical AGI Safety and Security\", 2025, Sec. 6.1.1, https://arxiv.org/html/2504.01849v1"
+added = 2026-12-05

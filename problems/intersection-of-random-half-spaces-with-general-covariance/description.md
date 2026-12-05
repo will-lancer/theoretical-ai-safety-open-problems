@@ -1,0 +1,1 @@
+Mechanistic estimation of the probability that a point lies in an intersection of random half-spaces is solved for covariance $aI+b\mu\mu^\top$. Extend to arbitrary covariance $\Sigma$ and to learned half-spaces.

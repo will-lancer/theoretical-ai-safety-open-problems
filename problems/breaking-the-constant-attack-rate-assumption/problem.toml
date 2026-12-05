@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Breaking the constant attack-rate assumption"
+ref = "D18.18"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 2
+summary = "Bound how much control safety can drop when instances coordinate on attack timing or attack in a parallel blitz."
+known = "open"
+source = "Korbak, Clymer, Hilton, Shlegeris, Irving, \"A sketch of an AI control safety case\", 2025, https://arxiv.org/html/2501.17315v1"
+added = 2026-12-05

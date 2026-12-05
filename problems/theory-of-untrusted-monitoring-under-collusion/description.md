@@ -1,0 +1,1 @@
+Model the game where a scheming monitor lies only on real attacks and the blue team uses honeypots, paraphrasing and redaction. How many honeypots, how much paraphrasing, and what decorrelation are needed for a target safety level?

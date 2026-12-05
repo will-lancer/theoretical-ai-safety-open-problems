@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Cluster decomposition in NN-FT"
+ref = "B10.52"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 1
+summary = "Give conditions on architecture and parameter density under which a neural network field theory satisfies cluster decomposition."
+known = "open"
+source = "TASI lectures, Section 5.3, https://arxiv.org/html/2408.00082v1"
+added = 2026-12-05

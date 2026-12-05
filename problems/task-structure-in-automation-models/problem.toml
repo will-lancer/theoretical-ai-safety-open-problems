@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Task structure in automation models"
+ref = "E23.26"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "theorem"
+difficulty = 1
+summary = "How do task complementarities and the creation of new tasks change growth and labor outcomes under AI automation in integrated assessment models?"
+known = "open"
+source = "Epoch AI, \"GATE: An Integrated Assessment Model for AI Automation\", 2025, https://arxiv.org/html/2503.04941v2"
+added = 2026-12-05

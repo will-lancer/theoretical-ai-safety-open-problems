@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Elicitation without teaching"
+ref = "D18.32"
+topic = "oversight"
+area = "Control"
+kind = "concept"
+difficulty = 2
+summary = "Formalize the difference between eliciting and teaching, so a model's full-effort capability can be measured without training that teaches the task."
+known = "open"
+source = "Greenblatt & Stastny, \"7+ tractable directions in AI control\", 2025, https://blog.redwoodresearch.org/p/7-tractable-directions-in-ai-control"
+added = 2026-12-05

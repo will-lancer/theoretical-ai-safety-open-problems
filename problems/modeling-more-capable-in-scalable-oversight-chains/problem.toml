@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Modeling \"more capable\" in scalable oversight chains"
+ref = "D16.22"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 2
+summary = "How should \"more capable\" be formalized for chains of overseers, and under which formalizations does bootstrapped oversight provably fail when the principal is far weaker?"
+known = "open"
+source = "UK AISI, Economic Theory and Game Theory, https://alignmentproject.aisi.gov.uk/research-area/economic-theory-and-game-theory"
+added = 2026-12-05

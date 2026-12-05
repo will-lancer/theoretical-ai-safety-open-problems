@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Stochastic implies deterministic natural latent: constants and constructive proof"
+ref = "A6.1"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "theorem"
+difficulty = 1
+summary = "Find the optimal constant, and a constructive human-readable proof, for the claim that a stochastic natural latent implies a deterministic one with bounded error."
+known = "partial"
+known_note = "existence of a universal constant proved; tight constant open; 2x2 symmetric case gives ~1.82"
+source = "Lorell, \"Redux: (∃ Stochastic Natural Latent) Implies (∃ Deterministic Natural Latent)\", 2026, https://www.lesswrong.com/posts/TgboJpeN95bs84odk/redux-stochastic-natural-latent-implies-deterministic ; Gillen & Alfred, \"Small Steps Towards Proving Stochastic → Deterministic Natural Latent\", 2026, https://www.lesswrong.com/posts/4q3kMfJHB4rxr3Z8m/small-steps-towards-proving-stochastic-deterministic-natural"
+added = 2026-12-05

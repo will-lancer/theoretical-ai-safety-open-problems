@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Writing structure by inverting interpretability (patterning)"
+ref = "C13.85"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Develop a theory of multi-step patterning, handle bifurcations where the Hessian vanishes, and state when target internal structures are reachable."
+known = "open"
+source = "Resolution, \"Patterning the toy model of superposition\", 2026, https://resolution.org/post/patterning-tms ; \"Patterning: the dual of interpretability\", 2026, https://arxiv.org/abs/2601.13548"
+added = 2026-12-05

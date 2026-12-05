@@ -1,0 +1,1 @@
+Parameter decomposition assumes a network has a ground-truth set of mechanisms. Give a formal statement of when such a decomposition exists (and is unique) for trained networks, and when rank-one components can combine unrelated computations.

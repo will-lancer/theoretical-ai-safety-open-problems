@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Justifying and measuring the human error assumption"
+ref = "D16.38"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 2
+summary = "Which error distribution, which error fraction, and what checks without ground truth justify the assumption that humans err on only a small fraction of questions?"
+known = "open"
+source = "Irving 2025, https://www.alignmentforum.org/posts/EgRJtwQurNzz8CEfJ/dodging-systematic-human-errors-in-scalable-oversight"
+added = 2026-12-05

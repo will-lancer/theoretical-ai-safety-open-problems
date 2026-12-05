@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Quantitative safety cases from red-team results"
+ref = "D18.53"
+topic = "oversight"
+area = "Control"
+kind = "concept"
+difficulty = 2
+summary = "How can stress-test and red-team results be turned into quantitative risk numbers usable for deployment decisions, with stated assumptions?"
+known = "open"
+source = "Google DeepMind 2025, Sec. 5.8.2, https://arxiv.org/html/2504.01849v1"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Mind-first prong: how environment structure gets represented in trained systems"
+ref = "A6.8"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "concept"
+difficulty = 3
+summary = "Find convergent laws for how structure in data is burned into trained or evolved systems, so natural abstractions can be read off trained nets."
+known = "open"
+source = "Wentworth, \"The Plan - 2025 Update\", 2025, https://www.lesswrong.com/posts/vh5ZjdmJYJgnbpq8C/the-plan-2025-update ; Wentworth & Lorell, \"Toward Statistical Mechanics Of Interfaces Under Selection Pressure\", 2025, https://www.lesswrong.com/posts/r3PMS8wXGviHEvz5Z/toward-statistical-mechanics-of-interfaces-under-selection"
+added = 2026-12-05

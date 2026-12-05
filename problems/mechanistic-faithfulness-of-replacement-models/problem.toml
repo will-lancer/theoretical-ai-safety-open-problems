@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Mechanistic faithfulness of replacement models"
+ref = "C13.56"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 2
+summary = "Do replacement models use the same mechanisms as the original MLPs, and how do perturbation errors compound with depth? Define mechanistic faithfulness."
+known = "open"
+source = "https://transformer-circuits.pub/2025/attribution-graphs/methods.html"
+added = 2026-12-05

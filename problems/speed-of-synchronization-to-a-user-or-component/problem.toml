@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Speed of synchronization to a user or component"
+ref = "B11.9"
+topic = "learning-theory"
+area = "Computational mechanics and world models"
+kind = "theorem"
+difficulty = 2
+summary = "Can the belief-state framework predict how fast a model synchronizes to a particular user or ergodic component in context?"
+known = "open"
+source = "Shai et al. 2024, https://arxiv.org/html/2405.15943"
+added = 2026-12-05

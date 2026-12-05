@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Detecting where a strong model knows what a weak model does not"
+ref = "D18.56"
+topic = "oversight"
+area = "Control"
+kind = "concept"
+difficulty = 2
+summary = "Detect inputs where a strong model understands something a weak monitor does not, so the weak model finds its behavior surprising."
+known = "open"
+source = "Anthropic 2025, https://alignment.anthropic.com/2025/recommended-directions/"
+added = 2026-12-05

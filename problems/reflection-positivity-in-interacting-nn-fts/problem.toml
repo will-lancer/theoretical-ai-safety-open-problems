@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Reflection positivity in interacting NN-FTs"
+ref = "B10.51"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 2
+summary = "Find a systematic way to build interacting neural network field theories that are reflection positive."
+known = "open"
+source = "TASI lectures, Sections 5.1 and 5.3, https://arxiv.org/html/2408.00082v1; Demirtas et al., https://arxiv.org/html/2307.03223; Halverson, Naskar, Tian, Conformal Fields from Neural Networks, https://arxiv.org/html/2409.12222"
+added = 2026-12-05

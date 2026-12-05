@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Fair distribution of AGI benefits"
+ref = "E22.18"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "concept"
+difficulty = 1
+summary = "What is a principled rule for distributing the benefits of AGI, and what would a formal fair-division treatment look like?"
+known = "open"
+source = "Wei Dai, 2019, https://www.lesswrong.com/posts/rASeoR7iZ9Fokzh7L/problems-in-ai-alignment-that-philosophers-could-potentially"
+added = 2026-12-05

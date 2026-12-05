@@ -1,0 +1,1 @@
+Formalize abstraction learning when the same high-level object attaches to different low-level variables on different samples (a glider moving across cells), and the search for the right transformation at test time.

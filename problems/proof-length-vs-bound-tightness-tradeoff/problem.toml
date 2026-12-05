@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Proof length vs. bound tightness tradeoff"
+ref = "C15.2"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "Characterize the Pareto frontier between proof length and tightness of a proven accuracy bound, and relate it to mechanistic understanding."
+known = "partial"
+known_note = "empirical frontier for small max-of-$k$ transformers"
+source = "https://arxiv.org/abs/2406.11779v8 ; https://www.lesswrong.com/posts/bRsKimQcPTX3tNNJZ/paper-compact-proofs-of-model-performance-via-mechanistic"
+added = 2026-12-05

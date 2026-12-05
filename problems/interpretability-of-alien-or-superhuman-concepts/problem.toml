@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Interpretability of alien or superhuman concepts"
+ref = "C13.66"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 2
+summary = "Is there a principled reason sparse decomposition should find useful units in models with superhuman concepts or latent-space reasoning?"
+known = "open"
+source = "https://www.alignmentforum.org/posts/dgcsY8CHcPQiZ5v8P/the-alignment-project-by-uk-aisi-interpretability"
+added = 2026-12-05

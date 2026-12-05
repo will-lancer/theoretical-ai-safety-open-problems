@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Interacting recommenders and polarization"
+ref = "E21.61"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 1
+summary = "Model how several interacting recommender or persuasion systems create feedback loops and polarization, and give conditions for stability."
+known = "open"
+source = "Hammond et al., 2025, Sec. 4.3, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

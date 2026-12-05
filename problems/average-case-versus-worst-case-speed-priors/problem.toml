@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Average-case versus worst-case speed priors"
+ref = "B9.11"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "concept"
+difficulty = 1
+summary = "Does an average-speed prior, as chain-of-thought may induce, reduce deception, or only make it input-dependent?"
+known = "open"
+source = "Hubinger, \"How likely is deceptive alignment?\", https://www.greaterwrong.com/posts/A9NxPTwbw6r6Awuwt/how-likely-is-deceptive-alignment"
+added = 2026-12-05

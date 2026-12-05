@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Optimization pressure and obfuscation"
+ref = "B12.22"
+topic = "learning-theory"
+area = "LLM-specific theory"
+kind = "theorem"
+difficulty = 2
+summary = "Which training pressures degrade chain-of-thought monitorability, where is the threshold, and what is the monitorability tax?"
+known = "open"
+source = "Baker et al., Monitoring Reasoning Models for Misbehavior and the Risks of Promoting Obfuscation, 2025, https://arxiv.org/abs/2503.11926; Korbak et al. 2025, https://arxiv.org/html/2507.11473"
+added = 2026-12-05

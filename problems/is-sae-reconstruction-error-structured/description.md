@@ -1,0 +1,1 @@
+The SAE residual ("dark matter") is linearly predictable from activations. Characterize what the error contains and whether it shrinks with dictionary size or reflects non-sparse or nonlinear structure.

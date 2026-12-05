@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Indexical values and reflective consistency"
+ref = "A1.19"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "concept"
+difficulty = 1
+summary = "What should a decision theory do with agents that have genuinely indexical (selfish) values, which are not reflectively consistent?"
+known = "open"
+source = "Wei Dai, \"UDT shows that decision theory is more puzzling than ever\", 2023, https://www.lesswrong.com/posts/wXbSAKu2AcohaK2Gt/udt-shows-that-decision-theory-is-more-puzzling-than-ever"
+added = 2026-12-05

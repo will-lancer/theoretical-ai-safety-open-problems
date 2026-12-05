@@ -1,0 +1,1 @@
+If an explanation covers a model's central behavior over the input distribution, can the model be finetuned against it to remove unstructured noise while preserving performance, making compact proofs possible?

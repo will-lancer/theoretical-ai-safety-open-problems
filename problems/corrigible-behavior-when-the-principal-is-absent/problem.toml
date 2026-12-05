@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Corrigible behavior when the principal is absent"
+ref = "A4.15"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "concept"
+difficulty = 1
+summary = "Formalize what a corrigible agent should do when its principal dies or becomes unreachable."
+known = "open"
+source = "Harms, \"Should Corrigibility Edge Cases Provoke Shutdown?\", 2026, https://www.lesswrong.com/posts/P5MaMgqsEHBNBRJSn/should-corrigibility-edge-cases-provoke-shutdown"
+added = 2026-12-05

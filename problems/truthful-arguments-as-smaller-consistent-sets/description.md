@@ -1,0 +1,1 @@
+Formalize the hypothesis that truthful explanations form smaller, more self-consistent sets than deceptive ones, so adding logical constraints shrinks false-argument space faster. Is it true in any natural model?

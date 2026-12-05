@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Finiteness and frontier condition for learning-coefficient strata"
+ref = "B8.9"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 1
+summary = "Is the parameter space of a standard model partitioned into finitely many strata of constant local learning coefficient and multiplicity, satisfying the frontier condition?"
+known = "open"
+source = "MAIS-O72, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O72.md"
+added = 2026-12-05

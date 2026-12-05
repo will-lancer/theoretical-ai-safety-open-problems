@@ -1,0 +1,1 @@
+Without shared randomness, simulation-based programs cannot reach the full Tennenholtz folk theorem. Exactly which equilibria can they reach? In particular, are all two-player profiles that are strictly Pareto optimal in the limit of small deviations and strictly individually rational attainable?

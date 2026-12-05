@@ -1,0 +1,1 @@
+Give a principled objective for decomposition that tracks interpretability better than sparsity (which causes splitting, absorption, composition), e.g. minimum description length, or show no proxy suffices.

@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Validating belief geometry without ground truth"
+ref = "B11.7"
+topic = "learning-theory"
+area = "Computational mechanics and world models"
+kind = "estimator"
+difficulty = 2
+summary = "How can real belief-state encoding be told apart from tiling artifacts in natural language, where true belief states cannot be computed?"
+known = "partial"
+known_note = "a barycentric predictive-advantage test is proposed; not conclusive"
+source = "arXiv 2604.02685, 2026, https://arxiv.org/html/2604.02685; Shai et al. 2024, https://arxiv.org/html/2405.15943"
+added = 2026-12-05

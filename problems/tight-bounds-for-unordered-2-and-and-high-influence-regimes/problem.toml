@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Tight bounds for unordered 2-AND and high-influence regimes"
+ref = "C13.5"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Find tight bounds for unordered 2-AND in superposition and a unified construction for the high-influence and mixed-influence regimes."
+known = "open"
+source = "https://arxiv.org/html/2409.15318v3"
+added = 2026-12-05

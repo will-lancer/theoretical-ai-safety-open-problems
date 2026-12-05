@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Why faithfulness plateaus under outcome RL"
+ref = "B12.25"
+topic = "learning-theory"
+area = "LLM-specific theory"
+kind = "theorem"
+difficulty = 1
+summary = "Why does chain-of-thought faithfulness under outcome-based reinforcement learning plateau well below full faithfulness?"
+known = "open"
+source = "Chen et al., Reasoning Models Don't Always Say What They Think, 2025, https://arxiv.org/abs/2505.05410"
+added = 2026-12-05

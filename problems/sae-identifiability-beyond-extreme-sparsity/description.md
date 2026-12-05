@@ -1,0 +1,1 @@
+SAEs provably recover ground-truth features only under extreme sparsity, sparse activations, and enough width (in a one-layer toy model). Give identifiability conditions at realistic sparsity and for real activation distributions.

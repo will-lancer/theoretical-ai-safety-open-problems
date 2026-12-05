@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "No single policy for conflicting moral groups"
+ref = "E22.14"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 2
+summary = "Characterize exactly when aggregating groups with conflicting moral judgments yields a policy misaligned with every group, and what procedural alternatives can guarantee."
+known = "partial"
+known_note = "impossibility claimed"
+source = "Habib et al., \"Mission Impossible: Universal Moral Alignment\", ICML 2026 workshop, https://icml.cc/virtual/2026/75649"
+added = 2026-12-05

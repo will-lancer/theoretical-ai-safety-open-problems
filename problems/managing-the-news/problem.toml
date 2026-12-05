@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Managing the news"
+ref = "A4.4"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "theorem"
+difficulty = 2
+summary = "Find a principle that stops an agent from arranging for the shutdown button to be pressed on bad news while keeping shutdownability."
+known = "partial"
+known_note = "Thornley sketches a fix for TD-agents; he expects better ones exist"
+source = "Soares et al., \"Corrigibility\" (sec. 4.2), 2015, https://intelligence.org/files/Corrigibility.pdf ; Thornley 2024 (sec. 21.3), https://www.lesswrong.com/posts/YbEbwYWkf8mv9jnmi/the-shutdown-problem-incomplete-preferences-as-a-solution"
+added = 2026-12-05

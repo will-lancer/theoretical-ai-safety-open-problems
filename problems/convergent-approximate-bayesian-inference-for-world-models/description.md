@@ -1,0 +1,1 @@
+Exact Bayesian inference over world-model theories is intractable. Show that amortized approximations (GFlowNets, SMC, program synthesis) converge to the true posterior, with run-time estimates of the approximation error.

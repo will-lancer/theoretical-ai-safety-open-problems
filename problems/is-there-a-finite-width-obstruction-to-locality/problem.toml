@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Is there a finite-width obstruction to locality?"
+ref = "B10.50"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 2
+summary = "Is there a fundamental obstruction to locality in neural network field theories at finite width?"
+known = "open"
+source = "Halverson, TASI Lectures on Physics for Machine Learning, Section 5.3, 2024, https://arxiv.org/html/2408.00082v1"
+added = 2026-12-05

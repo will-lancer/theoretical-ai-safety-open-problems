@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Buyout and renegotiation of rewards"
+ref = "E22.32"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 2
+summary = "Design initial rewards so later correction is cheap despite hold-up, and give conditions under which an agent is indifferent to changes of its utility function."
+known = "partial"
+known_note = "utility indifference constructions exist; general contract-theoretic version open"
+source = "Hadfield-Menell and Hadfield, 2018, https://ar5iv.labs.arxiv.org/html/1804.04268"
+added = 2026-12-05

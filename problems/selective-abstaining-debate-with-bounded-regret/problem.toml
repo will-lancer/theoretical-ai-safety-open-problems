@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Selective (abstaining) debate with bounded regret"
+ref = "D16.25"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 2
+summary = "Formalize debate or consistency training where the model can abstain on unsafe or uncertain questions, and prove the overseer still learns with bounded utility regret."
+known = "open"
+source = "UK AISI, Learning Theory, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

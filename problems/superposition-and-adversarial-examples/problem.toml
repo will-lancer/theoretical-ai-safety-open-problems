@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Superposition and adversarial examples"
+ref = "C13.54"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Prove a quantitative link between superposition and adversarial vulnerability, or refute it."
+known = "open"
+source = "https://transformer-circuits.pub/2022/toy_model/index.html"
+added = 2026-12-05

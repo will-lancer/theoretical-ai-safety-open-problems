@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Law of representation selection in group-multiplication networks"
+ref = "C13.104"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Prove the limiting law of which irreducible representations a network uses when on a finite group multiplication table, and compute it for a nonabelian group."
+known = "open"
+source = "MAIS-O5 \"Representation theory of learned circuits\", https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O5.md"
+added = 2026-12-05

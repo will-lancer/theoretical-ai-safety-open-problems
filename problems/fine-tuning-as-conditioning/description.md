@@ -1,0 +1,1 @@
+How much does post-training only elicit and condition pretrained capabilities versus teach new ones? Is the "fine-tuning equals conditioning" view too strong, and which kinds of post-training learning does it rule out?

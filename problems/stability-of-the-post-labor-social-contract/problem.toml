@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Stability of the post-labor social contract"
+ref = "E23.6"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "theorem"
+difficulty = 2
+summary = "What equilibria exist between states, firms and citizens once the bargain of labor for public goods breaks down, and when are they stable?"
+known = "framing"
+source = "\"The Intelligence Curse\", https://intelligence-curse.ai/ ; Kulveit, Douglas, et al., 2025, https://arxiv.org/html/2501.16946v2"
+added = 2026-12-05

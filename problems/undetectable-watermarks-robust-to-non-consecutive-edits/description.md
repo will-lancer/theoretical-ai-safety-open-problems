@@ -1,0 +1,1 @@
+Undetectable watermarks (from one-way functions) survive if some consecutive high-entropy substring survives. Can robustness extend to scattered surviving tokens or larger classes of removal attacks while staying undetectable?

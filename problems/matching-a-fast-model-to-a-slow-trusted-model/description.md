@@ -1,0 +1,1 @@
+In safe distillation, can circuits of a fast model $U$ be matched to the computation of a slow trusted model $T$ (e.g. one forward pass vs. minimax search or long chains of thought) so that agreement has a precise mathematical explanation?

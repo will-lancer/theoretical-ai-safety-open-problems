@@ -1,0 +1,1 @@
+Programs can create shared randomness by combining seeds, but a finite seed implies a last time step where defection is safe. Does the gain from exploiting this vanish as seed length grows, in a provable sense?

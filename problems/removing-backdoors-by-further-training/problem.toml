@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Removing backdoors by further training"
+ref = "D17.4"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "theorem"
+difficulty = 2
+summary = "When can further training provably remove a planted backdoor?"
+known = "open"
+source = "UK AISI, Information Theory and Cryptography, https://alignmentproject.aisi.gov.uk/research-area/information-theory-and-cryptography"
+added = 2026-12-05

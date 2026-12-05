@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Scientific sufficiency of world models"
+ref = "C15.52"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "concept"
+difficulty = 3
+summary = "How precise must a multi-scale world simulation be, and how much of the world must it model, to verify real-world behavior? Give lower bounds."
+known = "open"
+source = "https://www.lesswrong.com/posts/jRf4WENQnhssCb6mJ/davidad-s-bold-plan-for-alignment-an-in-depth-explanation ; https://lesswrong.com/posts/B2bg677TaS4cmDPzL/limitations-on-formal-verification-for-ai-safety"
+added = 2026-12-05

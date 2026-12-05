@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Boundaries as directed Markov blankets"
+ref = "A5.21"
+topic = "agent-foundations"
+area = "Agency and goals"
+kind = "concept"
+difficulty = 2
+summary = "Formalize when a system's boundary, defined as a directed Markov blanket, is preserved, and turn boundary-respect into a usable, provable constraint."
+known = "open"
+source = "Critch, \"«Boundaries», Part 3a: Defining boundaries as directed Markov blankets\", 2022, https://www.lesswrong.com/posts/HrtqLy46Fx7xqRrMo/boundaries-part-3a-defining-boundaries-as-directed-markov ; Critch, \"«Boundaries», Part 3b: Alignment problems in terms of boundaries\", 2022, https://www.lesswrong.com/posts/SajYfrsoTHxiXPNtf/boundaries-part-3b-alignment-problems-in-terms-of-boundaries"
+added = 2026-12-05

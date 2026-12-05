@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Optimizer and architecture effects on helpful versus deceptive bias"
+ref = "B9.31"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "experiment"
+difficulty = 1
+summary = "Which optimizer or architecture choices tilt inductive bias toward helpful rather than deceptive behavior, and can good inductive biases be engineered?"
+known = "open"
+source = "AISI learning theory area, training dynamics established question 2, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Do full explanations of low training loss exist?"
+ref = "C14.32"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 3
+summary = "Does a short explanation of why a trained network reaches low training loss exist, usable for anomaly detection and tail-risk estimation?"
+known = "open"
+source = "https://www.alignment.org/blog/a-computational-no-coincidence-principle/"
+added = 2026-12-05

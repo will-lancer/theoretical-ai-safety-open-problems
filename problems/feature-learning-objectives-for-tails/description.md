@@ -1,0 +1,1 @@
+Sparse feature learning minimizes KL, an expectation dominated by typical inputs, so tail-relevant features are ignored. Design a loss that captures distribution differences that matter for catastrophe probability.

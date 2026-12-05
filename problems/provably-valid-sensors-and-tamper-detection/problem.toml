@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Provably valid sensors and tamper detection"
+ref = "C15.40"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "Give formal models showing redundant cross-checking sensors detect hacked sensors and tamper detection works against a specified attack class without enabling denial of service."
+known = "open"
+source = "https://arxiv.org/html/2309.01933v1 (Sec. 9)"
+added = 2026-12-05

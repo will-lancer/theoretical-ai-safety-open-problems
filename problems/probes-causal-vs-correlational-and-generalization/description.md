@@ -1,0 +1,1 @@
+When does a probe direction correspond to a causally used variable? How should probes be regularized to generalize out of distribution, and how can general features be separated from spurious correlates in high dimensions?

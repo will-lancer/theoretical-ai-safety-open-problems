@@ -1,0 +1,1 @@
+It has been argued that perfect universal jailbreak classifiers cannot exist and that weaker models cannot reliably detect jailbreaks of stronger ones. State and prove these under precise, non-trivial definitions of alignment.

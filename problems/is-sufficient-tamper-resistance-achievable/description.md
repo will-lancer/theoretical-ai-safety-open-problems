@@ -1,0 +1,1 @@
+Attacks on open weights (fine-tuning, pruning, low-rank edits, merging, quantization) can be cheap. Is there any training scheme whose safeguards provably survive a bounded-compute tampering adversary, or is there an impossibility result?

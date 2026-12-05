@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "MDL formulation of dictionary learning"
+ref = "C13.48"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Give conditions under which minimum-description-length dictionaries exist, are unique, and satisfy independent additivity of features."
+known = "open"
+source = "Ayonrinde, Pearce, Sharkey, \"Interpretability as compression: reconsidering SAE explanations of neural activations with MDL-SAEs\", 2024, https://arxiv.org/abs/2410.11179"
+added = 2026-12-05

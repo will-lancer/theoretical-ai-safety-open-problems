@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Payor-based decision procedure for probabilistic agents"
+ref = "A1.15"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "concept"
+difficulty = 1
+summary = "Derive a Payor-based decision procedure supporting cooperative handshakes for agents whose provability is replaced by probabilistic belief."
+known = "open"
+source = "Demski, \"Comparing Payor & Löb\", 2025, https://www.lesswrong.com/posts/EQekyqyxzzHd8MHMX/comparing-payor-and-loeb ; Levine, MAIS-O20 \"A bounded Payor lemma and its cooperation threshold\", 2026, https://raw.githubusercontent.com/lionellevine/MAIS/main/open-problems/README.md"
+added = 2026-12-05

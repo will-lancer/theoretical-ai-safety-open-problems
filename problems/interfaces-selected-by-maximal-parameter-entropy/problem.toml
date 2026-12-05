@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Interfaces selected by maximal parameter entropy"
+ref = "A6.9"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "theorem"
+difficulty = 2
+summary = "Prove, under a stated model of training, that training selects internal interfaces maximizing the entropy of compatible parameters, and derive predictions about modularity."
+known = "framing"
+source = "Wentworth & Lorell, \"Toward Statistical Mechanics Of Interfaces Under Selection Pressure\", 2025, https://www.lesswrong.com/posts/r3PMS8wXGviHEvz5Z/toward-statistical-mechanics-of-interfaces-under-selection"
+added = 2026-12-05

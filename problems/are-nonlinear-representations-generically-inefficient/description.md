@@ -1,0 +1,1 @@
+Toy Models of Superposition argues, by intuition, that nonlinear representations are inefficient for networks. Prove or refute this, and construct explicit networks with nonlinear, non-discrete, or non-decomposable representations, or with several valid feature sets for one task.

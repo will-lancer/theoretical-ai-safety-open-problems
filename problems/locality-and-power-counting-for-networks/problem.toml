@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Locality and power counting for networks"
+ref = "B10.57"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "concept"
+difficulty = 2
+summary = "What notions of locality and scaling make renormalization group methods meaningful for networks, and how can nonperturbative flow run knowing only the infrared two-point function?"
+known = "open"
+source = "Erbin, Lahoche, Ousmane Samary, Nonperturbative renormalization for the neural network–QFT correspondence, https://arxiv.org/abs/2108.01403"
+added = 2026-12-05

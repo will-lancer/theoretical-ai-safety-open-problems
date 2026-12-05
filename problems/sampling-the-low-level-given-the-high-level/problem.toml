@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Sampling the low level given the high level"
+ref = "A6.7"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "algorithm"
+difficulty = 1
+summary = "Given natural latents for long-range structure, how can one efficiently sample an in-distribution low-level neighborhood, including its boundary?"
+known = "open"
+source = "Wentworth, \"The Plan - 2025 Update\", 2025, https://www.lesswrong.com/posts/vh5ZjdmJYJgnbpq8C/the-plan-2025-update ; Wentworth & Lorell, \"Conditional On Long-Range Signal, Ising Still Factors Locally\", 2025, https://www.lesswrong.com/posts/R4qxugqxgwBsAEmzn/conditional-on-long-range-signal-ising-still-factors-locally"
+added = 2026-12-05

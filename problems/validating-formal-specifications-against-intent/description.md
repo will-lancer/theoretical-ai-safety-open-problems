@@ -1,0 +1,1 @@
+There is no oracle for whether a formal specification matches user intent. Give metrics or protocols with guarantees that an autoformalized specification is faithful, and that keep specifications meaningful under composition and change.

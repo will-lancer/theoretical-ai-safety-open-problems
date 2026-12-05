@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Measuring the amount of exploration hacking"
+ref = "D18.37"
+topic = "oversight"
+area = "Control"
+kind = "algorithm"
+difficulty = 1
+summary = "Lower-bound how much a model should explore, using best-of-n sampling from a trusted model or a learned predictor, so shortfalls reveal exploration hacking."
+known = "open"
+source = "UK AISI, Evaluation and Guarantees in RL, https://alignmentproject.aisi.gov.uk/research-area/evaluation-and-guarantees-in-reinforcement-learning"
+added = 2026-12-05

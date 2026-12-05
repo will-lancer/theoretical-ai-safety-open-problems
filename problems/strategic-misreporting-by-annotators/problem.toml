@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Strategic misreporting by annotators"
+ref = "E22.7"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 2
+summary = "How much can evaluators gain by misreporting preferences to a reward-learning pipeline, and which aggregation rules are strategy-proof or approximately so?"
+known = "open"
+source = "Conitzer et al., 2024, https://arxiv.org/html/2404.10271 ; An and Du, 2026, OP16, https://arxiv.org/html/2602.03003v3"
+added = 2026-12-05

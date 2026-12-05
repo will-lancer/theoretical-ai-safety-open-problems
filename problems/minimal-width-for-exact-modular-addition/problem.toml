@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Minimal width for exact modular addition"
+ref = "C13.110"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Determine the least width of a quadratic network that fits addition mod p exactly, given known upper and lower bounds."
+known = "partial"
+known_note = "a progress note was verified in Aug 2026, per the file"
+source = "MAIS-O62, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O62.md"
+added = 2026-12-05

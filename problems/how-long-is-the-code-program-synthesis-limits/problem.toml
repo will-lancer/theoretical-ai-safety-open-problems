@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "How long is the code? Program synthesis limits"
+ref = "MI-M24"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "experiment"
+difficulty = 3
+summary = "Compare the learning coefficient of a trained network with the length of the shortest known program for the same task, where both can be computed."
+known = "framing"
+source = "Murfet and Troiani, Programs as Singularities, arXiv 2504.08075"
+added = 2026-12-05

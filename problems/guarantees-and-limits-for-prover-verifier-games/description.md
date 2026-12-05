@@ -1,0 +1,1 @@
+What can be proved about a bounded trusted verifier learning from a stronger untrusted prover, and on which problem classes? Are there deployment-relevant problems where prover-verifier systems provably cannot guarantee safety?

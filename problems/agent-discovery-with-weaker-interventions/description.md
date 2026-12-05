@@ -1,0 +1,1 @@
+The agent-discovery algorithm assumes mechanism interventions on all nodes and subgame-perfect play, and needs, strictly, infinitely many games. What can be discovered with limited interventions or observational data, and from non-optimal agents?

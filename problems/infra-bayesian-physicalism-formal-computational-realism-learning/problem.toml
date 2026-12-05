@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Infra-Bayesian physicalism / formal computational realism: learning guarantees"
+ref = "A3.19"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "theorem"
+difficulty = 2
+summary = "Prove regret-type learning guarantees for infra-Bayesian physicalism and find a feasible, frugal physicalist prior."
+known = "open"
+source = "Kosoy, Status 2023 (Problem 4, Direction 18), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023 ; Kosoy & Appel, \"Infra-Bayesian physicalism: a formal theory of naturalized induction\", 2021, https://www.lesswrong.com/posts/gHgs2e2J5azvGFatb/infra-bayesian-physicalism-a-formal-theory-of-naturalized"
+added = 2026-12-05

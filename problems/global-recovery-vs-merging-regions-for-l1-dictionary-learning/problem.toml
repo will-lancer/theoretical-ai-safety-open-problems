@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Global recovery vs. merging regions for ℓ¹ dictionary learning under correlated features"
+ref = "C13.93"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Give necessary and sufficient conditions for global minimizers of the l1 dictionary objective to recover the dictionary or merge features under correlated sparse supports."
+known = "open"
+source = "Levine et al., MAIS-O3 \"The geometry and identifiability of superposition\", 2026, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O3.md ; MAISI, https://maisi.org/research/resources"
+added = 2026-12-05

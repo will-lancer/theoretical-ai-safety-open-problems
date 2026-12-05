@@ -1,0 +1,1 @@
+Indexical (selfish) values are not reflectively consistent, and UDT assumes them away through its utility type signature. What should a decision theory do with agents that genuinely have indexical values?

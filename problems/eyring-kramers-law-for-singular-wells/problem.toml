@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Eyring–Kramers law for singular wells"
+ref = "B8.5"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 2
+summary = "Give the escape time of Langevin dynamics from a well with a singular minimum set, with prefactor, at least when the gate is Morse."
+known = "open"
+source = "MAIS-O73 and MAIS-O74 (README index), https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/README.md"
+added = 2026-12-05

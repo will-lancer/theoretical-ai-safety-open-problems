@@ -1,0 +1,1 @@
+Multiple circuits replicate the same behavior, and multiple algorithms align with the same network. Classify which interpretability queries (query distribution, explanation class, error metric) are identifiable and under which constraints.

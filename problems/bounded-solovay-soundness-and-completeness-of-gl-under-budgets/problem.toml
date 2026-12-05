@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Bounded Solovay: soundness and completeness of GL under budgets"
+ref = "A2.12"
+topic = "agent-foundations"
+area = "Embedded agency"
+kind = "theorem"
+difficulty = 1
+summary = "Do Gödel-Löb provability logic laws remain valid when each box means provable within a polynomial symbol budget, and what is the right bounded completeness statement?"
+known = "open"
+source = "Levine, MAIS-O19 \"Soundness of Gödel-Löb logic under polynomial budgets\" and MAIS-O22 \"A bounded analogue of Solovay's completeness theorem\", 2026, https://raw.githubusercontent.com/lionellevine/MAIS/main/open-problems/MAIS-O22.md"
+added = 2026-12-05

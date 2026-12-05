@@ -1,0 +1,1 @@
+Assistance-game assistants need a human model; it is unclear how to obtain one that makes the assistant perform well with real humans, and how robust the assistance-game solution is to human-model error.

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Quantifying degree of influence"
+ref = "E20.13"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "concept"
+difficulty = 1
+summary = "Replace the binary control incentive with a quantitative measure of how much an agent influences a variable, with sound axioms."
+known = "open"
+source = "Everitt et al., \"Incentives from a causal perspective\", 2023, https://www.alignmentforum.org/s/pcdHisDEGLbxrbSHD/p/Xm4vSHaKAmfRvgBgi"
+added = 2026-12-05

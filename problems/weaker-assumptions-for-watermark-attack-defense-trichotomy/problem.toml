@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Weaker assumptions for watermark/attack/defense trichotomy"
+ref = "D17.26"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "theorem"
+difficulty = 1
+summary = "Characterize which learning tasks get a watermark, an adversarial defense, or a transferable attack, under weaker assumptions than fully homomorphic encryption and bounded VC dimension."
+known = "open"
+source = "Gluch, Turan, Nagarajan, Pokutta, \"The Good, the Bad and the Ugly: Meta-Analysis of Watermarks, Transferable Attacks and Adversarial Defenses\", 2024, https://arxiv.org/abs/2410.08864"
+added = 2026-12-05

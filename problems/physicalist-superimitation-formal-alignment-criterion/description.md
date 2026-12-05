@@ -1,0 +1,1 @@
+Give a formal definition of "the AI is aligned to the user" for physicalist superimitation and prove the protocol meets it; includes whether the user should be modeled with Cartesian or physicalist ADAM.

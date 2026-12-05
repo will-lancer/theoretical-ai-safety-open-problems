@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Two-layer MLPs with a trained second layer"
+ref = "C14.9"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "algorithm"
+difficulty = 2
+summary = "Estimate the mean output of a two-layer MLP with worst-case second-layer weights, and find a linear-time algorithm turning the SGD transcript into advice."
+known = "open"
+source = "https://www.alignment.org/blog/competing-with-sampling/"
+added = 2026-12-05

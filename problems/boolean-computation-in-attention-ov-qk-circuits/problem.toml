@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Boolean computation in attention (OV/QK) circuits"
+ref = "C13.75"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Connect attention OV circuits to the Boolean computation-in-superposition framework, and give a QK-circuit account covering linear structure in feature geometry."
+known = "open"
+source = "https://www.greaterwrong.com/posts/2roZtSr5TGmLjXMnT/toward-a-mathematical-framework-for-computation-in"
+added = 2026-12-05

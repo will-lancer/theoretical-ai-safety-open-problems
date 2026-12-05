@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Exact cost of weight sparsity in the toy model"
+ref = "C13.102"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Determine the minimal toy-model loss when each feature is wired to one neuron, and compare sparse wiring with low coherence as routes to recoverable features."
+known = "open"
+source = "MAIS-O49, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O49.md"
+added = 2026-12-05

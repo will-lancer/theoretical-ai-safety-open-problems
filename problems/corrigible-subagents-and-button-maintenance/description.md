@@ -1,0 +1,1 @@
+Beyond not resisting shutdown, Soares et al.'s corrigibility requires repairing the button and building only corrigible subagents. No preference structure is known to give these without treating them as separate terminal goals, which brings back misspecification risks.

@@ -1,0 +1,1 @@
+In a coin-line world where "move right" and "go to the coin" both fit training, compute the limiting probability over random init that a two-layer ReLU net trained by GD chooses the proxy, as a function of width, init scale, world length, step size, and the fraction $\varepsilon$ of corrective episodes.

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Scaling compact proofs past structureless noise"
+ref = "C15.1"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 3
+summary = "Find proof strategies or relaxed guarantees whose length and tightness do not blow up from unexplained structureless noise."
+known = "open"
+source = "Gross et al., \"Compact proofs of model performance via mechanistic interpretability\", 2024, https://arxiv.org/abs/2406.11779v8 ; LessWrong summary post, https://www.lesswrong.com/posts/bRsKimQcPTX3tNNJZ/paper-compact-proofs-of-model-performance-via-mechanistic"
+added = 2026-12-05

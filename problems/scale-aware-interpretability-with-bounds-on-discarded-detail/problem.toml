@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Scale-aware interpretability with bounds on discarded detail"
+ref = "C13.87"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 3
+summary = "Develop renormalization-style coarse-graining of networks that tracks how features combine across scales and bounds the worst-case effect of discarded fine detail."
+known = "open"
+source = "Greenspan et al., \"Towards worst-case guarantees with scale-aware interpretability\", 2026, https://arxiv.org/abs/2602.05184"
+added = 2026-12-05

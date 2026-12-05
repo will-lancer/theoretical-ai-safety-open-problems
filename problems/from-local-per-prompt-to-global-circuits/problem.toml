@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "From local (per-prompt) to global circuits"
+ref = "C13.59"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 2
+summary = "Define global circuits and how to aggregate local per-prompt explanations into them with guarantees."
+known = "open"
+source = "https://transformer-circuits.pub/2025/attribution-graphs/methods.html ; https://arxiv.org/html/2410.08025v3 (local vs. global query separation)"
+added = 2026-12-05

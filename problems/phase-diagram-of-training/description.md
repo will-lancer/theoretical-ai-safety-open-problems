@@ -1,0 +1,1 @@
+Map the phase diagram of training, with the training loss and local learning coefficients as candidate macroscopic variables. This needs experiments, not proofs. It comes from the research agenda of the UK AI Security Institute's Alignment Project on learning theory.

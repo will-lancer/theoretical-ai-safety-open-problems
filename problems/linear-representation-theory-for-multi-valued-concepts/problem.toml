@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Linear representation theory for multi-valued concepts and intermediate layers"
+ref = "C13.18"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Extend the linear representation formalism from binary concepts in the unembedding space to multi-valued concepts, intermediate-layer activations, and parameters."
+known = "partial"
+known_note = "categorical concepts as polytopes, hierarchy as orthogonality, in the follow-up"
+source = "https://arxiv.org/html/2311.03658 ; Park, Choe, Jiang, Veitch, \"The geometry of categorical and hierarchical concepts in large language models\", 2024, https://arxiv.org/abs/2406.01506"
+added = 2026-12-05

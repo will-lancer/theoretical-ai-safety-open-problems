@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Optimal number of features under MSE loss"
+ref = "C13.74"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Prove that the optimal number of superposed features under mean squared error is a minimum of an exponential term and a polynomial term."
+known = "open"
+source = "https://www.greaterwrong.com/posts/2roZtSr5TGmLjXMnT/toward-a-mathematical-framework-for-computation-in"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Reward distance metrics beyond finite MDPs"
+ref = "A7.4"
+topic = "agent-foundations"
+area = "Value learning and specification"
+kind = "theorem"
+difficulty = 1
+summary = "Do regret bounds between reward functions extend from finite MDPs to continuous spaces and to environment-independent pseudometrics, and what properties do related canonicalizations have?"
+known = "open"
+source = "Skalse et al., \"STARC: A General Framework For Quantifying Differences Between Reward Functions\", 2023/2024, https://arxiv.org/abs/2309.15257"
+added = 2026-12-05

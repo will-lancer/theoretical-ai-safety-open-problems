@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Efficient logical induction"
+ref = "A2.6"
+topic = "agent-foundations"
+area = "Embedded agency"
+kind = "algorithm"
+difficulty = 2
+summary = "Do practical, efficient approximations of logical induction, such as markets of simple traders priced by gradient descent, still respect logical patterns?"
+known = "partial"
+known_note = "Appel & Kosoy 2025 link infra-Bayesian learning to Garrabrant induction, <https://www.lesswrong.com/posts/LgLez8aeK24PbyyQJ/paper-infra-bayesian-decision-estimation-theory>"
+source = "Garrabrant et al., \"Logical Induction\" (Desideratum 14), 2016, https://arxiv.org/abs/1609.03543"
+added = 2026-12-05

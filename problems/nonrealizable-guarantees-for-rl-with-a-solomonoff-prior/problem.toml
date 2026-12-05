@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Nonrealizable guarantees for RL with a Solomonoff prior"
+ref = "A3.11"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "theorem"
+difficulty = 2
+summary = "Show that a reinforcement learning agent with a simplicity prior gets nontrivial guarantees in environments outside its class, such as computable regularities in uncomputable worlds."
+known = "open"
+source = "Kosoy, Status 2023 (Direction 4.2), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

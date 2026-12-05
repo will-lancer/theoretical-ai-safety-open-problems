@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Conditions for unstable multi-agent learning"
+ref = "E21.53"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 2
+summary = "Characterize the environment, objective, algorithm and hyperparameter conditions under which multi-agent learning becomes chaotic, and whether chaos in idealized learners carries over to real systems."
+known = "partial"
+known_note = "chaos results known for idealized learners"
+source = "Hammond et al., 2025, Sec. 3.4.3, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

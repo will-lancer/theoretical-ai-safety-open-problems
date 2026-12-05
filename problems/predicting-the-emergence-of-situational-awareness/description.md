@@ -1,0 +1,1 @@
+Out-of-context reasoning (passing a test described only in training data) improves with scale and needs data augmentation. Which training factors drive it, and can its emergence be forecast and controlled?

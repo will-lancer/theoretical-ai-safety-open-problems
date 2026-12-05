@@ -1,0 +1,1 @@
+Find a preference structure or decision rule for an agent that (i) does not try to cause or prevent pressing of a shutdown button, (ii) shuts down when it is pressed, (iii) keeps the button working and builds only shutdownable subagents, and (iv) still pursues its goal competently. No known proposal gives all four with proofs beyond toy models.

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Distilling the private part of split deployments"
+ref = "D19.19"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "theorem"
+difficulty = 1
+summary = "Bound how much query access lets an attacker recover private server-side layers in split deployment, as a function of split location and scale."
+known = "open"
+source = "Casper et al. 2026, Sec. 4.4.1, https://arxiv.org/html/2608.07514"
+added = 2026-12-05

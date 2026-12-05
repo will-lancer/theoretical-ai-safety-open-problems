@@ -1,0 +1,1 @@
+Doubly-efficient debate requires that a human could in principle check the whole polynomial-length transcript. Can debate verify computations that have no such transcript while the honest prover stays efficient?

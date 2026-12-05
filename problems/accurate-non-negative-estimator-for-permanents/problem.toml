@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Accurate non-negative estimator for permanents"
+ref = "C14.28"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 1
+summary = "Find a natural estimator for permanents of non-negative matrices that is both accurate and non-negative."
+known = "open"
+source = "https://alignment.org/blog/research-update-towards-a-law-of-iterated-expectations-for-heuristic-estimators"
+added = 2026-12-05

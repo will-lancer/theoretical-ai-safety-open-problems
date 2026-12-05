@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Quantitative limits of untrusted monitoring for superhuman models"
+ref = "D18.16"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 3
+summary = "Give a quantitative bound on how much untrusted monitoring reduces risk as the policy's capability grows past the trusted model's."
+known = "open"
+source = "Shlegeris 2024, comments, https://www.lesswrong.com/posts/GCqoks9eZDfpL8L3Q/how-to-prevent-collusion-when-using-untrusted-models-to"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Matching sampling principle (MSP)"
+ref = "C14.4"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 4
+summary = "Is there a mechanistic estimator that, given advice of size proportional to the parameters, estimates an expected output as well as random sampling?"
+known = "open"
+source = "ARC, \"Competing with sampling\", 2025, https://www.alignment.org/blog/competing-with-sampling/ ; ARC, \"A Mike's-eye view of ARC's research\", 2026, https://www.alignment.org/blog/a-mikes-eye-view-of-arcs-research/"
+added = 2026-12-05

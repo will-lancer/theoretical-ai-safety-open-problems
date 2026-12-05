@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Reference class for surprise accounting"
+ref = "C14.37"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "concept"
+difficulty = 2
+summary = "Give a principled choice of reference class and a formal surprise measure for surprise accounting."
+known = "open"
+source = "ARC, \"Formal verification, heuristic explanations and surprise accounting\", 2024, https://alignment.org/blog/formal-verification-heuristic-explanations-and-surprise-accounting ; comments at https://www.greaterwrong.com/posts/SyeQjjBoEC48MvnQC/formal-verification-heuristic-explanations-and-surprise"
+added = 2026-12-05

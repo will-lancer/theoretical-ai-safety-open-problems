@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Information leakage through honest debate transcripts"
+ref = "D16.69"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 2
+summary = "Give a theory of strategic interactive oversight, with bounds on how much of a hidden variable debaters can disclose through true claims over long horizons."
+known = "open"
+source = "Holland, Zhu, Xue, \"When Honesty is Not Enough in AI Debate\", 2026, https://arxiv.org/abs/2609.29189"
+added = 2026-12-05

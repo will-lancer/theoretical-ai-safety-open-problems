@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "High-level laws from low-level dynamics"
+ref = "A6.6"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "concept"
+difficulty = 2
+summary = "What general rules govern emergent high-level dynamics, and how can high-level laws be found and represented efficiently from the low level?"
+known = "open"
+source = "Wentworth, \"The Plan - 2025 Update\", 2025, https://www.lesswrong.com/posts/vh5ZjdmJYJgnbpq8C/the-plan-2025-update"
+added = 2026-12-05

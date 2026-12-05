@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Predicting emergent capabilities"
+ref = "MI-M21"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "experiment"
+difficulty = 2
+summary = "Estimate the loss and learning-coefficient gaps for a capability early in training, predict the sample size of its phase transition, and score the predictions."
+known = "framing"
+added = 2026-12-05

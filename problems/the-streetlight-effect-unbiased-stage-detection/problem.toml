@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "The streetlight effect: unbiased stage detection"
+ref = "MI-M15"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "experiment"
+difficulty = 1
+summary = "Run stage detection on a small model and count how many detected stages match structures that nobody targeted."
+known = "framing"
+added = 2026-12-05

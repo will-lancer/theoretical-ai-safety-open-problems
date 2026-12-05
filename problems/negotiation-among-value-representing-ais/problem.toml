@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Negotiation among value-representing AIs"
+ref = "E21.64"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "concept"
+difficulty = 2
+summary = "How should negotiation among aligned AI systems that represent different parties' values be modeled game-theoretically, and what outcomes can be guaranteed?"
+known = "framing"
+source = "MAISI, \"Open-Source Game Theory\", https://maisi.org/research/open-source-game-theory"
+added = 2026-12-05

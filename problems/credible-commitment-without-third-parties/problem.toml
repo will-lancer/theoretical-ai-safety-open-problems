@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Credible commitment without third parties"
+ref = "E21.43"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "algorithm"
+difficulty = 2
+summary = "Design protocols for credible commitment without third-party enforcement, resistant to Sybil and malicious-delegate attacks, including mutually conditional commitments and verifiable revocation."
+known = "open"
+source = "\"Scaling AI Safety for a Multi-Agent World\", 2026, https://www.lesswrong.com/posts/xGtMyXWbNSiEAxGW6/scaling-ai-safety-for-a-multi-agent-world"
+added = 2026-12-05

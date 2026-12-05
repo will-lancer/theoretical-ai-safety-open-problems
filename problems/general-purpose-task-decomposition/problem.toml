@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "General-purpose task decomposition"
+ref = "D16.65"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 2
+summary = "Are there task decompositions that work across many tasks, and can a model decompose tasks automatically while keeping oversight sound?"
+known = "open"
+source = "Anwar et al. 2024, Q97, https://arxiv.org/html/2404.09932"
+added = 2026-12-05

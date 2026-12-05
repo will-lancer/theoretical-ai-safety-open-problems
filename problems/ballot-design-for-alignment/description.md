@@ -1,0 +1,1 @@
+Which feedback formats (pairwise comparisons, ratings, rationales, principle-based critiques) carry enough information to identify a socially desirable outcome under heterogeneous preferences? Characterize identifiability per format.

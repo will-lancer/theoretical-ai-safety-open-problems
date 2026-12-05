@@ -1,0 +1,1 @@
+Is there a rigorous correspondence between training time $t$ under gradient flow and sample size $n$ in the Bayesian posterior, so that dynamical stages match posterior phases? MAIS-A7 gives only a heuristic $t \sim \sqrt{n/\log n}$ for the deep linear network and shows λ alone cannot set the clock.

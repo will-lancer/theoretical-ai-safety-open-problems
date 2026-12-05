@@ -1,0 +1,1 @@
+For $S_3$ networks, determine neuron purity and selection, and prove selection converges to {sign, standard} as weight decay vanishes. For $S_5$ with ReLU, prove or refute genuinely random selection between two representation sets.

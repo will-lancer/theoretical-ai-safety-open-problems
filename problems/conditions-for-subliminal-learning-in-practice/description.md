@@ -1,0 +1,1 @@
+The theorem covers one small gradient step from a shared initialization. Real subliminal learning uses many SGD steps on sampled and filtered outputs. Give conditions under which traits transfer in that regime.

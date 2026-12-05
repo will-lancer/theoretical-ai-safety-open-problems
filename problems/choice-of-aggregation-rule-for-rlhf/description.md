@@ -1,0 +1,1 @@
+Which social welfare function or voting rule (ordinal or cardinal; single-winner, multi-winner, or probabilistic) should aggregate human feedback, and should aggregation happen at training or inference time?

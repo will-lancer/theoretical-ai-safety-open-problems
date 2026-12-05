@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Surprise accounting as a criterion for full understanding"
+ref = "C14.23"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "concept"
+difficulty = 2
+summary = "Show that total surprise roughly equals the bits of optimization used to select the model, and when a minimal-surprise explanation exists."
+known = "framing"
+source = "https://www.alignment.org/blog/algzoo-uninterpreted-models-with-fewer-than-1-500-parameters/"
+added = 2026-12-05

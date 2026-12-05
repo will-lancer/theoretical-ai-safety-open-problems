@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Hierarchical agency formalism"
+ref = "E21.40"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "concept"
+difficulty = 3
+summary = "Find a formalism where a composite agent and its parts share one type, expressing level conflict and a superagent gaining agency at its parts' cost."
+known = "open"
+source = "Kulveit, \"Hierarchical Agency: A Missing Piece in AI Alignment\", 2024, https://www.alignmentforum.org/posts/xud7Mti9jS4tbWqQE/hierarchical-agency-a-missing-piece-in-ai-alignment"
+added = 2026-12-05

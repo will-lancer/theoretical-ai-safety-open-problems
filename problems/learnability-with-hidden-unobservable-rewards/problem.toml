@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Learnability with hidden (unobservable) rewards"
+ref = "A3.16"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "theorem"
+difficulty = 2
+summary = "Classify which reinforcement learning problems with hidden rewards admit regret bounds, generalizing partial-monitoring theory to stateful settings."
+known = "open"
+source = "Kosoy, Status 2023 (Problem 3, Direction 16.1), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

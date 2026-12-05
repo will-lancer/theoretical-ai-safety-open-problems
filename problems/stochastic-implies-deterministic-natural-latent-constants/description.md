@@ -1,0 +1,1 @@
+It is now proved (Lean, 2026) that a universal constant $C$ exists with deterministic-latent error at most $C$ times any stochastic latent's error. The constant is unknown and large; empirically about 1.8-5. Find the optimal constant and a constructive or human-readable proof.

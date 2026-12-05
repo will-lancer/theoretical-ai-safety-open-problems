@@ -1,0 +1,1 @@
+Under what conditions is classic UDT compatible with eventual learning? Can one specify a rich prior that avoids "god" traps, such that UDT learns optimal behavior in a rich class including iterated counterfactual muggings?

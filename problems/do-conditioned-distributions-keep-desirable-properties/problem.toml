@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Do conditioned distributions keep desirable properties?"
+ref = "B12.19"
+topic = "learning-theory"
+area = "LLM-specific theory"
+kind = "concept"
+difficulty = 2
+summary = "Does a simulator conditioned on an out-of-distribution prompt preserve properties like honesty, and how does a strong simulator interpret such conditions?"
+known = "open"
+source = "janus, Simulators, https://www.greaterwrong.com/posts/vJFdjigzmcXMhNTsx/simulators"
+added = 2026-12-05

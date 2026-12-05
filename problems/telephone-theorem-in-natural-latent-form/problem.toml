@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Telephone theorem in natural-latent form"
+ref = "A6.13"
+topic = "agent-foundations"
+area = "Abstractions and ontology"
+kind = "theorem"
+difficulty = 1
+summary = "Restate and prove the Telephone Theorem directly in the natural-latents framework, with approximation bounds."
+known = "open"
+source = "Wentworth & Lorell, \"$500 + $500 Bounty Problem\", 2025, https://www.lesswrong.com/posts/sCNdkuio62Fi9qQZK/usd500-usd500-bounty-problem-does-an-approximately"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "No-coincidence principle for neural networks"
+ref = "C14.2"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 2
+summary = "Does a neural-network analog of the no-coincidence conjecture hold, with wide random networks as the no-structure baseline?"
+known = "open"
+source = "\"Wide neural networks as a baseline for the computational no-coincidence conjecture\", 2025, https://arxiv.org/abs/2510.06527 ; MAISI heuristic estimators page, https://maisi.org/research/directions/heuristic-estimators"
+added = 2026-12-05

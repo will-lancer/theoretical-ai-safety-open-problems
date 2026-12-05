@@ -1,0 +1,1 @@
+Formalize explanations as surrogate models inferred from traces, with null models (e.g. randomized networks), effect sizes, and posterior credible sets; derive the bias-variance tradeoff for explanation classes.

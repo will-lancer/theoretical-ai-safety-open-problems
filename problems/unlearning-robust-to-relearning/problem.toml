@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Unlearning robust to relearning"
+ref = "D19.9"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "theorem"
+difficulty = 3
+summary = "Can unlearning resist relearning from a small amount of fine-tuning, and what are the fundamental limits of post-training capability removal?"
+known = "open"
+source = "Barez et al. 2025, https://arxiv.org/html/2501.04952v1 ; Casper et al., \"Open Technical Problems in Open-Weight AI Model Risk Management\", 2026, https://arxiv.org/html/2608.07514"
+added = 2026-12-05

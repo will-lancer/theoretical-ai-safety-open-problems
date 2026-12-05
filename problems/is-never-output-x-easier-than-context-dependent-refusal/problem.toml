@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Is \"never output X\" easier than context-dependent refusal"
+ref = "D19.36"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "concept"
+difficulty = 1
+summary = "Is preventing a fixed output set regardless of context a simpler robustness problem than context-dependent harm avoidance? Formalize and compare."
+known = "open"
+source = "Rando et al. 2025, https://arxiv.org/html/2502.02260"
+added = 2026-12-05

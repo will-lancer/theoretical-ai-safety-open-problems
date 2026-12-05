@@ -1,0 +1,1 @@
+Under explicit margin conditions, must two causal models with identical optimal behavior under all interventions and masks be equal? Give an explicit polynomial-size list of polynomials whose non-vanishing replaces "almost every", with Lipschitz recovery and a small excluded set.

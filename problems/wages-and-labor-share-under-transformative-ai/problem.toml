@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Wages and labor share under transformative AI"
+ref = "E23.22"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "theorem"
+difficulty = 2
+summary = "Which regime holds for the long-run effect of AI on wages and labor share, and can a robust sign result be proven under weak assumptions?"
+known = "partial"
+known_note = "wages rise initially is robust; long run ambiguous"
+source = "Trammell and Korinek, 2025, https://www.nber.org/system/files/working_papers/w31815/revisions/w31815.rev1.pdf"
+added = 2026-12-05

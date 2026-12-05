@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Sparsity versus description length as a proxy for interpretability"
+ref = "MI-M2"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 2
+summary = "In the toy model of superposition, decide whether the weight decomposition with the smallest total description length recovers the true feature directions."
+known = "framing"
+source = "Urdshals et al., Compressibility measures complexity, arXiv 2510.12077"
+added = 2026-12-05

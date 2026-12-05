@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Correlated failures from shared foundation models"
+ref = "E21.65"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 2
+summary = "Model how correlated failures from a shared base model affect system-level risk and cooperation, and when diversity provably reduces risk."
+known = "open"
+source = "Anwar et al., 2024, Sec. 2.6.2, Q57, https://arxiv.org/html/2404.09932 ; Hammond et al., 2025, Sec. 4.1, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

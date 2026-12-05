@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Counterpossible reasoning in logical inductors"
+ref = "A1.2"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "theorem"
+difficulty = 2
+summary = "Do logical inductors give reasonable conditional beliefs about counterpossibles, such as what follows if a given theorem were false?"
+known = "open"
+source = "Garrabrant et al., \"Logical Induction\" (sec. 7.4, Desideratum 16), 2016, https://arxiv.org/abs/1609.03543"
+added = 2026-12-05

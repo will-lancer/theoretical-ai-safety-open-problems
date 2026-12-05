@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Local vs. global explanation complexity: open forms"
+ref = "C13.91"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Extend the complexity map of local and global explanation forms to other explanation types, and find how much estimation error preserves minimality guarantees."
+known = "partial"
+source = "Bassan, Amir, Katz, \"Local vs. global interpretability: a computational complexity perspective\", 2024, https://arxiv.org/html/2406.02981v2 ; Bassan, Huang, Katz, \"Unifying formal explanations: a complexity-theoretic perspective\", 2026, https://arxiv.org/html/2602.18160v1"
+added = 2026-12-05

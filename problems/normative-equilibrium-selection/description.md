@@ -1,0 +1,1 @@
+Which principles (symmetry, bargaining solutions, cooperative game theory) should select among equilibria, and can an agent designer give a complete answer for arbitrary games? The generic equilibrium-selection problem has had little study.

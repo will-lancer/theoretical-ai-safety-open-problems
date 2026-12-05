@@ -1,0 +1,1 @@
+Prove theorems of the form "an agent that is not exploitable (does not pursue dominated strategies) in a rich class of decision trees must act like an expected-utility maximizer", without assuming completeness, memorylessness, or decision-tree separability. Current money-pump arguments assume these.

@@ -1,0 +1,1 @@
+Strong watermarking is impossible if the attacker has a quality oracle and a perturbation oracle with a fast-mixing random walk. Is robust watermarking possible when these oracles are unavailable or the walk mixes slowly? Pin down the exact boundary.

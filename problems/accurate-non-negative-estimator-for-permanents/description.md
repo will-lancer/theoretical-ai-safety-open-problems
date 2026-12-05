@@ -1,0 +1,1 @@
+Linear-regression merges of row, column, and total-sum estimates can give negative permanents for non-negative matrices; the multiplicative estimate is sensible but meets no accuracy property. Find a natural estimator that is both accurate and non-negative.

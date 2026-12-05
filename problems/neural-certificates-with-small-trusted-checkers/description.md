@@ -1,0 +1,1 @@
+For neural controllers in large cyber-physical systems, when do learned certificates (Lyapunov functions, reach-avoid supermartingales, barrier functions) exist, and how cheaply can their validity be checked?

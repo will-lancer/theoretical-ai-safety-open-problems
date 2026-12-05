@@ -1,0 +1,1 @@
+In single-agent settings value of information is never negative; in games it can be. Give graphical criteria for when information has positive, zero, or negative value in multi-agent, multi-decision causal games, possibly per equilibrium refinement.

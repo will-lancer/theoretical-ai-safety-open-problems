@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Linking capabilities to training data: influence flips at a transition"
+ref = "MI-M22"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 1
+summary = "In a two-stage toy, prove that a sample's influence changes sign at the phase transition and give the sign-flip point."
+known = "framing"
+source = "Influence dynamics and stagewise data attribution, arXiv 2510.12071"
+added = 2026-12-05

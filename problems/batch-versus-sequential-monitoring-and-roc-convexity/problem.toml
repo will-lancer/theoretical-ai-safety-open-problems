@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Batch versus sequential monitoring and ROC convexity"
+ref = "D18.12"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 1
+summary = "Prove that whether batch or sequential trusted monitoring is safer depends on the convexity of the monitor's ROC curve."
+known = "open"
+source = "Terekhov et al. 2025, https://arxiv.org/html/2506.05296"
+added = 2026-12-05

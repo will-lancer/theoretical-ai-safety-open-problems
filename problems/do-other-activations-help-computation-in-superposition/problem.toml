@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Do other activations help computation in superposition?"
+ref = "C13.7"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Can activations or operations beyond ReLU, such as quadratic, normalization, pooling, or attention, give asymptotic gains for computing features in superposition?"
+known = "open"
+source = "https://arxiv.org/html/2409.15318v3"
+added = 2026-12-05

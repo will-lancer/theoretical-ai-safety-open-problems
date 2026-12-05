@@ -1,0 +1,1 @@
+Kosoy's layered zipline programs give faster prediction than arithmetic repetition complexity (ARC) but are less expressive. Is this trade-off forced, or can one get both ARC-level expressivity and quasilinear-time, polylog-space prediction?

@@ -1,0 +1,1 @@
+Garrabrant rejects VNM independence and asks for preference axioms that characterize a concave utility over lotteries. Natural weak axioms (A1-A5) do not suffice; whether A1-A4 imply quasi-concavity (Q5) was left open, and no simple axioms for concavity are known.

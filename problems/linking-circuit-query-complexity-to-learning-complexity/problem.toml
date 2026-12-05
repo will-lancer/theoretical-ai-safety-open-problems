@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Linking circuit-query complexity to learning complexity"
+ref = "C13.40"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Relate the hardness of finding circuits in a network to the hardness of learning that network."
+known = "open"
+source = "https://arxiv.org/html/2410.08025v3"
+added = 2026-12-05

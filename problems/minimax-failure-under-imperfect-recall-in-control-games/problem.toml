@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Minimax failure under imperfect recall in control games"
+ref = "D18.9"
+topic = "oversight"
+area = "Control"
+kind = "theorem"
+difficulty = 1
+summary = "Characterize when control games with imperfect recall have a value, and how to compute red-team best responses when the policy space is large."
+known = "open"
+source = "Griffin et al. 2024, https://arxiv.org/html/2409.07985v1"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "A theory of natural data"
+ref = "B10.2"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "concept"
+difficulty = 3
+summary = "What structure of natural data do deep networks exploit, how can it enter a theory, and how can it be measured?"
+known = "open"
+source = "Learning Mechanics open questions, https://learningmechanics.pub/openquestions; criticalpoints, \"Thoughts on learning mechanics\", https://www.lesswrong.com/posts/5cnCF2G6CAYeiYoT5/thoughts-on-learning-mechanics"
+added = 2026-12-05

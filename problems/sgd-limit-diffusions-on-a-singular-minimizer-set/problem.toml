@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "SGD limit diffusions on a singular minimizer set"
+ref = "B8.7"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 2
+summary = "Derive the slow limiting diffusion of small-step SGD along a minimizer set that is a singular variety rather than a manifold."
+known = "open"
+source = "MAIS-O76, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O76.md"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Determine, for a concrete efficient proof system, the cost of proving "$\varphi$ has an $m$-symbol proof" from an $m$-symbol proof, and the cost of diagonalization; every quantitative Löbian bound reduces to these constants.

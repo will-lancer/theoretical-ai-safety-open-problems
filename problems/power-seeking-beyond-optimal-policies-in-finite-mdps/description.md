@@ -1,0 +1,1 @@
+Extend power-seeking theorems from optimal policies in finite fully observed MDPs to partially observable environments, suboptimal or learned policies, finite-time planners, and "almost similar" option sets.

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Defining impact"
+ref = "E20.28"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "concept"
+difficulty = 2
+summary = "How should the impact of an agent's actions be rigorously defined and measured in causal terms?"
+known = "open"
+source = "Everitt et al., \"Reward Hacking from a Causal Perspective\", https://www.alignmentforum.org/s/pcdHisDEGLbxrbSHD/p/aw5nqamqtnDnW8w9u"
+added = 2026-12-05

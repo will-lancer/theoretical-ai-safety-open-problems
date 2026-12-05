@@ -1,0 +1,1 @@
+Debate gives honesty on a $(1-\epsilon)$ fraction of inputs in training. Can an $\epsilon$ error rate be guaranteed at deployment, under distribution shift and adversarial input selection? What can be restricted in the $\epsilon$ cases?

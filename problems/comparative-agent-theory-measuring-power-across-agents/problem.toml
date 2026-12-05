@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Comparative agent theory: measuring power across agents"
+ref = "A3.28"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "concept"
+difficulty = 2
+summary = "Define a resource-bounded measure of an agent's power to model and plan that compares a human with a much stronger AI having the same preferences."
+known = "open"
+source = "Kosoy, \"Desiderata for the Theory of Agents\", 2026, https://www.lesswrong.com/posts/sqjti8dxcKSvZJikd/desiderata-for-the-theory-of-agents"
+added = 2026-12-05

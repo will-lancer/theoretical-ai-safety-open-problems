@@ -1,0 +1,1 @@
+Build challenge sets where the generating algorithm is known and the trained network must be shown to implement it; a theory question is what it means for a network to "implement" a known algorithm when the implementation is non-identifiable.

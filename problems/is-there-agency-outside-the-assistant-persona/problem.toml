@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Is there agency outside the Assistant persona?"
+ref = "B12.11"
+topic = "learning-theory"
+area = "LLM-specific theory"
+kind = "concept"
+difficulty = 3
+summary = "Can non-persona goals or a lightweight persona router implement drives that override the Assistant persona, and how exhaustive is the persona account?"
+known = "open"
+source = "Marks, Lindsey, Olah, The Persona Selection Model, 2026, https://alignment.anthropic.com/2026/psm"
+added = 2026-12-05

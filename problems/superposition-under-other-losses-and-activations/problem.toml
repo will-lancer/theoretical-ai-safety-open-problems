@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Superposition under other losses and activations"
+ref = "C13.52"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Characterize superposition phase diagrams under cross-entropy loss, GELU, non-uniform sparsity, and restricted value ranges, and decide whether dropout creates a privileged basis."
+known = "open"
+source = "https://www.greaterwrong.com/s/yivyHaCAmMJ3CqSyj/p/o6ptPu7arZrqRCxyz"
+added = 2026-12-05

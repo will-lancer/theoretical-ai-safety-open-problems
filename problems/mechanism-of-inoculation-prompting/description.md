@@ -1,0 +1,1 @@
+Prompting the unwanted trait during training reduces its expression at test time. The proposed mechanism (the trait becomes less surprising, so less global update) is a hypothesis. Give a theory that predicts which prompts inoculate and how much, and separate inoculation from mere conditionalization.

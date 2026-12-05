@@ -1,0 +1,1 @@
+Prompt- and output-filter impossibility results use contrived LLMs that cooperate with attackers via secret keys or time-lock puzzles. Do similar hardness results hold for models arising from ordinary training?

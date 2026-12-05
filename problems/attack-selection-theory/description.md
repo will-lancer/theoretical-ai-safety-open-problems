@@ -1,0 +1,1 @@
+Attackers who choose which tasks to attack and when to abort cut measured safety by 20 to 28 points. Give a theory of optimal start and stop policies against trusted monitoring, adaptive blue-team responses, and deployment-level safety metrics robust to changing attack rates.

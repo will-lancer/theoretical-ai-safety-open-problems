@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Complexity limits of secret collusion"
+ref = "D17.29"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "theorem"
+difficulty = 2
+summary = "Give complexity- and information-theoretic limits on agents' ability to collude steganographically, and on how fast optimization pressure improves it."
+known = "partial"
+known_note = "black-box suppression intractable with large common knowledge; paraphrasing bounded by semantic entropy; Motwani et al."
+source = "Motwani et al., \"Secret Collusion among AI Agents: Multi-Agent Deception via Steganography\", 2024, https://arxiv.org/html/2402.07510"
+added = 2026-12-05

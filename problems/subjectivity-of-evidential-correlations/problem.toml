@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Subjectivity of evidential correlations"
+ref = "A1.10"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "theorem"
+difficulty = 2
+summary = "Evidential correlations between agents cannot be checked against ground truth for unrealized counterfactuals. How weak are the selection pressures that would make them converge?"
+known = "open"
+source = "Soto, \"Evidential Correlations are Subjective, and it might be a problem\", 2024, https://www.lesswrong.com/posts/DzhQN9WKz8zYvrq4a/evidential-correlations-are-subjective-and-it-might-be-a-1"
+added = 2026-12-05

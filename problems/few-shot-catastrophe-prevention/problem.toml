@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Few-shot catastrophe prevention"
+ref = "D18.34"
+topic = "oversight"
+area = "Control"
+kind = "concept"
+difficulty = 2
+summary = "Give a model of what a handful of caught misbehavior examples buys, and whether to train the monitor or the policy."
+known = "open"
+source = "Greenblatt & Stastny 2025, https://blog.redwoodresearch.org/p/7-tractable-directions-in-ai-control"
+added = 2026-12-05

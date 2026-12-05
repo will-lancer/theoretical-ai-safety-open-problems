@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Incentives to invest in humans after automation"
+ref = "E23.5"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "theorem"
+difficulty = 1
+summary = "Under what conditions do states and firms still gain from investing in people once labor is no longer a key input?"
+known = "framing"
+source = "\"The Intelligence Curse\", https://intelligence-curse.ai/"
+added = 2026-12-05

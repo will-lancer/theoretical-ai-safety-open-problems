@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Does maximal degeneracy force the Fourier mechanism?"
+ref = "C13.109"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Prove that every exact fit of minimal local learning coefficient in quadratic networks for modular addition has single-frequency active units."
+known = "open"
+source = "MAIS-O6 \"Does geometric simplicity force a legible mechanism?\", https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O6.md"
+added = 2026-12-05

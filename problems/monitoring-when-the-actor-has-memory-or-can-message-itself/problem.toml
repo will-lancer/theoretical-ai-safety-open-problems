@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Monitoring when the actor has memory or can message itself"
+ref = "D18.54"
+topic = "oversight"
+area = "Control"
+kind = "concept"
+difficulty = 2
+summary = "Design monitoring schemes, with analysis, that work when the actor keeps memory or passes messages between instances."
+known = "open"
+source = "Anthropic, \"Recommendations for Technical AI Safety Research Directions\", 2025, https://alignment.anthropic.com/2025/recommended-directions/"
+added = 2026-12-05

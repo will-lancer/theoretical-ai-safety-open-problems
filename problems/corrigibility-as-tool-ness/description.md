@@ -1,0 +1,1 @@
+Wentworth & Lorell propose that corrigibility is being a good "tool" for subproblems in a partial plan. Formalize the type signature of a subproblem/tool and prove that patterns recognized as tools imply testable safety properties.

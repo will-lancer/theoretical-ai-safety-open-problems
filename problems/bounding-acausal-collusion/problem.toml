@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Bounding acausal collusion"
+ref = "D18.45"
+topic = "oversight"
+area = "Control"
+kind = "concept"
+difficulty = 2
+summary = "How can acausal, Schelling-point collusion ability be conservatively bounded without making it causal?"
+known = "open"
+source = "Gardner-Challis et al. 2026, https://arxiv.org/html/2602.20628v2"
+added = 2026-12-05

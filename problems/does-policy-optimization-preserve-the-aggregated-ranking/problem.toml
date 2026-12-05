@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Does policy optimization preserve the aggregated ranking"
+ref = "E22.3"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 2
+summary = "Does the policy-optimization step, such as KL-regularized reinforcement learning, preserve the ranking or distribution that the reward model induces?"
+known = "open"
+source = "Xiao et al., \"Theoretical Tensions in RLHF\", 2025, https://arxiv.org/html/2506.12350v1"
+added = 2026-12-05

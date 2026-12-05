@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Explaining attention patterns (QK circuits) in attribution graphs"
+ref = "C13.55"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 2
+summary = "Give a decomposition and attribution theory that explains how attention patterns form, since attribution graphs freeze them."
+known = "open"
+source = "Ameisen et al. (Anthropic), \"Circuit tracing: revealing computational graphs in language models\", 2025, https://transformer-circuits.pub/2025/attribution-graphs/methods.html"
+added = 2026-12-05

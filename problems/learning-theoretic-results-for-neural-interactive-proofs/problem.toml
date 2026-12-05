@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Learning-theoretic results for neural interactive proofs"
+ref = "D16.53"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 2
+summary = "Give learning-theoretic results on how verifier and prover compute and data affect a weak agent's ability to verify a strong one."
+known = "open"
+source = "Hammond & Adam-Day, \"Neural Interactive Proofs\", 2025, https://arxiv.org/html/2412.08897"
+added = 2026-12-05

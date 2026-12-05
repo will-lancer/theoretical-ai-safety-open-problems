@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Variants of the no-coincidence conjecture"
+ref = "C14.31"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 2
+summary = "Can no-coincidence advice be quasi-linear in circuit size, does the random-circuit distribution matter, and is the conjecture independent of ZFC if true?"
+known = "open"
+source = "https://www.alignment.org/blog/a-computational-no-coincidence-principle/"
+added = 2026-12-05

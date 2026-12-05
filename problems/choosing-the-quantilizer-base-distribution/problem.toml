@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Choosing the quantilizer base distribution"
+ref = "A4.21"
+topic = "agent-foundations"
+area = "Corrigibility and shutdown"
+kind = "concept"
+difficulty = 1
+summary = "How can one construct safe and useful quantilizer base distributions for real domains?"
+known = "open"
+source = "Taylor, \"Quantilizers: A Safer Alternative to Maximizers for Limited Optimization\", 2016, https://intelligence.org/files/QuantilizersSaferAlternative.pdf"
+added = 2026-12-05

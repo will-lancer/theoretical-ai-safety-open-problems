@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Unlearning situational awareness and dual-use blind spots"
+ref = "D19.13"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "concept"
+difficulty = 1
+summary = "Can unlearning remove self-knowledge that enables alignment faking, and how much dual-use knowledge must be kept for guardrails to work?"
+known = "open"
+source = "Barez et al. 2025, https://arxiv.org/html/2501.04952v1"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "IRL under realistic human models"
+ref = "A7.3"
+topic = "agent-foundations"
+area = "Value learning and specification"
+kind = "theorem"
+difficulty = 2
+summary = "Do misspecification and identifiability results for inverse reinforcement learning extend to human models with hyperbolic discounting, prospect theory, or other systematic biases?"
+known = "open"
+source = "Skalse & Abate 2022 (sec. 5.2), https://arxiv.org/abs/2212.03201 ; Skalse & Abate 2024 (future work on hyperbolic discounting), https://arxiv.org/abs/2403.06854"
+added = 2026-12-05

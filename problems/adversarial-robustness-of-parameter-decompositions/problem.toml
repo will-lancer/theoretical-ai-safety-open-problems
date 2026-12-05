@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Adversarial robustness of parameter decompositions"
+ref = "C13.79"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 2
+summary = "Is full adversarial robustness of parameter decompositions achievable or desirable, and what notion of faithfulness should a decomposition satisfy?"
+known = "open"
+source = "Goodfire, \"VPD: adversarial parameter decomposition\" blog post, 2026, https://static.goodfire.ai/vpd-blog-post/post.md"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Metareflective agent theory"
+ref = "A3.27"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "concept"
+difficulty = 2
+summary = "Build an agent theory where agents can learn and use facts about agent theory itself without hitting Gödelian limits such as the Löbian obstacle."
+known = "open"
+source = "Kosoy, \"Desiderata for the Theory of Agents\", 2026, https://www.lesswrong.com/posts/sqjti8dxcKSvZJikd/desiderata-for-the-theory-of-agents"
+added = 2026-12-05

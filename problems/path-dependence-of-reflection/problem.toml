@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Path dependence of reflection"
+ref = "E22.23"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 1
+summary = "When is the endpoint of idealized reflection independent of the order of experiences and arguments, and how should path dependence be handled?"
+known = "open"
+source = "Carlsmith, 2021, https://joecarlsmith.com/2021/06/21/on-the-limits-of-idealized-values"
+added = 2026-12-05

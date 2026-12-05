@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Is checking ε-safety coNP-hard for capable policy classes?"
+ref = "C15.35"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "formalization"
+difficulty = 1
+summary = "Verify which claims hold, and under what assumptions, that epsilon-safety checking is coNP-complete for expressive policy classes and the safe set has measure zero."
+known = "check"
+known_note = "single-author preprint with proof sketches; Lean check stated as in progress"
+source = "Yao, \"The alignment trap: complexity barriers\", 2025, https://arxiv.org/html/2506.10304v1"
+added = 2026-12-05

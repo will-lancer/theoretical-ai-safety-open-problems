@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Effective theory beyond small depth-to-width ratio"
+ref = "B10.66"
+topic = "learning-theory"
+area = "Deep learning theory that bears on safety"
+kind = "theorem"
+difficulty = 3
+summary = "What governs trained networks when depth over width is not small and perturbative corrections fail under strong feature learning?"
+known = "framing"
+source = "Roberts, Yaida, Hanin, The Principles of Deep Learning Theory, https://arxiv.org/abs/2106.10165; Bordelon and Pehlevan, https://ar5iv.labs.arxiv.org/html/2205.09653"
+added = 2026-12-05

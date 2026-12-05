@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Multi-step patterning and controller stability"
+ref = "B8.16"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 2
+summary = "Develop the theory of closed-loop multi-step patterning, giving conditions for the feedback controller to converge without overshoot and for the model to equilibrate between steps."
+known = "open"
+source = "https://resolution.org/post/patterning-tms"
+added = 2026-12-05

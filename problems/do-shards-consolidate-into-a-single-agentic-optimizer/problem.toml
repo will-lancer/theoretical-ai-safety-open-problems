@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Do shards consolidate into a single agentic optimizer?"
+ref = "B9.23"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "concept"
+difficulty = 2
+summary = "Do more agentic shards take over and make the agent a coherent maximizer over time? Give a model where this can be decided."
+known = "open"
+source = "Nine-theses post, https://www.greaterwrong.com/posts/8ccTZ9ZxpJrvnxt4F/shard-theory-in-nine-theses-a-distillation-and-critical"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Low-stakes regret bounds for non-convex learners"
+ref = "D16.84"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 2
+summary = "Extend the low-stakes regret bound from convex losses to neural networks, subjective-expectation utilities, and regret against the final aligned model."
+known = "open"
+source = "Christiano, \"Low-stakes alignment\", 2021, https://www.greaterwrong.com/posts/TPan9sQFuPP6jgEJo/low-stakes-alignment"
+added = 2026-12-05

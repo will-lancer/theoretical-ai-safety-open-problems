@@ -1,0 +1,7 @@
+Take data $X_1,\dots,X_n$ drawn iid from $q$ and a model $p(x\mid w)$ with parameter $w$ in a compact set $W$ and a prior $\varphi$. The free energy is $F_n=-\log\int\prod_i p(X_i\mid w)\,\varphi(w)\,dw$. For analytic models, Watanabe's theory gives $F_n = nS_n + \lambda\log n-(m-1)\log\log n+O_p(1)$, where $S_n$ is the empirical entropy, $-\lambda$ is the largest pole of the zeta function $\zeta(z)=\int K(w)^z\varphi(w)\,dw$, and $m$ is the order of that pole. Here $K$ is the expected log-likelihood ratio to an optimal parameter.
+
+The question is whether this holds for an $L$-layer ReLU regression model with Gaussian noise. Assume the input law $q(x)$ has compact support and a bounded density, the truth is realizable by the model, and the prior is positive and smooth on a compact $W$. The ReLU map is not differentiable, so the analytic machinery does not apply.
+
+The goal is to show that there exist $\lambda>0$ and $m\in\mathbb{N}$ with $\mathbb{E}[F_n]=nS+\lambda\log n-(m-1)\log\log n+O(1)$, as a matching upper and lower bound. One should also identify $\lambda$ as the largest pole of a meromorphically continued $\zeta$, or by a volume-scaling exponent. A counterexample would be a ReLU instance whose free energy is not of this form, for example with a different power of $\log n$.
+
+Nagayasu and Watanabe prove an upper bound $\mathbb{E}[F_n]\le nS+\lambda_{\text{ReLU}}\log n+C$ with an explicit $\lambda_{\text{ReLU}}$. In the linear region the answer should reduce to the deep linear network values, and it should not exceed $d/2$.

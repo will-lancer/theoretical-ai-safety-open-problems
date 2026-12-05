@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Bayesian influence functions in singular models"
+ref = "SLT-G4"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "estimator"
+difficulty = 2
+summary = "Prove that SGLD-based estimates of the Bayesian influence function are consistent at a degenerate minimum, and give the convergence rate."
+known = "partial"
+source = "Elliott, Murfet, Linear response estimators (arXiv 2605.07970)"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Must robust inference reuse the trained model"
+ref = "D17.25"
+topic = "oversight"
+area = "Complexity theory and cryptography for alignment"
+kind = "theorem"
+difficulty = 1
+summary = "Is there a task that forces robust inference to reuse the trained model rather than run separate computation?"
+known = "open"
+source = "Gluch et al. 2025, https://arxiv.org/html/2504.20310"
+added = 2026-12-05

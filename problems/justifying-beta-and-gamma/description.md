@@ -1,0 +1,3 @@
+The local learning coefficient estimator is $\hat\lambda(w^*)=n\beta\big(\mathbb{E}^{\beta,\gamma}_w[L_n(w)]-L_n(w^*)\big)$, with expectation under the localized tempered posterior proportional to $\exp(-n\beta L_n(w)-\tfrac{\gamma}{2}\lVert w-w^*\rVert^2)$. Here $\beta$ is the inverse temperature and $\gamma$ the strength of the pull toward the local minimum $w^*$. The standard choice is $\beta=1/\log n$.
+
+The task is to give the joint limits in $(n,\beta,\gamma)$ under which $\hat\lambda(w^*)\to\lambda(w^*)$ in probability, where $\lambda(w^*)$ is the local learning coefficient. One should also give the bias when $\beta\ne1/\log n$.

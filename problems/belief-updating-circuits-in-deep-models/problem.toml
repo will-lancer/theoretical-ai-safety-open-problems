@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Belief-updating circuits in deep models"
+ref = "B11.4"
+topic = "learning-theory"
+area = "Computational mechanics and world models"
+kind = "theorem"
+difficulty = 2
+summary = "How do deeper transformers refine the single-layer belief update, do language models compute belief updates with an identifiable circuit, and what explains deviations after attention?"
+known = "partial"
+known_note = "single-layer case"
+source = "Piotrowski et al., Constrained belief updates explain geometric structures in transformer representations, 2025, https://arxiv.org/abs/2502.01954; Simplex progress report, July 2025, https://www.greaterwrong.com/posts/fhkurwqhjZopx8DKK/simplex-progress-report-july-2025"
+added = 2026-12-05

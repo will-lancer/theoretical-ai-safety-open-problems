@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Multitasking with partly measurable tasks"
+ref = "E22.31"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 2
+summary = "When should rewards on easily measured tasks be withheld in delegation to AI so they do not crowd out hard-to-measure ones? Extend multitask results."
+known = "open"
+source = "Hadfield-Menell and Hadfield, 2018, https://ar5iv.labs.arxiv.org/html/1804.04268"
+added = 2026-12-05

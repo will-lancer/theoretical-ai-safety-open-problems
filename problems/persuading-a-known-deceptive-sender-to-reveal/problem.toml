@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Persuading a known-deceptive sender to reveal"
+ref = "E22.38"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 1
+summary = "Can mechanisms such as restricting message form increase the information a known-deceptive AI optimally reveals, and how sensitive is this to modeling assumptions?"
+known = "open"
+source = "UK AISI Alignment Project, https://alignmentproject.aisi.gov.uk/research-area/economic-theory-and-game-theory"
+added = 2026-12-05

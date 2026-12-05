@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Second-order response beyond attribution patching"
+ref = "MI-M10"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 1
+summary = "Derive the second-order correction to linear response from the third posterior cumulant and show where the first-order term fails near phase transitions."
+known = "framing"
+added = 2026-12-05

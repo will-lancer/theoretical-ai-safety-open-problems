@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Structural test for obfuscated arguments"
+ref = "D16.41"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 2
+summary = "Is there a structural property separating obfuscated dishonest arguments from long honest ones, or a way for debate to show an argument tree is suspicious?"
+known = "partial"
+known_note = "prover-estimator debate sidesteps it under stability; general case open"
+source = "Barnes & Christiano, \"Debate update: Obfuscated arguments problem\", 2020, https://www.alignmentforum.org/posts/PJLABqQ962hZEqhdB/debate-update-obfuscated-arguments-problem"
+added = 2026-12-05

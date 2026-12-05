@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Grain of truth for embedded agents"
+ref = "A2.3"
+topic = "agent-foundations"
+area = "Embedded agency"
+kind = "theorem"
+difficulty = 3
+summary = "Build a world-model class small enough to fit inside the agent that still yields optimality guarantees without assuming the environment is in the class."
+known = "partial"
+known_note = "reflective oracles; infra-Bayesianism gives nonrealizable guarantees for some classes, see [Nonrealizable (agnostic) RL regret bounds](../nonrealizable-agnostic-rl-regret-bounds/)"
+source = "Demski & Garrabrant, \"Embedded Agency\" (realizability), 2018, https://www.lesswrong.com/posts/i3BTagvt3HbPMx6PN/embedded-agency-full-text-version"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+How can program equilibria give efficient outcomes when agents see only part of each other's source code, or only noisy signals of it? How observable must agents be to sustain cooperation or to discourage collusion?

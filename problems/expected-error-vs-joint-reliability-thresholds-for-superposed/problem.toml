@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Expected-error vs. joint-reliability thresholds for superposed gates"
+ref = "C13.14"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 2
+summary = "Extend the sharp dimension thresholds for superposed gates beyond one layer with a Gaussian dictionary, to multi-layer networks, learned dictionaries, and general gates."
+known = "partial"
+known_note = "single layer, Gaussian dictionary: sharp thresholds for AND, OR, majority"
+source = "Li et al., \"The ball and the box: two geometries of computation in superposition\", 2026, https://arxiv.org/abs/2610.11744"
+added = 2026-12-05

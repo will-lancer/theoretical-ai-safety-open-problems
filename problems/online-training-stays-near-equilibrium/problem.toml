@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Online training stays near equilibrium"
+ref = "D16.51"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "concept"
+difficulty = 1
+summary = "How must update frequency and latency be set under online training so the system stays near the debate equilibrium, and what counts as one action?"
+known = "open"
+source = "Buhl et al. 2025, https://arxiv.org/html/2505.03989"
+added = 2026-12-05

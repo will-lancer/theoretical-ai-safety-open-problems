@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Parallelization penalty in automated R&D"
+ref = "E23.21"
+topic = "multi-agent"
+area = "Systemic models"
+kind = "experiment"
+difficulty = 1
+summary = "What is the shape of the parallelization penalty in automated research as technology improves?"
+known = "open"
+source = "Trammell and Korinek, \"Economic Growth under Transformative AI\", NBER w31815 rev., https://www.nber.org/system/files/working_papers/w31815/revisions/w31815.rev1.pdf"
+added = 2026-12-05

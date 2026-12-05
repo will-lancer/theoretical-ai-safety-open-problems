@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Values that change over time"
+ref = "E22.47"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "concept"
+difficulty = 2
+summary = "How should an aligned system account for values that change over time, including changes it causes, and which self should it serve?"
+known = "open"
+source = "Anwar et al., \"Foundational Challenges in Assuring Alignment and Safety of Large Language Models\", 2024, Q139, https://arxiv.org/html/2404.09932 ; Carroll et al., 2023, https://ar5iv.labs.arxiv.org/html/2303.09387"
+added = 2026-12-05

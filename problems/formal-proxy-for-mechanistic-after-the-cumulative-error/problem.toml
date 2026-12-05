@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Formal proxy for \"mechanistic\" after the cumulative-error counterexample"
+ref = "C14.6"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "theorem"
+difficulty = 3
+summary = "Is there any formal property that can stand in for mechanistic after the cumulative-error counterexample, and does the refutation transfer to the computational setting?"
+known = "partial"
+known_note = "strong conjecture refuted with an AI-found, Lean-checked query-model counterexample; computational version and weaker conjectures open"
+source = "ARC, \"On cumulative squared error for mechanistic estimators\", 2026, https://www.alignment.org/blog/on-cumulative-squared-error-for-mechanistic-estimators/"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Power-seeking for trained agents"
+ref = "A5.14"
+topic = "agent-foundations"
+area = "Agency and goals"
+kind = "theorem"
+difficulty = 1
+summary = "Relax the assumptions in the power-seeking result for trained agents: non-uniform learned goals, infinite spaces, signed rewards, moderate discounting, partial distribution shift."
+known = "open"
+source = "Krakovna & Kramár, \"Power-seeking can be probable and predictive for trained agents\", 2023, https://arxiv.org/abs/2304.06528"
+added = 2026-12-05

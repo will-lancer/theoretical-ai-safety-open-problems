@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Sequential unlearning without cumulative loss"
+ref = "D19.12"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "theorem"
+difficulty = 1
+summary = "How can many sequential unlearning requests, interleaved with ongoing learning, be handled without compounding utility loss?"
+known = "open"
+source = "Barez et al. 2025, https://arxiv.org/html/2501.04952v1"
+added = 2026-12-05

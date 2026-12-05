@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Probabilistic / learning-theoretic tiling"
+ref = "A2.2"
+topic = "agent-foundations"
+area = "Embedded agency"
+kind = "theorem"
+difficulty = 3
+summary = "Give a tiling theorem for agents that reason with probabilities and learning rather than proofs, where every action may disrupt the agent's computation."
+known = "partial"
+known_note = "Demski et al. handle self-modifying actions with known effects, then actions with subjective disruption chance; general case open"
+source = "Demski, \"Understanding Trust: Project Update\" (ILIAD 2024 \"Understanding Trust\", ILIAD 2025 \"Communication & Trust\"), 2026, https://www.lesswrong.com/posts/yig4LeEfpkFfiWpk2/understanding-trust-project-update"
+added = 2026-12-05

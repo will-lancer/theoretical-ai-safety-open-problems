@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Classifying transitions in one-parameter families"
+ref = "SLT-F3"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "theorem"
+difficulty = 2
+summary = "For analytic families of loss functions in two variables, classify how the learning coefficient and its multiplicity can jump at a special parameter value."
+known = "framing"
+added = 2026-12-05

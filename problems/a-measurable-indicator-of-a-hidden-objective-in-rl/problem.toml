@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "A measurable indicator of a hidden objective in RL"
+ref = "B9.33"
+topic = "learning-theory"
+area = "Inductive biases and inner alignment"
+kind = "concept"
+difficulty = 2
+summary = "Define a measurable quantity in reinforcement learning that correlates with a concealed objective; at what scale does it spike, and can scaling laws forecast it?"
+known = "open"
+source = "AISI learning theory area, generalisation new question 2, https://alignmentproject.aisi.gov.uk/research-area/learning-theory"
+added = 2026-12-05

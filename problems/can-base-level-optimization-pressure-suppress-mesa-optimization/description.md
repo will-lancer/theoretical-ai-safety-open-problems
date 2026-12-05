@@ -1,0 +1,1 @@
+Does strong optimization at the base level (e.g. heavy regularization or particular objectives) prevent strong optimization at the mesa level? Is it better to avoid mesa-optimizers than to align them?

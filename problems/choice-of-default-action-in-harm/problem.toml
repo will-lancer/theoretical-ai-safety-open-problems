@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Choice of default action in harm"
+ref = "E20.33"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "concept"
+difficulty = 2
+summary = "Is there a principled, axiomatized default action for counterfactual harm, and can one harm query cover preemption and preventing worse outcomes?"
+known = "open"
+source = "Richens, Beard, Thompson, \"Counterfactual harm\", 2022, https://ar5iv.labs.arxiv.org/html/2204.12993"
+added = 2026-12-05

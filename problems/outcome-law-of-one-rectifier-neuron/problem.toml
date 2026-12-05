@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Outcome law of one rectifier neuron"
+ref = "C13.108"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "For one neuron learning modular addition, determine the probabilities of death, memorization, and single-frequency alignment and their dependence on initialization scale."
+known = "partial"
+known_note = "MAIS-O60, almost-sure alignment of one ReLU neuron, was resolved in the negative in Aug 2026"
+source = "MAIS-O92, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O92.md"
+added = 2026-12-05

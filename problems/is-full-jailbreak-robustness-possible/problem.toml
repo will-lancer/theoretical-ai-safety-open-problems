@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Is full jailbreak robustness possible"
+ref = "D19.29"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "theorem"
+difficulty = 3
+summary = "Settle whether full jailbreak robustness is possible under realistic threat models."
+known = "open"
+source = "Google DeepMind 2025, Sec. 5.3.2, https://arxiv.org/html/2504.01849v1"
+added = 2026-12-05

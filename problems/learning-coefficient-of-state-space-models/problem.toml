@@ -1,0 +1,10 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Learning coefficient of state-space models"
+ref = "MI-M27"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 2
+summary = "Compute the exact learning coefficient of a one-layer linear state-space model, a structured reduced-rank regression."
+known = "framing"
+added = 2026-12-05

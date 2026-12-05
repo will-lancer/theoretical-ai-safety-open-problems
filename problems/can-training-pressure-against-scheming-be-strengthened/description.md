@@ -1,0 +1,1 @@
+Carlsmith notes schemers pay a cost for extra reasoning and that this pressure might be deliberately increased. Give a training scheme with a provable or measurable penalty on scheming cognition that does not hurt honest performance.

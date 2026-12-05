@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Uniqueness of the causal inner product"
+ref = "C13.17"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 1
+summary = "Is there a principle that singles out one inner product on representation space, beyond the causal inner product fixed only up to a diagonal matrix?"
+known = "open"
+source = "https://arxiv.org/html/2311.03658"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Alignment grounding: a success metric for value learning"
+ref = "A3.33"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "concept"
+difficulty = 3
+summary = "Specify a loss or success metric for learning user preferences that works outside narrow domains and is defined over realist world-models."
+known = "open"
+source = "Kosoy, \"The Alignment Problem: Computer Science Meets Analytic Philosophy\", 2026, https://www.lesswrong.com/posts/Emp7awtxsYn8MusNq/the-alignment-problem-computer-science-meets-analytic"
+added = 2026-12-05

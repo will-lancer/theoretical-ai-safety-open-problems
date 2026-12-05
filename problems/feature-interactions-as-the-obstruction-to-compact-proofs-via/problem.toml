@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Feature interactions as the obstruction to compact proofs via dictionaries"
+ref = "C15.37"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "Characterize when dictionaries with small feature interaction exist for a given MLP, and how small the resulting compact proof can be."
+known = "open"
+source = "Manning-Coe et al., \"Interactions between crosscoder features: a compact proofs perspective\", 2026, https://arxiv.org/abs/2606.09940"
+added = 2026-12-05

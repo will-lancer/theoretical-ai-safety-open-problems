@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Phase transitions in agent populations"
+ref = "E21.42"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 2
+summary = "Predict how collective capabilities and volatility change with population size, heterogeneity, network topology and tool access, including possible phase transitions."
+known = "open"
+source = "\"Scaling AI Safety for a Multi-Agent World\", 2026, https://www.lesswrong.com/posts/xGtMyXWbNSiEAxGW6/scaling-ai-safety-for-a-multi-agent-world"
+added = 2026-12-05

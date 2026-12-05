@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Composition of fairness guarantees"
+ref = "E21.58"
+topic = "multi-agent"
+area = "Multi-agent and cooperative AI"
+kind = "theorem"
+difficulty = 1
+summary = "How do fairness guarantees combine when several AI systems affect the same people, and can cooperative design cancel the unfairness each system introduces?"
+known = "open"
+source = "Hammond et al., 2025, Sec. 4.3, https://arxiv.org/html/2502.14143"
+added = 2026-12-05

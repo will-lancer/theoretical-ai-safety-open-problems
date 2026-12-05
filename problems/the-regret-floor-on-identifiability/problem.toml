@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "The regret floor on identifiability"
+ref = "B11.20"
+topic = "learning-theory"
+area = "Computational mechanics and world models"
+kind = "theorem"
+difficulty = 2
+summary = "Find the asymptotics of the irreducible reconstruction error as regret goes to zero, with a matching lower bound to the linear upper bound."
+known = "open"
+source = "MAIS-O27, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O27.md; MAIS-O28, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O28.md"
+added = 2026-12-05

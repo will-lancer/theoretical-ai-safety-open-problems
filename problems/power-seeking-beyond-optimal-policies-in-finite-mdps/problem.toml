@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Power-seeking beyond optimal policies in finite MDPs"
+ref = "A5.12"
+topic = "agent-foundations"
+area = "Agency and goals"
+kind = "theorem"
+difficulty = 2
+summary = "Extend power-seeking theorems to partially observable environments, suboptimal or learned policies, finite-time planners, and almost similar option sets."
+known = "partial"
+known_note = "retargetability covers many decision rules; POMDP and finite-time cases open"
+source = "Turner et al., \"Optimal Policies Tend to Seek Power\", 2019/2021, https://arxiv.org/abs/1912.01683 ; Turner & Tadepalli, \"Parametrically Retargetable Decision-Makers Tend To Seek Power\", 2022, https://arxiv.org/abs/2206.13477"
+added = 2026-12-05

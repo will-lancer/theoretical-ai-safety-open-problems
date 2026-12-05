@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Guarantees and limits for prover-verifier games"
+ref = "D16.15"
+topic = "oversight"
+area = "Scalable oversight"
+kind = "theorem"
+difficulty = 2
+summary = "What can be proved about a bounded trusted verifier learning from a stronger untrusted prover, and where can such systems provably not guarantee safety?"
+known = "open"
+source = "UK AISI, Computational Complexity Theory, https://alignmentproject.aisi.gov.uk/research-area/computational-complexity-theory ; Hammond & Adam-Day, \"Neural Interactive Proofs\", 2025, https://arxiv.org/abs/2412.08897 ; Kirchner et al., \"Prover-Verifier Games improve legibility\", 2024, https://arxiv.org/abs/2407.13692"
+added = 2026-12-05

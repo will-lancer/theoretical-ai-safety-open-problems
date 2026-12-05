@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Random permanents and a general recipe for deduction-projection estimators"
+ref = "C14.11"
+topic = "interpretability"
+area = "Heuristic arguments (ARC)"
+kind = "algorithm"
+difficulty = 2
+summary = "Is there a general recipe for deduction-projection estimators without symmetry, and can sampling be matched for random permanents?"
+known = "partial"
+source = "ARC, \"Mechanistic estimation for expectations of random products\", 2026, https://www.alignment.org/blog/mechanistic-estimation-for-expectations-of-random-products/"
+added = 2026-12-05

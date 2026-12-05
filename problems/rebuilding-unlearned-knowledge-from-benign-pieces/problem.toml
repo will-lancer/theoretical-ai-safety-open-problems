@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Rebuilding unlearned knowledge from benign pieces"
+ref = "D19.8"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "concept"
+difficulty = 2
+summary = "Can unlearning remove a hazardous capability that the model can recompose from retained benign knowledge, and is there a formal notion of removal ruling this out?"
+known = "open"
+source = "Barez et al., \"Open Problems in Machine Unlearning for AI Safety\", 2025, https://arxiv.org/html/2501.04952v1"
+added = 2026-12-05

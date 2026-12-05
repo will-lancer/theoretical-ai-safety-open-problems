@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Tiling theorem for UDT"
+ref = "A1.7"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "theorem"
+difficulty = 2
+summary = "Does an updateless agent avoid self-modifying away from updatelessness, even when the successor is as large as the predecessor?"
+known = "open"
+source = "Demski, \"In Defense of Open-Minded UDT\", 2024, https://www.lesswrong.com/posts/p8zxx9pZvMRcoqZDm/in-defense-of-open-minded-udt"
+added = 2026-12-05

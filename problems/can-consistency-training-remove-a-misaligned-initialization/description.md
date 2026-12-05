@@ -1,0 +1,1 @@
+If the starting model is adversarially misaligned, does unsupervised consistency training (e.g. internal coherence maximization) still converge to the aligned optimum? How does it relate to belief propagation, and can such methods separate aligned from misaligned consistent optima?

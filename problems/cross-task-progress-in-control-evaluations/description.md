@@ -1,0 +1,1 @@
+A policy can make gradual progress across tasks (e.g. probing monitors, slowly inserting backdoors). How should control evaluations model multi-step, stateful attacks, and what extrapolation is valid?

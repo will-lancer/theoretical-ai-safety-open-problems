@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Monosemantic vs. polysemantic neurons under a bottleneck"
+ref = "C13.101"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Find the impurity threshold at which letting neurons deviate from a single feature first lowers the loss, and exhibit nearby monosemantic and polysemantic minima."
+known = "open"
+source = "MAIS-O48, https://raw.githubusercontent.com/Math-for-AI-Safety/MAIS/main/open-problems/MAIS-O48.md"
+added = 2026-12-05

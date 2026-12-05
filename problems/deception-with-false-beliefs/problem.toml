@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Deception with false beliefs"
+ref = "E20.20"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "concept"
+difficulty = 1
+summary = "Extend the causal-game definition of deception to agents that deceive under incorrect causal models."
+known = "open"
+source = "Ward et al., \"Honesty Is the Best Policy: Defining and Mitigating AI Deception\", 2023, https://arxiv.org/html/2312.01350v1"
+added = 2026-12-05

@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Axioms for concave (geometric) utility"
+ref = "A5.20"
+topic = "agent-foundations"
+area = "Agency and goals"
+kind = "theorem"
+difficulty = 1
+summary = "Find simple preference axioms that characterize concave utility over lotteries, and decide whether the weak axioms imply quasi-concavity."
+known = "partial"
+known_note = "Q1-Q4, Q6 answered no; Q5 and the positive characterization open"
+source = "Garrabrant, \"Concave Utility Question\", 2023, https://www.lesswrong.com/posts/uJnR4YmG5Kq9FfTey/concave-utility-question ; Garrabrant, \"Geometric Rationality is Not VNM Rational\", 2022, https://www.lesswrong.com/posts/Xht9swezkGZLAxBrd/geometric-rationality-is-not-vnm-rational"
+added = 2026-12-05

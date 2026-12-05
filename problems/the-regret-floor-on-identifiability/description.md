@@ -1,0 +1,1 @@
+Find the asymptotics of the irreducible reconstruction error $\varphi(\delta)$ as regret $\delta \to 0$; no matching lower bound to Richens–Everitt's $O(\delta)$ upper bound exists. Also the average-regret version.

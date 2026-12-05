@@ -1,0 +1,1 @@
+Many circuit queries are NP-hard, $\Sigma_2^p$-hard, W[1]-hard, and inapproximable even for shallow MLPs. Find parameters that are small in trained networks (e.g. redundancy) under which they become tractable, or average-case tractable.

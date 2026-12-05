@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Bargaining-based UDT"
+ref = "A1.5"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "concept"
+difficulty = 2
+summary = "Spell out a version of updateless decision theory where the policy is a bargain among future selves, and justify ignoring overly greedy hypotheses."
+known = "open"
+source = "Demski, \"In Defense of Open-Minded UDT\" (open problems list), 2024, https://www.lesswrong.com/posts/p8zxx9pZvMRcoqZDm/in-defense-of-open-minded-udt ; Demski, \"Geometric UDT\", 2025, https://www.lesswrong.com/posts/Gmaq7vMj9NWLyQkEx/geometric-udt"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Global weights and interference between rarely co-active features"
+ref = "C13.58"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "concept"
+difficulty = 1
+summary = "Give a principled correction for interference between rarely co-active features when reading global circuits from weights."
+known = "open"
+source = "https://transformer-circuits.pub/2025/attribution-graphs/methods.html"
+added = 2026-12-05

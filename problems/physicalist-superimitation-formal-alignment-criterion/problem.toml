@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Physicalist superimitation: formal alignment criterion"
+ref = "A3.25"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "concept"
+difficulty = 3
+summary = "Give a formal definition of the AI being aligned to the user for physicalist superimitation, and prove the protocol meets it."
+known = "open"
+source = "Kosoy, Status 2023 (Formal Alignment Criterion; Axiological and Epistemic alignment of PSI), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023"
+added = 2026-12-05

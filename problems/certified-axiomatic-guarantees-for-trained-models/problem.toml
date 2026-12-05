@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Certified axiomatic guarantees for trained models"
+ref = "E22.2"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 2
+summary = "Can one certify after training that an alignment pipeline implements a chosen aggregation principle under realistic candidate generation and distribution shift?"
+known = "open"
+source = "An and Du, \"Open Problems in Differentiable Social Choice\", 2026, OP13, https://arxiv.org/html/2602.03003v3"
+added = 2026-12-05

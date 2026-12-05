@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Blocking deception but not legitimate influence"
+ref = "E20.21"
+topic = "multi-agent"
+area = "Causal incentives"
+kind = "algorithm"
+difficulty = 2
+summary = "Find a criterion or objective that removes deceptive influence while allowing non-deceptive persuasion."
+known = "partial"
+known_note = "shielding method in follow-up work, per the paper"
+source = "Ward et al., 2023, https://arxiv.org/html/2312.01350v1 ; Carroll et al., \"Characterizing Manipulation from AI Systems\", 2023, https://ar5iv.labs.arxiv.org/html/2303.09387"
+added = 2026-12-05

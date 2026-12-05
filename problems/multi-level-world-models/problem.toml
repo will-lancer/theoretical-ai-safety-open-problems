@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Multi-level world models"
+ref = "A2.4"
+topic = "agent-foundations"
+area = "Embedded agency"
+kind = "concept"
+difficulty = 2
+summary = "Formalize how an agent holds several models of the same world at different levels of description and moves between them consistently."
+known = "open"
+source = "Demski & Garrabrant, \"Embedded Agency\", 2018, https://www.lesswrong.com/posts/i3BTagvt3HbPMx6PN/embedded-agency-full-text-version"
+added = 2026-12-05

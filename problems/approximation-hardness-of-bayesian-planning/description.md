@@ -1,0 +1,1 @@
+Bayes-optimal planning over a small set of deterministic MDPs with traps is NP-hard. What is the best polynomial-time approximation ratio, and can a matching hardness result (e.g. via PCP or Unique Games) be proved?

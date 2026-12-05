@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Feature geometry minimizes the learning coefficient"
+ref = "MI-M5"
+topic = "interpretability"
+area = "Interpretability through singular learning theory"
+kind = "theorem"
+difficulty = 2
+summary = "Prove that among equal-loss arrangements in the toy model of superposition, the realized feature geometry has the smallest learning coefficient."
+known = "framing"
+source = "Chen et al., Dynamical versus Bayesian phase transitions in a toy model of superposition, arXiv 2310.06301"
+added = 2026-12-05

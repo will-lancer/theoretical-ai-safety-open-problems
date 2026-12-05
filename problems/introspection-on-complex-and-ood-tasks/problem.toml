@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Introspection on complex and OOD tasks"
+ref = "B12.31"
+topic = "learning-theory"
+area = "LLM-specific theory"
+kind = "experiment"
+difficulty = 1
+summary = "What limits model self-prediction on complex tasks and tasks needing out-of-distribution generalization, where it beats cross-prediction only on simple tasks?"
+known = "open"
+source = "Binder et al., Looking Inward: Language Models Can Learn About Themselves by Introspection, 2024, https://arxiv.org/abs/2410.13787"
+added = 2026-12-05

@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Tight, tractable set-valued (nondeterministic) human models"
+ref = "C15.8"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "theorem"
+difficulty = 2
+summary = "When are set-valued models of human behavior tight enough to prove nontrivial safety, and tractable to verify against?"
+known = "open"
+source = "https://arxiv.org/html/2405.06624v2"
+added = 2026-12-05

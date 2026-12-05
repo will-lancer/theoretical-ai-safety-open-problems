@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "LLC and unlearning"
+ref = "B8.24"
+topic = "learning-theory"
+area = "Singular learning theory and developmental interpretability"
+kind = "experiment"
+difficulty = 1
+summary = "Do unlearning methods reduce the local learning coefficient or its refined versions, or only hide structure? What does removing a capability mean in these terms?"
+known = "open"
+source = "Timaeus project list, https://timaeus.co/projects"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+How should "more capable" be formalized for chains of overseers? Are there formalizations under which bootstrapped oversight provably fails, especially when the principal is far weaker than the agent?

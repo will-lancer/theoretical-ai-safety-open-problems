@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Distortion with generalization and fairness"
+ref = "E22.46"
+topic = "multi-agent"
+area = "Social choice and value aggregation"
+kind = "theorem"
+difficulty = 1
+summary = "Extend the distortion analysis to preference generalization across states and to fairness notions such as proportional fairness. Can extra information beat the lower bound?"
+known = "open"
+source = "Gölz, Haghtalab, Yang, 2025, https://arxiv.org/html/2505.23749v1"
+added = 2026-12-05

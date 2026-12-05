@@ -1,0 +1,1 @@
+Cumulant propagation beats sampling for fixed-depth wide random ReLU MLPs, but scales worse in depth. Match sampling when depth grows with width, for narrow MLPs, random CNNs, and random transformers.

@@ -1,0 +1,12 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Anthropic probability that resists Dutch books"
+ref = "A1.16"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "concept"
+difficulty = 2
+summary = "Find a theory of credences over centered worlds plus a decision rule that resists Dutch books and agrees with good planning in imperfect-recall games."
+known = "partial"
+known_note = "Taylor gives constructions for simple cases; general theory open"
+source = "Taylor, \"Dutch-book resistant probability over centered worlds\", 2026, https://www.lesswrong.com/posts/cTSfisyzwxCvEpqEc/dutch-book-resistant-probability-over-centered-worlds ; Taylor, \"Why I care about imperfect-recall games\", 2026, https://www.lesswrong.com/posts/MeSJtnKc9jPkMLufZ/why-i-care-about-imperfect-recall-games"
+added = 2026-12-05

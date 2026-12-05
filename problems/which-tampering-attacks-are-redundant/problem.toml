@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Which tampering attacks are redundant"
+ref = "D19.16"
+topic = "oversight"
+area = "Robustness and unlearning"
+kind = "concept"
+difficulty = 2
+summary = "Is there a theory of which tampering attack configurations dominate others, so a small attack set gives worst-case risk estimates?"
+known = "open"
+source = "Casper et al. 2026, Sec. 4.3.3, https://arxiv.org/html/2608.07514"
+added = 2026-12-05

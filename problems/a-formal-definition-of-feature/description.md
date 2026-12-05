@@ -1,0 +1,1 @@
+There is no accepted formal definition of a feature in a neural network. Give one that is model-intrinsic, supports superposition, and makes testable predictions (e.g. via causal mediation, compression, or generalization structure).

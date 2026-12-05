@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Offense-defense balance for secret encodings and loyalties"
+ref = "D18.42"
+topic = "oversight"
+area = "Control"
+kind = "concept"
+difficulty = 1
+summary = "Which backdoors or secret loyalties are hardest to detect and cheapest to install, and what is the offense-defense balance?"
+known = "open"
+source = "UK AISI, Empirical Investigations into AI Monitoring and Red Teaming, https://alignmentproject.aisi.gov.uk/research-area/empirical-investigations-into-ai-monitoring-and-red-teaming"
+added = 2026-12-05

@@ -1,0 +1,1 @@
+Belrose argues the random-init prior (NNGP) favors low-frequency functions, which cuts against schemers; Hubinger argues the simplicity bias favors them. Nobody has made either argument precisely. State a model where the NNGP or NTK prior can be compared on a "schemer" versus "aligned" function class.

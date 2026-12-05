@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Anthropics as preferences"
+ref = "A1.20"
+topic = "agent-foundations"
+area = "Decision theory"
+kind = "concept"
+difficulty = 1
+summary = "Is it right to treat rival anthropic theories as different preferences, and if so where should such preferences come from?"
+known = "open"
+source = "Wei Dai, \"UDT shows that decision theory is more puzzling than ever\", 2023, https://www.lesswrong.com/posts/wXbSAKu2AcohaK2Gt/udt-shows-that-decision-theory-is-more-puzzling-than-ever"
+added = 2026-12-05

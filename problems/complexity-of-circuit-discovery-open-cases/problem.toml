@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Complexity of circuit discovery: open cases"
+ref = "C13.37"
+topic = "interpretability"
+area = "Interpretability theory"
+kind = "theorem"
+difficulty = 1
+summary = "Settle the computational complexity of the circuit-discovery variants left open, including minimal sufficient circuits, quasi-minimal circuits, gnostic neurons, and circuit robustness."
+known = "open"
+source = "Adolfi, Vilas, Wareham, \"The computational complexity of circuit discovery for inner interpretability\", 2024/2025, https://arxiv.org/html/2410.08025v3"
+added = 2026-12-05

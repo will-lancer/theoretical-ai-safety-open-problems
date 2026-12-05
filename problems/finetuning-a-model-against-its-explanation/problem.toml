@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Finetuning a model against its explanation"
+ref = "C15.4"
+topic = "interpretability"
+area = "Guaranteed safe AI and verification"
+kind = "experiment"
+difficulty = 1
+summary = "Can a model be finetuned against its explanation to remove unstructured noise while preserving performance, making compact proofs possible?"
+known = "open"
+source = "https://www.lesswrong.com/posts/bRsKimQcPTX3tNNJZ/paper-compact-proofs-of-model-performance-via-mechanistic"
+added = 2026-12-05

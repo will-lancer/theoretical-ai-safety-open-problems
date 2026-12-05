@@ -1,0 +1,11 @@
+# Imported by import/import_all.py. Edit the list and import again, or delete this line to keep hand edits.
+title = "Learning with traps: the right optimality notion"
+ref = "A3.4"
+topic = "agent-foundations"
+area = "Learning-theoretic agenda"
+kind = "concept"
+difficulty = 3
+summary = "With irreversible transitions no regret bound holds over rich classes. What guarantee should replace regret for environments with traps, and which agents achieve it?"
+known = "open"
+source = "Kosoy, Status 2023 (Subproblem 2.1, Subproblem 1.2/2.1), https://www.lesswrong.com/posts/ZwshvqiqCvXPsZEct/the-learning-theoretic-agenda-status-2023 ; Kosoy, \"The Alignment Problem: Computer Science Meets Analytic Philosophy\" (Alignment Convergence), 2026, https://www.lesswrong.com/posts/Emp7awtxsYn8MusNq/the-alignment-problem-computer-science-meets-analytic"
+added = 2026-12-05
