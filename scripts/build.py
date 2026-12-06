@@ -632,7 +632,6 @@ def layout(site: dict, root: str, title: str, body: str, current: str = "", math
         <p class="site-footer__credit">{e(site['wordmark'])} was created and is maintained by <a href="{e(site['maintainer_url'])}">{e(site['maintainer'])}</a>.</p>
       </div>
       <div class="site-footer__end">
-        <p class="mono">For agents: <a href="{root}llms.txt">llms.txt</a> · <a href="{root}api/problems.json">problems.json</a></p>
         <a class="footer-cat" href="{e(site['org_url'])}/meow/" aria-label="The black cat of the CMS" title="Meow"><img src="{root}assets/cat.svg?v={site['v']}" alt="" width="44" height="100"></a>
       </div>
     </div>
@@ -822,6 +821,7 @@ def build_index(site: dict, problems: list[dict]) -> str:
           <p id="count" aria-live="polite">{total:,} problems</p>
           <label>Sort
             <select id="sort" name="sort">
+              <option value="">Random</option>
               <option value="difficulty">Easiest first</option>
               <option value="-difficulty">Hardest first</option>
               <option value="-added">Newest first</option>
@@ -884,12 +884,7 @@ def build_problem(site: dict, md, p: dict) -> str:
         + fact("Added", date_text(p["added"]))
         + fact("Proposed by", e(p["proposed_by"]))
         + fact("Id", f"<code>{p['id']}</code>" + (f" · {e(p['ref'])}" if p["ref"] else ""))
-        + fact(
-            "Files",
-            '<a href="problem.md">problem.md</a>'
-            + (' · <a href="Statement.lean">Statement.lean</a>' if p["lean"] else "")
-            + f' · <a href="{root}api/problems/{p["id"]}.json">JSON</a>',
-        )
+        + (fact("Lean statement", '<a href="Statement.lean">Statement.lean</a>') if p["lean"] else "")
     )
 
     solved_block = ""
@@ -1096,19 +1091,13 @@ def build_doc(site: dict, md, source: str, title: str, lede: str, current: str, 
     text = (ROOT / source).read_text(encoding="utf-8")
     text = re.sub(r"\A# .*\n", "", text).strip()
     body = f"""    <div class="wrap page-head">
-      <h1 class="display">{e(title)}</h1>
-      <p class="lede">{lede}</p>
+      <h1 class="display">{e(title)}</h1>{f'\n      <p class="lede">{lede}</p>' if lede else ""}
     </div>
 
     <hr class="rule">
 
     <div class="wrap rows">
-      <section class="row">
-        <dl class="facts mono">
-          {fact('Repository', f'<a href="{e(site["repo"])}">{e(site["repo"].removeprefix("https://"))}</a>')}
-          {fact('Site', e(site['url'].removeprefix('https://')))}
-          {fact('This page', f'<a href="../{source}">{source}</a>')}
-        </dl>
+      <section class="row row--full">
         <div class="row__body row__body--wide">{top}<div class="prose">
 {md.render(text)}
         </div></div>
@@ -1148,10 +1137,8 @@ def build_solvers(site: dict, problems: list[dict]) -> str:
         )
     if not rows:
         rows = '<tr><td colspan="6">No solutions have been submitted yet.</td></tr>'
-    summary = " · ".join(f"{n} by {SOLVER_TYPES[k]}" for k, n in by_type.items())
     body = f"""    <div class="wrap page-head">
       <h1 class="display">Solvers</h1>
-      <p class="lede">Who solved what. A problem is credited to the first accepted solution. {summary}.</p>
     </div>
 
     <hr class="rule">
@@ -1403,7 +1390,7 @@ def main() -> int:
         "agents/index.html",
         build_doc(
             site, md, "AGENTS.md", "For agents",
-            'Everything here is also plain text. Start from <a href="../llms.txt">llms.txt</a> or <a href="../api/problems.json">problems.json</a>.',
+            "",
             "agents",
             top=f"""<div class="dispatch">
           <p>Spare tokens? Give an agent this prompt. It picks an open problem, works on it, and submits what it proves as a pull request.</p>
@@ -1418,7 +1405,7 @@ def main() -> int:
         "submit/index.html",
         build_doc(
             site, md, "CONTRIBUTING.md", "Submit",
-            "How to submit a solution, a formal statement or a new problem, and how each one is checked.",
+            "",
             "submit",
         ),
     )

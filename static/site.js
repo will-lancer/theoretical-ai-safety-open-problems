@@ -94,6 +94,10 @@
     var PAGE = 50;
     var list = document.getElementById("list");
     var items = Array.prototype.slice.call(list.children);
+    // A fresh random order on every load; sorting happens only when chosen.
+    items.forEach(function (item) {
+      item.dataset.rand = String(Math.random());
+    });
     var count = document.getElementById("count");
     var empty = document.getElementById("empty");
     var sort = document.getElementById("sort");
@@ -195,6 +199,7 @@
       matches.sort(function (a, b) {
         var x = a.dataset[key];
         var y = b.dataset[key];
+        if (!key) return Number(a.dataset.rand) - Number(b.dataset.rand);
         var order = key === "difficulty" ? Number(x) - Number(y) : x.localeCompare(y);
         return sign * order || a.dataset.title.localeCompare(b.dataset.title);
       });

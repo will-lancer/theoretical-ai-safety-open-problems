@@ -339,6 +339,10 @@ pre {
   color: var(--ink-soft);
 }
 
+.row--full {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .row__body--wide {
   max-width: none;
   min-width: 0;
